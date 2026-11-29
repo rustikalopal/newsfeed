@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T04:46:59.192713+00:00",
-  "datum": "Samstag, 28. November 2026",
+  "generated_at": "2026-11-29T03:48:55.753389+00:00",
+  "datum": "Sonntag, 29. November 2026",
   "ressorts": [
     {
       "id": "politik",
@@ -9,36 +9,36 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "Selenskyj kritisiert Trumps Nähe zu Putin offen",
-          "zusammenfassung": "Der ukrainische Präsident äußerte in einem Interview scharfe Kritik an der US-Haltung im Friedensprozess und zeigte sich frustriert über die mangelnde Druckausübung auf Moskau. Er bezeichnete die Beziehung zwischen Trump und Putin als befremdlich und warnte vor einer Schwächung der westlichen Verhandlungsposition.",
-          "bedeutung": "Die öffentliche Kritik Selenskyjs an Washington signalisiert wachsende Spannungen zwischen Kyjiw und seinem wichtigsten westlichen Unterstützer in einem entscheidenden Moment des Krieges.",
-          "hintergrund": "Seit dem Amtsantritt der zweiten Trump-Regierung haben sich die USA in ihrer Ukraine-Politik merklich zurückgezogen. Statt klarer Unterstützung für Kyjiw stehen direkte Gesprächskanäle zwischen Washington und Moskau im Vordergrund – sehr zur Sorge der europäischen Verbündeten.\n\nSelenskyj sieht darin ein gefährliches Signal: Wenn der wichtigste externe Akteur keinen ausreichenden Druck auf Russland ausübt, drohe eine Einigung zu Bedingungen, die Moskau begünstigen. Sein Vorstoß in die Öffentlichkeit dürfte die diplomatischen Beziehungen zwischen Kyjiw und Washington weiter belasten.",
-          "tag": "Ukraine-Krieg",
-          "emoji": "🕊️",
+          "titel": "Israelischer Angriff trifft Gazaer Klinik: MSF meldet Tote",
+          "zusammenfassung": "Bei einem israelischen Luftangriff auf eine Klinik im Gazastreifen wurden nach Angaben von Ärzte ohne Grenzen zwei Mitarbeiter getötet. Israel behauptet, der Angriff habe Hamas-Kämpfer gegolten; die Weltgesundheitsorganisation hat das Vorgehen scharf verurteilt.",
+          "bedeutung": "Der Angriff auf eine humanitäre Einrichtung verschärft die internationale Debatte über den Schutz von Zivilisten und medizinischem Personal in bewaffneten Konflikten.",
+          "hintergrund": "Der Gazakonflikt dauert nun seit über zwei Jahren an, und Angriffe auf Gesundheitseinrichtungen haben sich als eines der umstrittensten Kapitel des Krieges herausgestellt. Internationale Organisationen fordern seit Monaten, medizinische Strukturen konsequent aus dem Kampfgeschehen herauszuhalten.\n\nMSF und die WHO gehören zu den wenigen Akteuren, die trotz extremer Sicherheitsrisiken noch im Gazastreifen operieren. Jeder Angriff auf ihr Personal untergräbt nicht nur die medizinische Versorgung der Zivilbevölkerung, sondern auch die Bereitschaft künftiger Hilfseinsätze in Konfliktgebieten weltweit.",
+          "tag": "Gaza-Krieg",
+          "emoji": "🏥",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-1",
-          "titel": "Türkei: Regierungskritischer TV-Sender zerstört",
-          "zusammenfassung": "Die Zentrale des oppositionsnahen Fernsehsenders Halk TV wurde türkischen Angaben zufolge bei einer staatlich veranlassten Razzia verwüstet. Der Eigentümer berichtete dem BBC von gezielter Zerstörung und bezeichnete den Vorfall als Teil einer systematischen Kampagne gegen unabhängige Medien.",
-          "bedeutung": "Der Vorfall reiht sich in eine Serie staatlicher Einschränkungen der Pressefreiheit in der Türkei ein und verdeutlicht den zunehmenden Druck auf kritische Stimmen in einem NATO-Mitgliedsstaat.",
-          "hintergrund": "Die Türkei belegt in internationalen Pressefreiheitsindizes seit Jahren einen der hinteren Plätze unter demokratisch verfassten Staaten. Medien, die der Regierung Erdoğan kritisch gegenüberstehen, sehen sich regelmäßig mit Lizenzentzug, Steuerprüfungen oder direkten behördlichen Maßnahmen konfrontiert.\n\nHalk TV gilt als eine der wenigen verbliebenen Plattformen mit deutlich oppositioneller Ausrichtung. Eine gezielte Ausschaltung dieses Senders würde die ohnehin schmale Medienvielfalt des Landes weiter einengen und internationale Kritik an Ankara erneut befeuern.",
-          "tag": "Pressefreiheit",
-          "emoji": "📺",
+          "titel": "Myanmar: Militär bombardiert Hochzeit und Schule",
+          "zusammenfassung": "Myanmars Militärjunta hat in den vergangenen Tagen mehrere Luftangriffe auf zivile Ziele im Südosten des Landes geflogen und dabei Dutzende Menschen getötet. Zu den getroffenen Orten zählen eine Hochzeitsfeier und eine Schule.",
+          "bedeutung": "Die Angriffe verdeutlichen das anhaltende Muster gezielter Gewalt gegen die Zivilbevölkerung durch die Junta und erhöhen den Druck auf die internationale Gemeinschaft, wirksamer zu reagieren.",
+          "hintergrund": "Seit dem Militärputsch im Februar 2021 führt die Junta einen brutal geführten Bürgerkrieg gegen Widerstandskräfte und ethnische Milizen. Luftangriffe auf zivile Gebiete haben sich dabei zu einem systematischen Mittel der Einschüchterung entwickelt.\n\nDie UN und Menschenrechtsorganisationen dokumentieren fortlaufend Kriegsverbrechen, doch effektive internationale Sanktionsmechanismen fehlen weitgehend. Die jüngsten Angriffe könnten erneut Forderungen nach einem Waffenembargo und einer Befassung des UN-Sicherheitsrats laut werden lassen.",
+          "tag": "Myanmar-Konflikt",
+          "emoji": "💣",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-2",
-          "titel": "Kenianischer Sektenchef für weitere 123 Tode verurteilt",
-          "zusammenfassung": "Paul Mackenzie, Anführer einer apokalyptischen Sekte in Kenia, wurde erneut schuldig gesprochen – diesmal für den Tod von 123 weiteren Anhängern. Erst vor wenigen Wochen war er bereits wegen des Massenmordes an Kindern verurteilt worden.",
-          "bedeutung": "Das Urteil gegen Mackenzie ist eines der schwersten gegen einen religiösen Sektenführer in der jüngeren afrikanischen Geschichte und wirft grundlegende Fragen über staatliche Aufsicht religiöser Gemeinschaften auf.",
-          "hintergrund": "Die Tragödie um die Sekte des Paul Mackenzie hatte internationale Aufmerksamkeit erregt, als 2023 auf einem abgelegenen Waldgelände in der kenianischen Küstenregion Shakahole Massengräber entdeckt wurden. Hunderte Anhänger hatten sich auf Anweisung Mackenzies zu Tode gehungert, in der Überzeugung, so dem Jüngsten Gericht entgegenzugehen.\n\nDie Fälle der Opfer werden in mehreren Verfahren aufgerollt, da die Anklageschriften inhaltlich unterschieden werden. Menschenrechtsorganisationen fordern als Konsequenz schärfere gesetzliche Regelungen für religiöse Gruppen in Kenia und anderen ostafrikanischen Staaten.",
-          "tag": "Sektenkriminalität",
+          "titel": "Duterte vor Gericht: Phillipinen verarbeiten blutige Drogenkriegs-Ära",
+          "zusammenfassung": "Der Mordprozess gegen den früheren philippinischen Präsidenten Rodrigo Duterte wird Tausenden Opfern seines umstrittenen Anti-Drogen-Feldzugs erstmals die Chance auf juristische Aufarbeitung bieten. Das Verfahren öffnet erneut die Wunden einer der tödlichsten innenpolitischen Kampagnen der jüngeren Regionalgeschichte.",
+          "bedeutung": "Der Prozess ist ein Präzedenzfall dafür, ob auch mächtige Staatsoberhäupter für außergerichtliche Tötungen im eigenen Land zur Rechenschaft gezogen werden können.",
+          "hintergrund": "Während Dutertes Amtszeit von 2016 bis 2022 kamen Schätzungen zufolge zwischen 12.000 und 30.000 Menschen bei Polizeieinsätzen oder durch Todesschwadronen ums Leben. Die internationale Gemeinschaft und Menschenrechtsorganisationen kritisierten die Kampagne von Beginn an als staatlich sanktionierten Massenmord.\n\nDer Internationale Strafgerichtshof hatte bereits Ermittlungen aufgenommen; das nun wieder aufgenommene Verfahren auf nationaler Ebene zeigt, dass auch die philippinische Justiz zunehmend Druck verspürt, die Straflosigkeit zu beenden. Der Ausgang des Prozesses dürfte weitreichende Signalwirkung für die Rechenschaftspflicht von Regierungen in Südostasien entfalten.",
+          "tag": "Strafverfolgung",
           "emoji": "⚖️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -49,36 +49,36 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "Asiens KI-Wette auf Nvidia: Zwischen Boom und Risiko",
-          "zusammenfassung": "Asiatische Aktien erlebten zuletzt starke Kursschwankungen, nachdem überraschende Personalentscheidungen bei Nvidia Unsicherheit über die Zukunft des KI-Chip-Marktführers ausgelöst hatten. Viele Unternehmen und Fonds in der Region hatten massiv auf Nvidias anhaltende Dominanz gesetzt.",
-          "bedeutung": "Nvidias Kursvolatilität zeigt, wie stark die asiatische Technologiewirtschaft von einem einzigen Unternehmen abhängt – eine Anfälligkeit, die systemische Risiken birgt.",
-          "hintergrund": "Länder wie Taiwan, Südkorea und Japan haben in den vergangenen Jahren erhebliche Teile ihrer Technologieinvestitionen auf den KI-Chip-Sektor ausgerichtet, in dem Nvidia eine marktbeherrschende Stellung einnimmt. Zulieferer, Auftragsfertiger und Fonds sind eng mit der Entwicklung des Unternehmens verknüpft.\n\nDie jüngsten Turbulenzen verdeutlichen die Fragilität dieser Abhängigkeit: Strategische Personalwechsel oder regulatorische Eingriffe können die gesamte regionale Technologielieferkette erschüttern. Analysten mahnen zur Diversifikation, doch kurzfristig bleibt Nvidia für viele asiatische Marktteilnehmer alternativlos.",
-          "tag": "KI-Wirtschaft",
-          "emoji": "🤖",
+          "titel": "Energiekosten steigen um 26 Prozent: Iran-Krieg treibt Gaspreise",
+          "zusammenfassung": "In Großbritannien und weiteren europäischen Ländern werden die Energierechnungen für Millionen Haushalte im Januar 2027 um bis zu 26 Prozent in die Höhe schnellen. Als Hauptursache gilt ein durch den Iran-Krieg ausgelöster Schock an den internationalen Gasmärkten.",
+          "bedeutung": "Der Energiepreisanstieg trifft einkommensschwache Haushalte besonders hart und könnte die ohnehin fragile Konjunkturerholung in Europa erneut gefährden.",
+          "hintergrund": "Der bewaffnete Konflikt im Nahen Osten hat die Versorgungsunsicherheit an den globalen Energiemärkten erheblich verstärkt. Flüssiggaslieferungen aus der Golfregion sind teurer und unsicherer geworden, was die Speicherpreise in Europa in die Höhe treibt.\n\nPolitisch geraten Regierungen unter Zugzwang: Subventionen, Preisdeckel oder Direkthilfen für vulnerable Bevölkerungsgruppen werden in mehreren Ländern diskutiert. Die Entwicklung zeigt einmal mehr, wie abhängig die europäische Wirtschaft von geopolitischer Stabilität in der Rohstoffversorgung bleibt.",
+          "tag": "Energiekrise",
+          "emoji": "🔥",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "Millionen Briten drohen höhere Hypothekenraten",
-          "zusammenfassung": "Mehr Menschen als bisher angenommen müssen in den kommenden Monaten ihre auslaufenden Festzinsverträge zu deutlich teureren Konditionen verlängern. Schätzungen zufolge steigen die monatlichen Belastungen im Schnitt um rund 100 Pfund.",
-          "bedeutung": "Der Anstieg der Hypothekenkosten trifft Millionen britischer Haushalte direkt und dürfte den privaten Konsum und damit die ohnehin schwächelnde britische Konjunktur zusätzlich bremsen.",
-          "hintergrund": "Das Vereinigte Königreich erlebte in den Jahren 2022 und 2023 einen der stärksten Zinsanstiege seiner jüngeren Geschichte. Viele Eigenheimbesitzer hatten sich damals noch günstige Festzinsen gesichert – diese laufen nun sukzessive aus, und die Anschlussfinanzierung fällt in ein deutlich höheres Zinsniveau.\n\nDie Folgen reichen über individuelle Haushalte hinaus: Weniger verfügbares Einkommen bedeutet geringere Konsumausgaben, was Einzelhandel und Dienstleistungssektor spürbar belasten kann. Ökonomen beobachten die Entwicklung als einen der wichtigsten Konjunkturfaktoren für Großbritannien im kommenden Jahr.",
-          "tag": "Immobilienmarkt",
-          "emoji": "🏠",
-          "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss"
+          "titel": "KI verändert US-Handel: Gewerkschaften fordern Schutzregeln",
+          "zusammenfassung": "Zum Auftakt der amerikanischen Weihnachtseinkaufssaison häufen sich Belege, dass künstliche Intelligenz den Einzelhandel grundlegend umgestaltet. Arbeitnehmervertreter und Verbraucherschützer verlangen dringend gesetzliche Leitplanken.",
+          "bedeutung": "Die rasche KI-Durchdringung im Retail-Sektor berührt die Beschäftigungssituation von Millionen Arbeitnehmern und stellt die Frage, wer die Gewinne technologischer Effizienz trägt.",
+          "hintergrund": "Amerikanische Handelsketten setzen KI-Systeme inzwischen entlang der gesamten Wertschöpfungskette ein – von der personalisierten Preisgestaltung über automatisierte Lagerabläufe bis hin zu Chatbot-basiertem Kundenservice. Kritiker warnen vor einer beschleunigten Verdrängung einfacher Tätigkeiten.\n\nGleichzeitig beleuchten Verbraucherschutzgruppen, wie algorithmische Preisdiskriminierung bestimmte Kundengruppen benachteiligen kann. Die politische Debatte über KI-Regulierung in Wirtschaft und Arbeitswelt gewinnt damit auch in den USA an Schärfe – bislang ohne konkretes gesetzgeberisches Ergebnis.",
+          "tag": "KI & Arbeit",
+          "emoji": "🤖",
+          "quelle": "The Guardian",
+          "quelle_url": "https://www.theguardian.com/us-news/2026/nov/27/ai-retailer-consumer-guardrails"
         },
         {
           "id": "wirtschaft-2",
-          "titel": "London zahlt Brüssel Gebühr für EU-Partnerschaftsdeals",
-          "zusammenfassung": "Neu veröffentlichte Rechtsdokumente enthüllen, dass Großbritannien im Rahmen seiner erneuerten Kooperationsabkommen mit der Europäischen Union einen finanziellen Beitrag zu den EU-Verwaltungskosten leisten wird. Die genaue Höhe und Verteilung der Zahlungen sorgt politisch für Diskussionen.",
-          "bedeutung": "Die Vereinbarung zeigt, dass eine engere Zusammenarbeit mit der EU für London mit konkreten finanziellen Verpflichtungen verbunden ist – ein politisch heikles Signal in der Post-Brexit-Debatte.",
-          "hintergrund": "Seit dem Brexit versuchen aufeinanderfolgende britische Regierungen, pragmatische Kooperationsformate mit Brüssel zu etablieren, ohne formell in EU-Strukturen zurückzukehren. Dabei stoßen finanzielle Beteiligungsforderungen der EU traditionell auf innenpolitischen Widerstand.\n\nDie nun bekannt gewordenen Zahlungsverpflichtungen dürften die Debatte über den Preis der europäischen Annäherung neu entfachen. Kritiker aus dem Brexit-Lager werden darin eine Bestätigung ihrer Warnungen vor einer schleichenden Wiedereingliederung sehen.",
-          "tag": "Brexit-Folgen",
-          "emoji": "🇬🇧",
-          "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss"
+          "titel": "Schwarzer Freitag: Rabatte oft trügerisch, Studie enthüllt",
+          "zusammenfassung": "Ein US-Thinktank hat festgestellt, dass zwei Drittel der als Black-Friday-Angebote beworbenen Produkte auf Amazon in den Vormonaten zum gleichen oder günstigeren Preis erhältlich waren. Amazon weist die Vorwürfe zurück.",
+          "bedeutung": "Der Befund untergräbt das Vertrauen in eines der kommerziell bedeutendsten Einkaufsereignisse des Jahres und nährt die Debatte über irreführende Rabattkommunikation im Online-Handel.",
+          "hintergrund": "Phänomene wie Preismanipulation rund um Verkaufsaktionen sind aus europäischen Märkten bekannt und haben dort bereits zu verschärften Transparenzpflichten geführt. In den USA hingegen fehlen vergleichbare verbindliche Regelungen weitgehend.\n\nFür Plattformen wie Amazon steht viel auf dem Spiel: Das Vertrauen der Verbraucher in die Echtheit von Rabatten ist eine wichtige Grundlage des Geschäftsmodells. Sollte sich der politische Druck erhöhen, könnten regulatorische Maßnahmen das gesamte Ökosystem saisonaler Online-Verkaufsaktionen verändern.",
+          "tag": "Verbraucherschutz",
+          "emoji": "🛒",
+          "quelle": "The Guardian",
+          "quelle_url": "https://www.theguardian.com/global/2026/nov/27/amazon-sale-deals-deceive-customers-black-friday-cyber-monday"
         }
       ]
     },
@@ -89,36 +89,36 @@
       "stories": [
         {
           "id": "boerse-0",
-          "titel": "Spanier De Cos soll EZB-Präsidentschaft übernehmen",
-          "zusammenfassung": "Pablo Hernández de Cos, bisher Gouverneur der spanischen Zentralbank, hat die nötige Unterstützung der EU-Mitgliedsstaaten erhalten, um Christine Lagarde im kommenden Jahr als EZB-Chef abzulösen. Er tritt sein Amt in einem konjunkturell und politisch herausfordernden Umfeld an.",
-          "bedeutung": "Die Besetzung der EZB-Führung ist für die Geldpolitik von rund 350 Millionen Menschen im Euroraum richtungsweisend und beeinflusst Zins- und Anleihemärkte weltweit.",
-          "hintergrund": "De Cos gilt als geldpolitischer Pragmatiker mit ausgeprägtem akademischen Hintergrund. Als bisheriger Notenbanker der spanischen Zentralbank war er stets im EZB-Rat vertreten und kennt die internen Dynamiken des Hauses bestens. Einige Marktbeobachter erwarten von ihm einen etwas taubenhafte Kurs gegenüber Lagardes späteren restriktiven Jahren.\n\nSeine Amtszeit beginnt unter komplexen Vorzeichen: Das Wachstum in der Eurozone bleibt fragil, die geopolitischen Unsicherheiten durch Handelszölle und den Ukraine-Krieg halten an, und die Inflationsziele sind zwar weitgehend erreicht, aber noch nicht stabil verankert. Märkte werden seine ersten Signale zur Zinspolitik genau analysieren.",
-          "tag": "EZB-Führung",
+          "titel": "Spanier De Cos soll Lagarde an EZB-Spitze folgen",
+          "zusammenfassung": "Pablo Hernández de Cos, Gouverneur der spanischen Zentralbank, gilt nach Reuters-Informationen als designierter Nachfolger von Christine Lagarde an der Spitze der Europäischen Zentralbank. Er übernähme das Amt in einer Phase politischer Unsicherheit und schwächelnden Wachstums.",
+          "bedeutung": "Der Führungswechsel an der EZB fällt in eine kritische Phase der europäischen Geldpolitik und wird die Zinsstrategie der Eurozone maßgeblich prägen.",
+          "hintergrund": "Die EZB steht vor dem Dilemma, zwischen hartnäckiger Restzinflation und einer abkühlenden Konjunktur zu navigieren. Der Iran-Krieg hat die Energiepreise erneut hochgetrieben und die geldpolitischen Spielräume verengt.\n\nDe Cos gilt als pragmatischer Ökonom mit solider akademischer und institutioneller Erfahrung. Märkte werden seine ersten Signale zur Zinspolitik genau beobachten – insbesondere, ob er eine eher taubenhaftere oder restriktivere Linie als Lagarde einschlagen wird.",
+          "tag": "Geldpolitik",
           "emoji": "🏦",
           "quelle": "CNBC",
           "quelle_url": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html"
         },
         {
           "id": "boerse-1",
-          "titel": "S&P 500 in Korrektur: Bärenmarkt droht noch nicht",
-          "zusammenfassung": "Der amerikanische Leitindex S&P 500 ist im November um mehr als zehn Prozent gefallen und befindet sich damit offiziell in einer Korrekturphase. Historische Daten zeigen jedoch, dass eine Korrektur nicht zwingend in einen Bärenmarkt oder eine Rezession mündet.",
-          "bedeutung": "Die Entwicklung des S&P 500 gilt als globaler Stimmungsindikator für Risikobereitschaft an den Kapitalmärkten und beeinflusst Anlageentscheidungen weltweit.",
-          "hintergrund": "Auslöser der November-Korrektur waren mehrere Faktoren gleichzeitig: steigende Zolldrohungen aus Washington, Unsicherheit über die weitere Zinspolitik der US-Notenbank sowie Volatilität im Technologiesektor, insbesondere rund um KI-Titel.\n\nHistorisch betrachtet erholen sich Aktienmärkte nach Korrekturen häufig binnen weniger Monate, sofern keine fundamentale Rezession folgt. Analysten streiten derzeit darüber, ob die aktuelle Schwächephase eine gesunde Konsolidierung darstellt oder ein Vorbote tieferer Verwerfungen ist. Entscheidend dürften die kommenden US-Wirtschaftsdaten und die Fed-Signale im Dezember sein.",
-          "tag": "Börsenkorrektur",
+          "titel": "S&P 500 in Korrektur: Ist eine Rezession wirklich unvermeidbar?",
+          "zusammenfassung": "Der amerikanische Leitindex S&P 500 befindet sich nach einem ausgeprägten November-Rückgang in einer technischen Korrektur von mehr als zehn Prozent. Historische Daten zeigen jedoch, dass Korrekturen keineswegs zwingend in Bärenmärkten oder Rezessionen enden.",
+          "bedeutung": "Für internationale Anleger und Pensionsfonds ist die Frage, ob die Korrektur ein kurzfristiges Phänomen oder ein tieferer Strukturbruch ist, von unmittelbarer Relevanz.",
+          "hintergrund": "Die Verkaufswelle speist sich aus einem Cocktail von Faktoren: gestiegene Energiepreise infolge des Iran-Konflikts, Inflationssorgen, geldpolitische Unsicherheit unter dem neuen Fed-Vorsitzenden Kevin Warsh und extreme Volatilität bei Einzelwerten wie Nvidia.\n\nHistorisch betrachtet folgten auf rund die Hälfte aller Korrekturen seit 1945 keine Bärenmärkte. Entscheidend dürften nun die nächsten Wirtschaftsdaten und die Kommunikation der Federal Reserve sein, um zu beurteilen, ob die Korrektur Auftakt zu einer tieferen Talfahrt oder eine gesunde Konsolidierung ist.",
+          "tag": "Aktienmarkt",
           "emoji": "📉",
           "quelle": "CNBC",
           "quelle_url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html"
         },
         {
           "id": "boerse-2",
-          "titel": "Halbleiter überholen Öl: Chips werden zum neuen Rohstoff",
-          "zusammenfassung": "Erstmals in der Wirtschaftsgeschichte haben Halbleiterexporte die globalen Öl- und Gasausfuhren nach Handelsvolumen übertroffen. Der Boom bei Künstlicher Intelligenz gilt als treibende Kraft hinter dieser historischen Verschiebung.",
-          "bedeutung": "Die Ablösung von Öl durch Chips als meistgehandeltes Exportgut markiert einen Strukturwandel in der Weltwirtschaft, der geopolitische Abhängigkeiten und Machtgefüge neu definiert.",
-          "hintergrund": "Jahrzehntelang galt Öl als das strategisch wichtigste Handelsgut der Welt – Länder, die es kontrollierten, verfügten über enormen geopolitischen Einfluss. Dieser Status beginnt sich nun auf jene Staaten und Unternehmen zu verlagern, die Halbleitertechnologie beherrschen: allen voran Taiwan, Südkorea, die Niederlande und die USA.\n\nDer KI-Boom hat den Chip-Hunger der Weltwirtschaft exponentiell verstärkt. Rechenzentren, autonome Systeme und vernetzte Industrie benötigen immer leistungsfähigere Prozessoren in immer größerer Stückzahl. Die geopolitische Rivalität zwischen den USA und China um die Kontrolle über Halbleitertechnologie gewinnt damit eine neue, noch dringlichere Dimension.",
-          "tag": "Chip-Wirtschaft",
-          "emoji": "🔬",
+          "titel": "Chinas Fabriken profitieren – KI-Boom bestimmt die Gewinner",
+          "zusammenfassung": "Chinesische Industrieunternehmen verzeichnen wieder steigende Gewinne, doch der Aufschwung verteilt sich sehr ungleich: KI-bezogene Fertigung und Exporte boomen, während Binnenkonsum und Immobilienwirtschaft weiter stagnieren.",
+          "bedeutung": "Chinas zweigeteilte Wirtschaftsentwicklung beeinflusst globale Lieferketten, Rohstoffpreise und die strategische Konkurrenz zwischen den USA und China im Technologiesektor.",
+          "hintergrund": "Die Volksrepublik hat sich als zentraler Zulieferer für KI-Hardware-Komponenten positioniert, auch wenn westliche Exportkontrollen den Zugang zu Spitzenhalbleitern beschränken. Unternehmen, die in der KI-Lieferkette aktiv sind, profitieren überproportional von der globalen Nachfrage.\n\nGleichzeitig bleibt die Binnenwirtschaft schwach: Chinesische Verbraucher halten sich mit Ausgaben zurück, und der Immobilienmarkt hat seinen Boden noch nicht sicher gefunden. Die strukturelle Schieflage erschwert Pekings Bemühungen, das Wachstum auf eine breitere Basis zu stellen.",
+          "tag": "China-Wirtschaft",
+          "emoji": "🏭",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html"
+          "quelle_url": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html"
         }
       ]
     }
