@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T03:48:55.753389+00:00",
-  "datum": "Sonntag, 29. November 2026",
+  "generated_at": "2026-11-30T04:18:36.651637+00:00",
+  "datum": "Montag, 30. November 2026",
   "ressorts": [
     {
       "id": "politik",
@@ -9,36 +9,25 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "Israelischer Angriff trifft Gazaer Klinik: MSF meldet Tote",
-          "zusammenfassung": "Bei einem israelischen Luftangriff auf eine Klinik im Gazastreifen wurden nach Angaben von Ärzte ohne Grenzen zwei Mitarbeiter getötet. Israel behauptet, der Angriff habe Hamas-Kämpfer gegolten; die Weltgesundheitsorganisation hat das Vorgehen scharf verurteilt.",
-          "bedeutung": "Der Angriff auf eine humanitäre Einrichtung verschärft die internationale Debatte über den Schutz von Zivilisten und medizinischem Personal in bewaffneten Konflikten.",
-          "hintergrund": "Der Gazakonflikt dauert nun seit über zwei Jahren an, und Angriffe auf Gesundheitseinrichtungen haben sich als eines der umstrittensten Kapitel des Krieges herausgestellt. Internationale Organisationen fordern seit Monaten, medizinische Strukturen konsequent aus dem Kampfgeschehen herauszuhalten.\n\nMSF und die WHO gehören zu den wenigen Akteuren, die trotz extremer Sicherheitsrisiken noch im Gazastreifen operieren. Jeder Angriff auf ihr Personal untergräbt nicht nur die medizinische Versorgung der Zivilbevölkerung, sondern auch die Bereitschaft künftiger Hilfseinsätze in Konfliktgebieten weltweit.",
-          "tag": "Gaza-Krieg",
-          "emoji": "🏥",
+          "titel": "Schweiz lockert strikte Rüstungsexportregeln per Volksabstimmung",
+          "zusammenfassung": "Die Schweizer Bevölkerung hat in einem Referendum für eine Lockerung der Waffenexportgesetze gestimmt. Künftig dürfen Rüstungsgüter auch an 36 westliche Staaten geliefert werden, die sich in einem bewaffneten Konflikt befinden.",
+          "bedeutung": "Das Votum stellt einen historischen Wendepunkt für die traditionelle Neutralitätspolitik der Schweiz dar und könnte die europäische Rüstungsversorgung – insbesondere im Ukraine-Kontext – spürbar beeinflussen.",
+          "hintergrund": "Die Schweiz stand seit Beginn des russischen Angriffskriegs auf die Ukraine unter internationalem Druck, da sie die Weitergabe von in der Schweiz produzierter Munition an die Ukraine durch Drittstaaten blockierte. Die strikte Auslegung des Neutralitätsrechts sorgte für Verstimmungen bei NATO-Partnern und EU-Mitgliedern.\n\nKritiker der Gesetzesänderung warnen, dass die Schweiz damit einen zentralen Pfeiler ihrer außenpolitischen Identität opfert. Befürworter hingegen argumentieren, das neue Regelwerk ermögliche eine wertebasierte Außenpolitik, ohne die formale Neutralität des Landes aufzugeben.",
+          "tag": "Neutralität",
+          "emoji": "🇨🇭",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-1",
-          "titel": "Myanmar: Militär bombardiert Hochzeit und Schule",
-          "zusammenfassung": "Myanmars Militärjunta hat in den vergangenen Tagen mehrere Luftangriffe auf zivile Ziele im Südosten des Landes geflogen und dabei Dutzende Menschen getötet. Zu den getroffenen Orten zählen eine Hochzeitsfeier und eine Schule.",
-          "bedeutung": "Die Angriffe verdeutlichen das anhaltende Muster gezielter Gewalt gegen die Zivilbevölkerung durch die Junta und erhöhen den Druck auf die internationale Gemeinschaft, wirksamer zu reagieren.",
-          "hintergrund": "Seit dem Militärputsch im Februar 2021 führt die Junta einen brutal geführten Bürgerkrieg gegen Widerstandskräfte und ethnische Milizen. Luftangriffe auf zivile Gebiete haben sich dabei zu einem systematischen Mittel der Einschüchterung entwickelt.\n\nDie UN und Menschenrechtsorganisationen dokumentieren fortlaufend Kriegsverbrechen, doch effektive internationale Sanktionsmechanismen fehlen weitgehend. Die jüngsten Angriffe könnten erneut Forderungen nach einem Waffenembargo und einer Befassung des UN-Sicherheitsrats laut werden lassen.",
-          "tag": "Myanmar-Konflikt",
-          "emoji": "💣",
+          "titel": "Huthi-Angriffe auf saudische Gasanlagen und Hafen Dschidda",
+          "zusammenfassung": "Die jemenitischen Huthi-Rebellen haben nach eigenen Angaben Gasanlagen sowie den strategisch wichtigen Hafen von Dschidda in Saudi-Arabien attackiert. Die saudi-geführte Koalition reagierte mit Angriffen auf den von den Huthis kontrollierten Hafen Ras Isa im Jemen.",
+          "bedeutung": "Angriffe auf saudische Energieinfrastruktur und einen der bedeutendsten Häfen der Region können globale Energiemärkte und Lieferketten destabilisieren.",
+          "hintergrund": "Die Huthis weiten ihre Angriffe auf die arabische Halbinsel trotz anhaltender Gegenschläge der saudi-geführten Koalition aus. Seit Monaten eskaliert die Gruppe ihre Operationen, die sie selbst als Reaktion auf den Gaza-Konflikt und die Unterstützung Israels durch westliche und arabische Staaten bezeichnet.\n\nAngriffe auf saudische Häfen und Energieanlagen haben in der Vergangenheit zu kurzfristigen Ausschlägen bei den Ölpreisen geführt. Die jüngste Eskalation dürfte die ohnehin angespannte Sicherheitslage am Roten Meer und im Persischen Golf weiter verschärfen.",
+          "tag": "Jemenkonflikt",
+          "emoji": "🛢️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "politik-2",
-          "titel": "Duterte vor Gericht: Phillipinen verarbeiten blutige Drogenkriegs-Ära",
-          "zusammenfassung": "Der Mordprozess gegen den früheren philippinischen Präsidenten Rodrigo Duterte wird Tausenden Opfern seines umstrittenen Anti-Drogen-Feldzugs erstmals die Chance auf juristische Aufarbeitung bieten. Das Verfahren öffnet erneut die Wunden einer der tödlichsten innenpolitischen Kampagnen der jüngeren Regionalgeschichte.",
-          "bedeutung": "Der Prozess ist ein Präzedenzfall dafür, ob auch mächtige Staatsoberhäupter für außergerichtliche Tötungen im eigenen Land zur Rechenschaft gezogen werden können.",
-          "hintergrund": "Während Dutertes Amtszeit von 2016 bis 2022 kamen Schätzungen zufolge zwischen 12.000 und 30.000 Menschen bei Polizeieinsätzen oder durch Todesschwadronen ums Leben. Die internationale Gemeinschaft und Menschenrechtsorganisationen kritisierten die Kampagne von Beginn an als staatlich sanktionierten Massenmord.\n\nDer Internationale Strafgerichtshof hatte bereits Ermittlungen aufgenommen; das nun wieder aufgenommene Verfahren auf nationaler Ebene zeigt, dass auch die philippinische Justiz zunehmend Druck verspürt, die Straflosigkeit zu beenden. Der Ausgang des Prozesses dürfte weitreichende Signalwirkung für die Rechenschaftspflicht von Regierungen in Südostasien entfalten.",
-          "tag": "Strafverfolgung",
-          "emoji": "⚖️",
-          "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -49,36 +38,36 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "Energiekosten steigen um 26 Prozent: Iran-Krieg treibt Gaspreise",
-          "zusammenfassung": "In Großbritannien und weiteren europäischen Ländern werden die Energierechnungen für Millionen Haushalte im Januar 2027 um bis zu 26 Prozent in die Höhe schnellen. Als Hauptursache gilt ein durch den Iran-Krieg ausgelöster Schock an den internationalen Gasmärkten.",
-          "bedeutung": "Der Energiepreisanstieg trifft einkommensschwache Haushalte besonders hart und könnte die ohnehin fragile Konjunkturerholung in Europa erneut gefährden.",
-          "hintergrund": "Der bewaffnete Konflikt im Nahen Osten hat die Versorgungsunsicherheit an den globalen Energiemärkten erheblich verstärkt. Flüssiggaslieferungen aus der Golfregion sind teurer und unsicherer geworden, was die Speicherpreise in Europa in die Höhe treibt.\n\nPolitisch geraten Regierungen unter Zugzwang: Subventionen, Preisdeckel oder Direkthilfen für vulnerable Bevölkerungsgruppen werden in mehreren Ländern diskutiert. Die Entwicklung zeigt einmal mehr, wie abhängig die europäische Wirtschaft von geopolitischer Stabilität in der Rohstoffversorgung bleibt.",
-          "tag": "Energiekrise",
+          "titel": "IEA warnt vor weiteren Energiepreisschüben bei hartem Winter",
+          "zusammenfassung": "Der Chef der Internationalen Energieagentur, Fatih Birol, mahnt, ein strenger Winter in Europa könnte die Energiepreise auf ein neues Niveau treiben. Eine Rückkehr zu den Verhältnissen vor dem Ukraine-Krieg hält er für ausgeschlossen.",
+          "bedeutung": "Die Warnung der IEA unterstreicht die strukturelle Fragilität der europäischen Energieversorgung und hat direkte Folgen für Haushalte, Industrie und die Inflationsentwicklung im Euroraum.",
+          "hintergrund": "Europa hat seit dem russischen Einmarsch in die Ukraine erhebliche Anstrengungen unternommen, um seine Abhängigkeit von russischem Gas zu reduzieren – durch den Ausbau von LNG-Importen, Energieeinsparungen und erneuerbare Energien. Dennoch bleibt die Versorgungslage angespannt, insbesondere wenn die Temperaturen deutlich unter den saisonalen Durchschnitt fallen.\n\nFür viele europäische Volkswirtschaften wäre ein erneuter starker Preisanstieg ein erhebliches konjunkturelles Risiko. Regierungen stehen vor dem Dilemma, Haushalte zu entlasten, ohne die öffentlichen Finanzen weiter zu belasten.",
+          "tag": "Energiepreise",
           "emoji": "🔥",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "KI verändert US-Handel: Gewerkschaften fordern Schutzregeln",
-          "zusammenfassung": "Zum Auftakt der amerikanischen Weihnachtseinkaufssaison häufen sich Belege, dass künstliche Intelligenz den Einzelhandel grundlegend umgestaltet. Arbeitnehmervertreter und Verbraucherschützer verlangen dringend gesetzliche Leitplanken.",
-          "bedeutung": "Die rasche KI-Durchdringung im Retail-Sektor berührt die Beschäftigungssituation von Millionen Arbeitnehmern und stellt die Frage, wer die Gewinne technologischer Effizienz trägt.",
-          "hintergrund": "Amerikanische Handelsketten setzen KI-Systeme inzwischen entlang der gesamten Wertschöpfungskette ein – von der personalisierten Preisgestaltung über automatisierte Lagerabläufe bis hin zu Chatbot-basiertem Kundenservice. Kritiker warnen vor einer beschleunigten Verdrängung einfacher Tätigkeiten.\n\nGleichzeitig beleuchten Verbraucherschutzgruppen, wie algorithmische Preisdiskriminierung bestimmte Kundengruppen benachteiligen kann. Die politische Debatte über KI-Regulierung in Wirtschaft und Arbeitswelt gewinnt damit auch in den USA an Schärfe – bislang ohne konkretes gesetzgeberisches Ergebnis.",
-          "tag": "KI & Arbeit",
+          "titel": "KI-Boom: Wer profitiert vom neuen Goldenen Zeitalter?",
+          "zusammenfassung": "Die rasante Expansion der Künstlichen Intelligenz schafft gewaltige Reichtümer – konzentriert bei wenigen Gründern und Kapitalgebern. Ökonomen und Analysten streiten darüber, ob der KI-Boom letztlich breiter gesellschaftlich wirkt oder die Ungleichheit verschärft.",
+          "bedeutung": "Die Verteilungsfrage rund um KI-Gewinne wird zu einer der prägenden wirtschaftspolitischen Debatten der kommenden Jahre – mit Implikationen für Steuerpolitik, Regulierung und soziale Stabilität.",
+          "hintergrund": "Unternehmen wie Anthropic haben ihre Gründer zu Milliardären gemacht, während die breite Belegschaft und kleine Betriebe bislang nur begrenzt von Produktivitätsgewinnen profitieren. Historische Vergleiche mit dem amerikanischen Gilded Age des späten 19. Jahrhunderts drängen sich auf, als technologische Innovationen ebenfalls enorme Vermögen konzentrierten.\n\nAndere Stimmen betonen das Potenzial: Kleine und mittlere Unternehmen könnten durch KI-Tools Effizienzsprünge erzielen, die bislang nur Großkonzernen zugänglich waren. Wie diese Chancen verteilt werden, hängt maßgeblich von politischen Weichenstellungen ab.",
+          "tag": "Künstliche Intelligenz",
           "emoji": "🤖",
           "quelle": "The Guardian",
-          "quelle_url": "https://www.theguardian.com/us-news/2026/nov/27/ai-retailer-consumer-guardrails"
+          "quelle_url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality"
         },
         {
           "id": "wirtschaft-2",
-          "titel": "Schwarzer Freitag: Rabatte oft trügerisch, Studie enthüllt",
-          "zusammenfassung": "Ein US-Thinktank hat festgestellt, dass zwei Drittel der als Black-Friday-Angebote beworbenen Produkte auf Amazon in den Vormonaten zum gleichen oder günstigeren Preis erhältlich waren. Amazon weist die Vorwürfe zurück.",
-          "bedeutung": "Der Befund untergräbt das Vertrauen in eines der kommerziell bedeutendsten Einkaufsereignisse des Jahres und nährt die Debatte über irreführende Rabattkommunikation im Online-Handel.",
-          "hintergrund": "Phänomene wie Preismanipulation rund um Verkaufsaktionen sind aus europäischen Märkten bekannt und haben dort bereits zu verschärften Transparenzpflichten geführt. In den USA hingegen fehlen vergleichbare verbindliche Regelungen weitgehend.\n\nFür Plattformen wie Amazon steht viel auf dem Spiel: Das Vertrauen der Verbraucher in die Echtheit von Rabatten ist eine wichtige Grundlage des Geschäftsmodells. Sollte sich der politische Druck erhöhen, könnten regulatorische Maßnahmen das gesamte Ökosystem saisonaler Online-Verkaufsaktionen verändern.",
-          "tag": "Verbraucherschutz",
-          "emoji": "🛒",
-          "quelle": "The Guardian",
-          "quelle_url": "https://www.theguardian.com/global/2026/nov/27/amazon-sale-deals-deceive-customers-black-friday-cyber-monday"
+          "titel": "Bildung schützt kaum: Einkommensstrafe für Studierende aus ärmeren Haushalten",
+          "zusammenfassung": "Absolventen aus einkommensschwachen Verhältnissen verdienen laut einer Studie der britischen Denkfabrik Resolution Foundation zehn Jahre nach dem Studium im Schnitt 13 Prozent weniger als Gleichaltrige aus privilegierteren Familien. Das Phänomen zeigt sich trotz vergleichbarer Abschlüsse.",
+          "bedeutung": "Die Befunde belegen, dass formale Bildung allein soziale Ungleichheit nicht auflöst – eine Erkenntnis mit Sprengkraft für Bildungs- und Arbeitsmarktpolitik weit über Großbritannien hinaus.",
+          "hintergrund": "Als Ursachen gelten unterschiedliche Netzwerke, weniger Zugang zu unbezahlten Praktika und Unterschiede bei der Studienfachwahl. Wer aus einem wohlhabenden Elternhaus kommt, kann es sich eher leisten, anfangs schlecht bezahlte, aber karrierefördernde Stellen anzunehmen.\n\nDie Studie reiht sich in eine wachsende internationale Forschungsliteratur ein, die zeigt, dass der sozioökonomische Hintergrund der Eltern die Einkommenschancen ihrer Kinder stärker prägt als weithin angenommen – ein Befund, der Forderungen nach gezielteren staatlichen Förderinstrumenten Auftrieb gibt.",
+          "tag": "Soziale Mobilität",
+          "emoji": "🎓",
+          "quelle": "BBC",
+          "quelle_url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -89,36 +78,25 @@
       "stories": [
         {
           "id": "boerse-0",
-          "titel": "Spanier De Cos soll Lagarde an EZB-Spitze folgen",
-          "zusammenfassung": "Pablo Hernández de Cos, Gouverneur der spanischen Zentralbank, gilt nach Reuters-Informationen als designierter Nachfolger von Christine Lagarde an der Spitze der Europäischen Zentralbank. Er übernähme das Amt in einer Phase politischer Unsicherheit und schwächelnden Wachstums.",
-          "bedeutung": "Der Führungswechsel an der EZB fällt in eine kritische Phase der europäischen Geldpolitik und wird die Zinsstrategie der Eurozone maßgeblich prägen.",
-          "hintergrund": "Die EZB steht vor dem Dilemma, zwischen hartnäckiger Restzinflation und einer abkühlenden Konjunktur zu navigieren. Der Iran-Krieg hat die Energiepreise erneut hochgetrieben und die geldpolitischen Spielräume verengt.\n\nDe Cos gilt als pragmatischer Ökonom mit solider akademischer und institutioneller Erfahrung. Märkte werden seine ersten Signale zur Zinspolitik genau beobachten – insbesondere, ob er eine eher taubenhaftere oder restriktivere Linie als Lagarde einschlagen wird.",
-          "tag": "Geldpolitik",
+          "titel": "Bank of Japan: Kerninflation könnte 2027 über drei Prozent steigen",
+          "zusammenfassung": "Der Gouverneur der Bank of Japan, Kazuo Ueda, warnte, die monatliche Kerninflation könnte im Jahr 2027 die Marke von drei Prozent überschreiten. Als Treiber nennt er hohe Erzeugerpreise, gestiegene Ölkosten und die anhaltende Yen-Schwäche.",
+          "bedeutung": "Eine nachhaltig höhere Inflation in Japan würde den Druck auf die Zentralbank erhöhen, die ultralockere Geldpolitik zu beenden – mit potenziell weitreichenden Folgen für globale Anleihemärkte und Carry-Trades.",
+          "hintergrund": "Japan hat jahrzehntelang mit Deflation gekämpft; die jüngste Inflationsdynamik ist für die Notenbank Neuland. Der Erzeugerpreisindex liegt laut Ueda bei rund sieben Prozent – befeuert durch die globale Nachfrage nach KI-Infrastruktur, hohe Energiepreise und die Abwertung des Yen gegenüber dem Dollar.\n\nMärkte beobachten die Bank of Japan genau: Jede Zinswende könnte globale Kapitalflüsse umlenken, da japanische Investoren traditionell große Positionen in ausländischen Anleihen und Aktien halten. Eine Rückkehr dieses Kapitals nach Japan würde Druck auf US-Staatsanleihen und europäische Rentenmärkte erzeugen.",
+          "tag": "Zinspolitik Japan",
           "emoji": "🏦",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html"
+          "quelle_url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
         },
         {
           "id": "boerse-1",
-          "titel": "S&P 500 in Korrektur: Ist eine Rezession wirklich unvermeidbar?",
-          "zusammenfassung": "Der amerikanische Leitindex S&P 500 befindet sich nach einem ausgeprägten November-Rückgang in einer technischen Korrektur von mehr als zehn Prozent. Historische Daten zeigen jedoch, dass Korrekturen keineswegs zwingend in Bärenmärkten oder Rezessionen enden.",
-          "bedeutung": "Für internationale Anleger und Pensionsfonds ist die Frage, ob die Korrektur ein kurzfristiges Phänomen oder ein tieferer Strukturbruch ist, von unmittelbarer Relevanz.",
-          "hintergrund": "Die Verkaufswelle speist sich aus einem Cocktail von Faktoren: gestiegene Energiepreise infolge des Iran-Konflikts, Inflationssorgen, geldpolitische Unsicherheit unter dem neuen Fed-Vorsitzenden Kevin Warsh und extreme Volatilität bei Einzelwerten wie Nvidia.\n\nHistorisch betrachtet folgten auf rund die Hälfte aller Korrekturen seit 1945 keine Bärenmärkte. Entscheidend dürften nun die nächsten Wirtschaftsdaten und die Kommunikation der Federal Reserve sein, um zu beurteilen, ob die Korrektur Auftakt zu einer tieferen Talfahrt oder eine gesunde Konsolidierung ist.",
-          "tag": "Aktienmarkt",
-          "emoji": "📉",
+          "titel": "Saudi-Arabien drosselt Tempo bei Vision-2030-Megaprojekten",
+          "zusammenfassung": "Das Königreich Saudi-Arabien justiert seine Investitionsstrategie für das ambitionierte Transformationsprogramm Vision 2030 neu. Statt maximaler Ausgabengeschwindigkeit soll künftig Kostendisziplin im Vordergrund stehen, wie Wirtschaftsminister Faisal Alibrahim erklärte.",
+          "bedeutung": "Die Kurskorrektur bei Vision 2030 signalisiert fiskalischen Realismus und könnte die Auftragslage internationaler Baukonzerne, Rüstungslieferanten und Infrastrukturinvestoren erheblich beeinflussen.",
+          "hintergrund": "Vision 2030 umfasst Megaprojekte wie die Zukunftsstadt Neom, Tourismuszentren am Roten Meer und einen massiven Ausbau des Nicht-Öl-Sektors. Zuletzt mehren sich Berichte, dass Zeitpläne gestreckt und Budgets gekürzt werden – Reaktion auf gefallene Ölpreise und gestiegene Baukosten.\n\nDer strategische Schwenk kommt auch vor dem Hintergrund geopolitischer Unsicherheiten: Houthi-Angriffe auf Infrastruktur und die angespannte Sicherheitslage am Roten Meer belasten die Planbarkeit der Großprojekte. Für internationale Investoren stellt sich die Frage, welche Vorhaben Priorität behalten und welche auf Eis gelegt werden.",
+          "tag": "Vision 2030",
+          "emoji": "🏗️",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html"
-        },
-        {
-          "id": "boerse-2",
-          "titel": "Chinas Fabriken profitieren – KI-Boom bestimmt die Gewinner",
-          "zusammenfassung": "Chinesische Industrieunternehmen verzeichnen wieder steigende Gewinne, doch der Aufschwung verteilt sich sehr ungleich: KI-bezogene Fertigung und Exporte boomen, während Binnenkonsum und Immobilienwirtschaft weiter stagnieren.",
-          "bedeutung": "Chinas zweigeteilte Wirtschaftsentwicklung beeinflusst globale Lieferketten, Rohstoffpreise und die strategische Konkurrenz zwischen den USA und China im Technologiesektor.",
-          "hintergrund": "Die Volksrepublik hat sich als zentraler Zulieferer für KI-Hardware-Komponenten positioniert, auch wenn westliche Exportkontrollen den Zugang zu Spitzenhalbleitern beschränken. Unternehmen, die in der KI-Lieferkette aktiv sind, profitieren überproportional von der globalen Nachfrage.\n\nGleichzeitig bleibt die Binnenwirtschaft schwach: Chinesische Verbraucher halten sich mit Ausgaben zurück, und der Immobilienmarkt hat seinen Boden noch nicht sicher gefunden. Die strukturelle Schieflage erschwert Pekings Bemühungen, das Wachstum auf eine breitere Basis zu stellen.",
-          "tag": "China-Wirtschaft",
-          "emoji": "🏭",
-          "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html"
+          "quelle_url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html"
         }
       ]
     }
