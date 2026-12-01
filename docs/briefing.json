@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T04:18:36.651637+00:00",
-  "datum": "Montag, 30. November 2026",
+  "generated_at": "2026-12-01T11:56:32.188557+00:00",
+  "datum": "Dienstag, 1. Dezember 2026",
   "ressorts": [
     {
       "id": "politik",
@@ -9,25 +9,25 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "Schweiz lockert strikte Rüstungsexportregeln per Volksabstimmung",
-          "zusammenfassung": "Die Schweizer Bevölkerung hat in einem Referendum für eine Lockerung der Waffenexportgesetze gestimmt. Künftig dürfen Rüstungsgüter auch an 36 westliche Staaten geliefert werden, die sich in einem bewaffneten Konflikt befinden.",
-          "bedeutung": "Das Votum stellt einen historischen Wendepunkt für die traditionelle Neutralitätspolitik der Schweiz dar und könnte die europäische Rüstungsversorgung – insbesondere im Ukraine-Kontext – spürbar beeinflussen.",
-          "hintergrund": "Die Schweiz stand seit Beginn des russischen Angriffskriegs auf die Ukraine unter internationalem Druck, da sie die Weitergabe von in der Schweiz produzierter Munition an die Ukraine durch Drittstaaten blockierte. Die strikte Auslegung des Neutralitätsrechts sorgte für Verstimmungen bei NATO-Partnern und EU-Mitgliedern.\n\nKritiker der Gesetzesänderung warnen, dass die Schweiz damit einen zentralen Pfeiler ihrer außenpolitischen Identität opfert. Befürworter hingegen argumentieren, das neue Regelwerk ermögliche eine wertebasierte Außenpolitik, ohne die formale Neutralität des Landes aufzugeben.",
-          "tag": "Neutralität",
-          "emoji": "🇨🇭",
+          "titel": "Kim trifft Xi in Peking – zweites Gipfeltreffen 2026",
+          "zusammenfassung": "Nordkoreas Machthaber Kim Jong Un ist zu einem Staatsbesuch in Peking eingetroffen und hat sich erneut mit Chinas Präsident Xi Jinping getroffen. Es ist bereits das zweite persönliche Gespräch der beiden in diesem Jahr.",
+          "bedeutung": "Das Treffen signalisiert eine weitere Vertiefung der strategischen Allianz zwischen Pjöngjang und Peking zu einem Zeitpunkt erhöhter geopolitischer Spannungen.",
+          "hintergrund": "Das Jahr 2026 markiert eine auffällige Intensivierung der Kontakte zwischen China und Nordkorea. Nachdem Xi im Juni Pjöngjang besucht hatte, reist Kim nun seinerseits in die chinesische Hauptstadt – ein Rhythmus, der in der Vergangenheit selten war und auf einen gezielten Ausbau der bilateralen Beziehungen hindeutet.\n\nIm Kontext anhaltender westlicher Sanktionen gegen Nordkorea und eines zunehmend angespannten Verhältnisses zwischen Washington und Peking gewinnt die Achse Pjöngjang–Peking an strategischem Gewicht. Beobachter rechnen damit, dass wirtschaftliche Unterstützung sowie Abstimmungen zu Rüstungs- und Nuklearfragen im Mittelpunkt der Gespräche stehen.",
+          "tag": "Geopolitik",
+          "emoji": "🤝",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-1",
-          "titel": "Huthi-Angriffe auf saudische Gasanlagen und Hafen Dschidda",
-          "zusammenfassung": "Die jemenitischen Huthi-Rebellen haben nach eigenen Angaben Gasanlagen sowie den strategisch wichtigen Hafen von Dschidda in Saudi-Arabien attackiert. Die saudi-geführte Koalition reagierte mit Angriffen auf den von den Huthis kontrollierten Hafen Ras Isa im Jemen.",
-          "bedeutung": "Angriffe auf saudische Energieinfrastruktur und einen der bedeutendsten Häfen der Region können globale Energiemärkte und Lieferketten destabilisieren.",
-          "hintergrund": "Die Huthis weiten ihre Angriffe auf die arabische Halbinsel trotz anhaltender Gegenschläge der saudi-geführten Koalition aus. Seit Monaten eskaliert die Gruppe ihre Operationen, die sie selbst als Reaktion auf den Gaza-Konflikt und die Unterstützung Israels durch westliche und arabische Staaten bezeichnet.\n\nAngriffe auf saudische Häfen und Energieanlagen haben in der Vergangenheit zu kurzfristigen Ausschlägen bei den Ölpreisen geführt. Die jüngste Eskalation dürfte die ohnehin angespannte Sicherheitslage am Roten Meer und im Persischen Golf weiter verschärfen.",
-          "tag": "Jemenkonflikt",
-          "emoji": "🛢️",
+          "titel": "Kabila-Rebellen rücken vor: Tausende fliehen nach Burundi",
+          "zusammenfassung": "Seit der ehemalige kongolesische Präsident Joseph Kabila die Führung einer neuen Rebellenallianz im Osten der Demokratischen Republik Kongo übernommen hat, verzeichnen die Aufständischen ihren bisher größten territorialen Vorstoß. Tausende Zivilisten suchen Schutz im Nachbarland Burundi.",
+          "bedeutung": "Die Entwicklung droht die ohnehin instabile Großregion der Afrikanischen Großen Seen weiter zu destabilisieren und eine neue humanitäre Krise auszulösen.",
+          "hintergrund": "Die Demokratische Republik Kongo leidet seit Jahrzehnten unter bewaffneten Konflikten im Osten des Landes. Kabilas Rückkehr als Rebellenführer – nach seiner Amtszeit als Staatspräsident – verleiht dem Konflikt eine neue, unübersichtliche Dimension, da er über weitreichende Netzwerke und Ressourcen verfügt.\n\nDie Flüchtlingsströme Richtung Burundi belasten ein Land, das selbst zu den ärmsten der Welt zählt. Internationale Hilfsorganisationen warnen vor einer drohenden Versorgungskrise, während die Vereinten Nationen zu einer sofortigen Waffenruhe aufrufen.",
+          "tag": "Konflikt",
+          "emoji": "🚨",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -38,36 +38,36 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "IEA warnt vor weiteren Energiepreisschüben bei hartem Winter",
-          "zusammenfassung": "Der Chef der Internationalen Energieagentur, Fatih Birol, mahnt, ein strenger Winter in Europa könnte die Energiepreise auf ein neues Niveau treiben. Eine Rückkehr zu den Verhältnissen vor dem Ukraine-Krieg hält er für ausgeschlossen.",
-          "bedeutung": "Die Warnung der IEA unterstreicht die strukturelle Fragilität der europäischen Energieversorgung und hat direkte Folgen für Haushalte, Industrie und die Inflationsentwicklung im Euroraum.",
-          "hintergrund": "Europa hat seit dem russischen Einmarsch in die Ukraine erhebliche Anstrengungen unternommen, um seine Abhängigkeit von russischem Gas zu reduzieren – durch den Ausbau von LNG-Importen, Energieeinsparungen und erneuerbare Energien. Dennoch bleibt die Versorgungslage angespannt, insbesondere wenn die Temperaturen deutlich unter den saisonalen Durchschnitt fallen.\n\nFür viele europäische Volkswirtschaften wäre ein erneuter starker Preisanstieg ein erhebliches konjunkturelles Risiko. Regierungen stehen vor dem Dilemma, Haushalte zu entlasten, ohne die öffentlichen Finanzen weiter zu belasten.",
-          "tag": "Energiepreise",
-          "emoji": "🔥",
+          "titel": "USA warnen Unternehmen vor Geschäften in China",
+          "zusammenfassung": "Die US-Regierung hat eine seltene offizielle Warnung herausgegeben, in der amerikanische Firmen auf gestiegene Risiken bei Geschäftstätigkeiten in China hingewiesen werden. Dies geschieht trotz der öffentlich betonten persönlichen Beziehung zwischen Präsident Trump und seinem chinesischen Amtskollegen Xi.",
+          "bedeutung": "Die Warnung verdeutlicht, dass wirtschaftliche und geopolitische Spannungen zwischen den USA und China trotz diplomatischer Gesten auf hohem Niveau fortbestehen.",
+          "hintergrund": "Derartige offizielle Risikohinweise der US-Regierung gegenüber einem einzelnen Land sind ungewöhnlich und haben erfahrungsgemäß erhebliche Auswirkungen auf Investitionsentscheidungen multinationaler Konzerne. Konkret werden Bedenken hinsichtlich rechtlicher Willkür, Datensicherheit und der Gefahr von Geschäftsgeheimnisdiebstahl angeführt.\n\nDie Maßnahme steht in einem gewissen Widerspruch zu Trumps wiederholt betonter persönlicher Diplomatie mit Xi Jinping. Analysten sehen darin einen Beleg dafür, dass die strukturellen Rivalitäten zwischen beiden Ländern – insbesondere in Technologie und Handel – durch persönliche Sympathien auf Führungsebene kaum überbrückt werden können.",
+          "tag": "US-China",
+          "emoji": "⚠️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "KI-Boom: Wer profitiert vom neuen Goldenen Zeitalter?",
-          "zusammenfassung": "Die rasante Expansion der Künstlichen Intelligenz schafft gewaltige Reichtümer – konzentriert bei wenigen Gründern und Kapitalgebern. Ökonomen und Analysten streiten darüber, ob der KI-Boom letztlich breiter gesellschaftlich wirkt oder die Ungleichheit verschärft.",
-          "bedeutung": "Die Verteilungsfrage rund um KI-Gewinne wird zu einer der prägenden wirtschaftspolitischen Debatten der kommenden Jahre – mit Implikationen für Steuerpolitik, Regulierung und soziale Stabilität.",
-          "hintergrund": "Unternehmen wie Anthropic haben ihre Gründer zu Milliardären gemacht, während die breite Belegschaft und kleine Betriebe bislang nur begrenzt von Produktivitätsgewinnen profitieren. Historische Vergleiche mit dem amerikanischen Gilded Age des späten 19. Jahrhunderts drängen sich auf, als technologische Innovationen ebenfalls enorme Vermögen konzentrierten.\n\nAndere Stimmen betonen das Potenzial: Kleine und mittlere Unternehmen könnten durch KI-Tools Effizienzsprünge erzielen, die bislang nur Großkonzernen zugänglich waren. Wie diese Chancen verteilt werden, hängt maßgeblich von politischen Weichenstellungen ab.",
-          "tag": "Künstliche Intelligenz",
-          "emoji": "🤖",
-          "quelle": "The Guardian",
-          "quelle_url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality"
+          "titel": "Nvidia-Chef vor US-Kongress: Fragen zu China-Spionage",
+          "zusammenfassung": "Jensen Huang, Vorstandsvorsitzender des Chipherstellers Nvidia, ist hinter verschlossenen Türen vom US-Kongress befragt worden. Im Mittelpunkt standen mutmaßliche Verbindungen zu chinesischen Geheimdienstaktivitäten.",
+          "bedeutung": "Der Fall berührt zentrale Fragen der nationalen Sicherheit im KI-Chip-Sektor und könnte weitreichende politische und regulatorische Konsequenzen für die US-Technologiebranche nach sich ziehen.",
+          "hintergrund": "Nvidia ist als weltweiter Marktführer bei KI-Beschleunigungschips in das Fadenkreuz geopolitischer Auseinandersetzungen geraten. US-Behörden untersuchen, ob chinesische Akteure versucht haben, über Mitarbeiter oder andere Kanäle an sensible Technologie oder Informationen zu gelangen.\n\nFür die Trump-Regierung ist die Angelegenheit heikel: Einerseits hat sie Nvidia als strategisch wichtiges US-Unternehmen positioniert, andererseits versucht sie, einen strengen Kurs gegenüber China in Technologiefragen zu fahren. Wie Huang die Befragung übersteht, dürfte das Verhältnis zwischen Silicone Valley und Washington nachhaltig prägen.",
+          "tag": "KI-Sicherheit",
+          "emoji": "🔬",
+          "quelle": "BBC",
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-2",
-          "titel": "Bildung schützt kaum: Einkommensstrafe für Studierende aus ärmeren Haushalten",
-          "zusammenfassung": "Absolventen aus einkommensschwachen Verhältnissen verdienen laut einer Studie der britischen Denkfabrik Resolution Foundation zehn Jahre nach dem Studium im Schnitt 13 Prozent weniger als Gleichaltrige aus privilegierteren Familien. Das Phänomen zeigt sich trotz vergleichbarer Abschlüsse.",
-          "bedeutung": "Die Befunde belegen, dass formale Bildung allein soziale Ungleichheit nicht auflöst – eine Erkenntnis mit Sprengkraft für Bildungs- und Arbeitsmarktpolitik weit über Großbritannien hinaus.",
-          "hintergrund": "Als Ursachen gelten unterschiedliche Netzwerke, weniger Zugang zu unbezahlten Praktika und Unterschiede bei der Studienfachwahl. Wer aus einem wohlhabenden Elternhaus kommt, kann es sich eher leisten, anfangs schlecht bezahlte, aber karrierefördernde Stellen anzunehmen.\n\nDie Studie reiht sich in eine wachsende internationale Forschungsliteratur ein, die zeigt, dass der sozioökonomische Hintergrund der Eltern die Einkommenschancen ihrer Kinder stärker prägt als weithin angenommen – ein Befund, der Forderungen nach gezielteren staatlichen Förderinstrumenten Auftrieb gibt.",
-          "tag": "Soziale Mobilität",
-          "emoji": "🎓",
+          "titel": "Thames Water: Gläubiger legen Rettungsplan vor",
+          "zusammenfassung": "Die Gläubiger des kriselnden britischen Wasserversorgers Thames Water haben in letzter Minute ein Sanierungskonzept vorgelegt. Es sieht unter anderem einen Schuldenverzicht von 40 Prozent auf die bestehenden Verbindlichkeiten von 17 Milliarden Pfund sowie frische Mittel und eine Rücklage für künftige Bußgelder vor.",
+          "bedeutung": "Die Zukunft des größten britischen Wasserversorgers, der Millionen Haushalte beliefert, hängt an diesem Plan – ein Scheitern hätte unmittelbare Konsequenzen für die öffentliche Infrastruktur.",
+          "hintergrund": "Thames Water steckt seit Monaten in einer schweren Finanz- und Reputationskrise. Neben dem Schuldenberg kämpft das Unternehmen mit milliardenschweren Investitionsstaus, Lecks im Leitungsnetz und mehreren aufsehenerregenden Umweltskandalen rund um ungeklärte Abwassereinleitungen in britische Gewässer.\n\nDer nun vorgelegte Plan der Gläubiger ist ein Versuch, eine staatliche Übernahme oder Insolvenz zu vermeiden. Die britische Regierung und die Regulierungsbehörde Ofwat müssen dem Vorhaben zustimmen und werden dabei abwägen, ob private Finanziers oder letztlich die Steuerzahler für die Sanierung des maroden Systems aufkommen sollen.",
+          "tag": "Infrastruktur",
+          "emoji": "💧",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,25 +78,36 @@
       "stories": [
         {
           "id": "boerse-0",
-          "titel": "Bank of Japan: Kerninflation könnte 2027 über drei Prozent steigen",
-          "zusammenfassung": "Der Gouverneur der Bank of Japan, Kazuo Ueda, warnte, die monatliche Kerninflation könnte im Jahr 2027 die Marke von drei Prozent überschreiten. Als Treiber nennt er hohe Erzeugerpreise, gestiegene Ölkosten und die anhaltende Yen-Schwäche.",
-          "bedeutung": "Eine nachhaltig höhere Inflation in Japan würde den Druck auf die Zentralbank erhöhen, die ultralockere Geldpolitik zu beenden – mit potenziell weitreichenden Folgen für globale Anleihemärkte und Carry-Trades.",
-          "hintergrund": "Japan hat jahrzehntelang mit Deflation gekämpft; die jüngste Inflationsdynamik ist für die Notenbank Neuland. Der Erzeugerpreisindex liegt laut Ueda bei rund sieben Prozent – befeuert durch die globale Nachfrage nach KI-Infrastruktur, hohe Energiepreise und die Abwertung des Yen gegenüber dem Dollar.\n\nMärkte beobachten die Bank of Japan genau: Jede Zinswende könnte globale Kapitalflüsse umlenken, da japanische Investoren traditionell große Positionen in ausländischen Anleihen und Aktien halten. Eine Rückkehr dieses Kapitals nach Japan würde Druck auf US-Staatsanleihen und europäische Rentenmärkte erzeugen.",
-          "tag": "Zinspolitik Japan",
-          "emoji": "🏦",
+          "titel": "Eurozone-Inflation sinkt – Zinserhöhung bleibt dennoch wahrscheinlich",
+          "zusammenfassung": "Die Inflationsrate in der Eurozone ist von ihrem Dreijahreshoch zurückgegangen, doch Ökonomen erwarten weiterhin eine baldige Leitzinsanhebung durch die Europäische Zentralbank. Treiber der anhaltend hohen Preise sind vor allem Energiekosten infolge des Krieges im Nahen Osten und des Russland-Ukraine-Konflikts.",
+          "bedeutung": "Jede Zinsänderung der EZB hat unmittelbare Auswirkungen auf Kreditmärkte, Staatsanleihen und die Wirtschaftsdynamik in der gesamten Eurozone.",
+          "hintergrund": "Die europäischen Volkswirtschaften leiden unter einem doppelten Energiepreisschock: Sowohl der anhaltende Krieg in der Ukraine als auch der Konflikt im Nahen Osten treiben die Importkosten für Öl und Gas in die Höhe. Trotz des leichten Rückgangs der Gesamtinflation bleibt die Kerninflation hartnäckig erhöht.\n\nFür die EZB bedeutet dies ein klassisches Dilemma: Eine Zinserhöhung dämpft die Inflation, bremst aber gleichzeitig das ohnehin schwache Wirtschaftswachstum in Ländern wie Deutschland und Frankreich. Märkte preisen derzeit eine moderate Anhebung noch im ersten Quartal 2027 ein.",
+          "tag": "EZB",
+          "emoji": "📈",
+          "quelle": "CNBC",
+          "quelle_url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+        },
+        {
+          "id": "boerse-1",
+          "titel": "Bank of Japan warnt vor Inflation über 3% – Zinswende erwartet",
+          "zusammenfassung": "Der Gouverneur der Bank of Japan, Kazuo Ueda, hat signalisiert, dass die monatliche Kerninflation im Jahr 2027 die Marke von drei Prozent überschreiten könnte. Als Treiber nennt die Zentralbank hohe Erzeugerpreise, KI-bedingte Nachfrage, teures Öl und die schwache Yen-Entwicklung.",
+          "bedeutung": "Steigende Zinserwartungen in Japan bewegen globale Anleihemärkte und den Yen-Kurs und haben damit Ausstrahlungseffekte auf internationale Kapitalflüsse.",
+          "hintergrund": "Japan galt lange als Hort ultraniederer Zinsen – eine Politik, die weltweit Carry-Trades befeuerte und Kapital in Hochzinsregionen abfließen ließ. Erste Zinsschritte der Bank of Japan haben dieses Muster bereits erschüttert und im August 2024 einen kurzen globalen Marktschock ausgelöst.\n\nDer Erzeugerpreisindex liegt derzeit bei rund sieben Prozent, was darauf hindeutet, dass sich die Inflation in der Pipeline befindet und mittelfristig auf die Verbraucherpreise durchschlagen wird. Eine weitere Zinserhöhung der Bank of Japan könnte erneut erhebliche Volatilität an den internationalen Finanzmärkten auslösen.",
+          "tag": "Zinspolitik",
+          "emoji": "🇯🇵",
           "quelle": "CNBC",
           "quelle_url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
         },
         {
-          "id": "boerse-1",
-          "titel": "Saudi-Arabien drosselt Tempo bei Vision-2030-Megaprojekten",
-          "zusammenfassung": "Das Königreich Saudi-Arabien justiert seine Investitionsstrategie für das ambitionierte Transformationsprogramm Vision 2030 neu. Statt maximaler Ausgabengeschwindigkeit soll künftig Kostendisziplin im Vordergrund stehen, wie Wirtschaftsminister Faisal Alibrahim erklärte.",
-          "bedeutung": "Die Kurskorrektur bei Vision 2030 signalisiert fiskalischen Realismus und könnte die Auftragslage internationaler Baukonzerne, Rüstungslieferanten und Infrastrukturinvestoren erheblich beeinflussen.",
-          "hintergrund": "Vision 2030 umfasst Megaprojekte wie die Zukunftsstadt Neom, Tourismuszentren am Roten Meer und einen massiven Ausbau des Nicht-Öl-Sektors. Zuletzt mehren sich Berichte, dass Zeitpläne gestreckt und Budgets gekürzt werden – Reaktion auf gefallene Ölpreise und gestiegene Baukosten.\n\nDer strategische Schwenk kommt auch vor dem Hintergrund geopolitischer Unsicherheiten: Houthi-Angriffe auf Infrastruktur und die angespannte Sicherheitslage am Roten Meer belasten die Planbarkeit der Großprojekte. Für internationale Investoren stellt sich die Frage, welche Vorhaben Priorität behalten und welche auf Eis gelegt werden.",
-          "tag": "Vision 2030",
-          "emoji": "🏗️",
+          "id": "boerse-2",
+          "titel": "Südkoreas Exporte verdoppeln sich dank Chip-Boom",
+          "zusammenfassung": "Südkoreas Ausfuhren haben sich im November im Jahresvergleich mehr als verdoppelt, angetrieben von einem explosiven Anstieg der Halbleiterexporte um 265 Prozent. Die Zahlen übertreffen alle Markterwartungen deutlich.",
+          "bedeutung": "Südkorea gilt als Frühindikator für die globale Technologie- und Halbleiternachfrage, und die Daten deuten auf eine anhaltend robuste KI-getriebene Investitionswelle hin.",
+          "hintergrund": "Die Nachfrage nach Hochleistungschips – insbesondere für KI-Anwendungen und Rechenzentren – hat die koreanischen Halbleitergiganten Samsung und SK Hynix in eine komfortable Marktposition gebracht. Der sprunghafte Anstieg der Exportzahlen spiegelt wider, dass globale Technologiekonzerne massiv in KI-Infrastruktur investieren.\n\nFür die Finanzmärkte sind die südkoreanischen Handelsdaten ein wichtiger Gradmesser: Sie bestätigen, dass der KI-Investitionszyklus trotz makroökonomischer Unsicherheiten intakt ist, und dürften Aktien von Chip- und Technologieunternehmen weltweit Rückenwind geben.",
+          "tag": "Halbleiter",
+          "emoji": "💾",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
         }
       ]
     }
