@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T11:56:32.188557+00:00",
-  "datum": "Dienstag, 1. Dezember 2026",
+  "generated_at": "2026-12-02T18:17:44.689333+00:00",
+  "datum": "Mittwoch, 2. Dezember 2026",
   "ressorts": [
     {
       "id": "politik",
@@ -9,25 +9,36 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "Kim trifft Xi in Peking – zweites Gipfeltreffen 2026",
-          "zusammenfassung": "Nordkoreas Machthaber Kim Jong Un ist zu einem Staatsbesuch in Peking eingetroffen und hat sich erneut mit Chinas Präsident Xi Jinping getroffen. Es ist bereits das zweite persönliche Gespräch der beiden in diesem Jahr.",
-          "bedeutung": "Das Treffen signalisiert eine weitere Vertiefung der strategischen Allianz zwischen Pjöngjang und Peking zu einem Zeitpunkt erhöhter geopolitischer Spannungen.",
-          "hintergrund": "Das Jahr 2026 markiert eine auffällige Intensivierung der Kontakte zwischen China und Nordkorea. Nachdem Xi im Juni Pjöngjang besucht hatte, reist Kim nun seinerseits in die chinesische Hauptstadt – ein Rhythmus, der in der Vergangenheit selten war und auf einen gezielten Ausbau der bilateralen Beziehungen hindeutet.\n\nIm Kontext anhaltender westlicher Sanktionen gegen Nordkorea und eines zunehmend angespannten Verhältnisses zwischen Washington und Peking gewinnt die Achse Pjöngjang–Peking an strategischem Gewicht. Beobachter rechnen damit, dass wirtschaftliche Unterstützung sowie Abstimmungen zu Rüstungs- und Nuklearfragen im Mittelpunkt der Gespräche stehen.",
-          "tag": "Geopolitik",
-          "emoji": "🤝",
+          "titel": "Rubio warnt vor Ausweitung des Ukraine-Krieges",
+          "zusammenfassung": "US-Außenminister Marco Rubio hat beim NATO-Gipfel in Brüssel eindringlich vor einer geografischen Eskalation des Ukraine-Krieges gewarnt. Unter den Verbündeten wächst die Sorge, dass feindliche Aktionen zunehmend auf NATO-Territorium übergreifen könnten.",
+          "bedeutung": "Die Warnung des ranghöchsten US-Diplomaten auf NATO-Ebene signalisiert eine neue Eskalationsstufe in der Beurteilung des Krieges durch Washington.",
+          "hintergrund": "Beim Brüsseler NATO-Treffen rückte die Frage in den Mittelpunkt, ob der Konflikt in der Ukraine längst nicht mehr auf deren Territorium begrenzt bleibt. Rubio deutete an, dass Aktionen, die möglicherweise dem russischen Umfeld zuzurechnen sind, bereits Auswirkungen auf Mitgliedsstaaten haben könnten.\n\nDie Allianz steht damit vor einer schwierigen Abwägung: Wie stark muss die kollektive Verteidigungsbereitschaft hochgefahren werden, ohne eine direkte Konfrontation mit Russland zu riskieren? Die Aussagen des US-Außenministers dürften den Druck auf europäische Partner erhöhen, ihre Verteidigungsausgaben und Präsenz an der Ostflanke weiter zu verstärken.",
+          "tag": "NATO-Eskalation",
+          "emoji": "⚔️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-1",
-          "titel": "Kabila-Rebellen rücken vor: Tausende fliehen nach Burundi",
-          "zusammenfassung": "Seit der ehemalige kongolesische Präsident Joseph Kabila die Führung einer neuen Rebellenallianz im Osten der Demokratischen Republik Kongo übernommen hat, verzeichnen die Aufständischen ihren bisher größten territorialen Vorstoß. Tausende Zivilisten suchen Schutz im Nachbarland Burundi.",
-          "bedeutung": "Die Entwicklung droht die ohnehin instabile Großregion der Afrikanischen Großen Seen weiter zu destabilisieren und eine neue humanitäre Krise auszulösen.",
-          "hintergrund": "Die Demokratische Republik Kongo leidet seit Jahrzehnten unter bewaffneten Konflikten im Osten des Landes. Kabilas Rückkehr als Rebellenführer – nach seiner Amtszeit als Staatspräsident – verleiht dem Konflikt eine neue, unübersichtliche Dimension, da er über weitreichende Netzwerke und Ressourcen verfügt.\n\nDie Flüchtlingsströme Richtung Burundi belasten ein Land, das selbst zu den ärmsten der Welt zählt. Internationale Hilfsorganisationen warnen vor einer drohenden Versorgungskrise, während die Vereinten Nationen zu einer sofortigen Waffenruhe aufrufen.",
-          "tag": "Konflikt",
-          "emoji": "🚨",
+          "titel": "Deutsche Botschaft in Kiew bei Drohnenangriff beschädigt",
+          "zusammenfassung": "Russische Drohnenangriffe haben die deutsche Botschaft in Kiew getroffen und dabei acht Menschen das Leben gekostet. In Charkiw wurden bei einem russischen Luftangriff auf den zentralen Busbahnhof weitere sechs Personen getötet.",
+          "bedeutung": "Der direkte Treffer auf eine diplomatische Vertretung eines NATO-Mitglieds markiert eine gefährliche neue Qualität der russischen Kriegsführung.",
+          "hintergrund": "Die Beschädigung der deutschen Botschaft in Kiew durch einen russischen Drohnenangriff ist diplomatisch hochbrisant: Botschaftsgebäude gelten nach internationalem Recht als unantastbares Territorium des Entsendestaates. Berlin wird den Vorfall als gezielten oder zumindest billigend in Kauf genommenen Angriff auf deutsches Staatsgebiet werten müssen.\n\nGleichzeitig zeigt der schwere Anschlag auf den Busbahnhof in Charkiw, Ukraines zweitgrößter Stadt, dass Russland weiterhin zivile Infrastruktur ins Visier nimmt. Die Doppelattacke erhöht den Druck auf die westlichen Verbündeten, sowohl die Luftverteidigung der Ukraine zu stärken als auch diplomatisch schärfer zu reagieren.",
+          "tag": "Drohnenkrieg",
+          "emoji": "💥",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "politik-2",
+          "titel": "Kim besucht Peking: Nordkorea und China vertiefen Allianz",
+          "zusammenfassung": "Bei Kim Jong Uns erstem Staatsbesuch in China haben Pjöngjang und Peking eine engere Zusammenarbeit und stärkere bilaterale Beziehungen beschworen. Der Besuch findet zu einem Zeitpunkt statt, an dem US-Präsident Trump vergeblich auf ein Treffen mit dem nordkoreanischen Machthaber hofft.",
+          "bedeutung": "Die demonstrative Annäherung zwischen Nordkorea und China verschiebt die geopolitischen Gewichte in Ostasien und erschwert Washingtons Diplomatie mit Pjöngjang erheblich.",
+          "hintergrund": "Kim Jong Uns Reise nach Peking ist ein seltenes und damit umso bedeutsameres Signal: Nordkorea, das sich traditionell von ausländischen Besuchen abschottet, sucht aktiv die Nähe zu seinem mächtigsten Verbündeten. China wiederum hat ein Interesse daran, den Einfluss auf den isolierten Nachbarn zu festigen und ihn aus der Reichweite amerikanischer Diplomatie zu halten.\n\nFür die USA ist die Entwicklung eine doppelte Niederlage: Trump bemüht sich seit Monaten um einen direkten Kontakt zu Kim, der bislang unbeantwortet bleibt. Gleichzeitig sendet Pjöngjangs Schwenk nach Peking das Signal, dass Nordkorea seinen außenpolitischen Kurs klar an Chinas Seite ausrichtet – mit Folgen für Fragen der nuklearen Rüstungskontrolle und regionaler Stabilität.",
+          "tag": "Geopolitik Asien",
+          "emoji": "🤝",
+          "quelle": "BBC",
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -38,36 +49,25 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "USA warnen Unternehmen vor Geschäften in China",
-          "zusammenfassung": "Die US-Regierung hat eine seltene offizielle Warnung herausgegeben, in der amerikanische Firmen auf gestiegene Risiken bei Geschäftstätigkeiten in China hingewiesen werden. Dies geschieht trotz der öffentlich betonten persönlichen Beziehung zwischen Präsident Trump und seinem chinesischen Amtskollegen Xi.",
-          "bedeutung": "Die Warnung verdeutlicht, dass wirtschaftliche und geopolitische Spannungen zwischen den USA und China trotz diplomatischer Gesten auf hohem Niveau fortbestehen.",
-          "hintergrund": "Derartige offizielle Risikohinweise der US-Regierung gegenüber einem einzelnen Land sind ungewöhnlich und haben erfahrungsgemäß erhebliche Auswirkungen auf Investitionsentscheidungen multinationaler Konzerne. Konkret werden Bedenken hinsichtlich rechtlicher Willkür, Datensicherheit und der Gefahr von Geschäftsgeheimnisdiebstahl angeführt.\n\nDie Maßnahme steht in einem gewissen Widerspruch zu Trumps wiederholt betonter persönlicher Diplomatie mit Xi Jinping. Analysten sehen darin einen Beleg dafür, dass die strukturellen Rivalitäten zwischen beiden Ländern – insbesondere in Technologie und Handel – durch persönliche Sympathien auf Führungsebene kaum überbrückt werden können.",
-          "tag": "US-China",
-          "emoji": "⚠️",
+          "titel": "Ford beendet Autoproduktion in Deutschland nach 100 Jahren",
+          "zusammenfassung": "Der US-Automobilkonzern Ford will die Fahrzeugfertigung in seinem Kölner Werk einstellen, da der Standort nach Unternehmensangaben nicht profitabel zu betreiben ist. Damit endet nach mehr als einem Jahrhundert Automobilproduktion in Deutschland für Ford.",
+          "bedeutung": "Die Schließung ist ein weiteres Alarmsignal für den kriselnden europäischen Automobilsektor und trifft eine ohnehin unter Druck stehende deutsche Industrieregion.",
+          "hintergrund": "Ford ist nicht das erste und wohl nicht das letzte Unternehmen, das mit der Profitabilität der europäischen Autoproduktion kämpft. Hohe Energiekosten, der schleppende Übergang zur Elektromobilität und ein schwieriges Marktumfeld belasten die Branche seit Jahren. Der Rückzug aus Köln reiht sich ein in eine Serie von Werksschließungen und Stellenabbau im deutschen Industriesektor.\n\nFür die Beschäftigten am Kölner Standort bedeutet die Entscheidung eine tiefe Zäsur. Gewerkschaften und Politik werden unter Druck stehen, Lösungen für die betroffenen Arbeitnehmer zu finden. Das Ende der Ford-Produktion in Deutschland wirft zudem grundsätzliche Fragen über die Wettbewerbsfähigkeit des Industriestandorts Europa auf.",
+          "tag": "Deindustrialisierung",
+          "emoji": "🏭",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "Nvidia-Chef vor US-Kongress: Fragen zu China-Spionage",
-          "zusammenfassung": "Jensen Huang, Vorstandsvorsitzender des Chipherstellers Nvidia, ist hinter verschlossenen Türen vom US-Kongress befragt worden. Im Mittelpunkt standen mutmaßliche Verbindungen zu chinesischen Geheimdienstaktivitäten.",
-          "bedeutung": "Der Fall berührt zentrale Fragen der nationalen Sicherheit im KI-Chip-Sektor und könnte weitreichende politische und regulatorische Konsequenzen für die US-Technologiebranche nach sich ziehen.",
-          "hintergrund": "Nvidia ist als weltweiter Marktführer bei KI-Beschleunigungschips in das Fadenkreuz geopolitischer Auseinandersetzungen geraten. US-Behörden untersuchen, ob chinesische Akteure versucht haben, über Mitarbeiter oder andere Kanäle an sensible Technologie oder Informationen zu gelangen.\n\nFür die Trump-Regierung ist die Angelegenheit heikel: Einerseits hat sie Nvidia als strategisch wichtiges US-Unternehmen positioniert, andererseits versucht sie, einen strengen Kurs gegenüber China in Technologiefragen zu fahren. Wie Huang die Befragung übersteht, dürfte das Verhältnis zwischen Silicone Valley und Washington nachhaltig prägen.",
-          "tag": "KI-Sicherheit",
+          "titel": "Nvidia-Chef Huang bestreitet Weitergabe sensibler Daten an China",
+          "zusammenfassung": "Nvidia-Chef Jensen Huang hat vor dem US-Kongress Vorwürfe zurückgewiesen, er habe einem mutmaßlichen chinesischen Spion vertrauliche Informationen übermittelt. Zwei Kongressausschüsse befragen den Tech-Milliardär zu dem brisanten Vorgang.",
+          "bedeutung": "Der Fall berührt den Kern des amerikanisch-chinesischen Technologiekrieges und stellt den einflussreichsten Chipkonzern der Welt unter politischen Druck.",
+          "hintergrund": "Nvidia ist durch seine KI-Chips zum wichtigsten Unternehmen im globalen Technologiewettbewerb zwischen den USA und China aufgestiegen. Jede Verbindung des Konzerns zu chinesischen Nachrichtendiensten wäre daher nicht nur juristisch, sondern auch strategisch von größter Tragweite. Die Anhörung im Kongress zeigt, wie eng Wirtschaft und Sicherheitspolitik in diesem Sektor verwoben sind.\n\nHuang selbst betonte, keine sensiblen Informationen preisgegeben zu haben. Dennoch könnte der Fall den ohnehin intensiven Druck auf US-Technologieunternehmen erhöhen, ihre Verbindungen nach China zu überprüfen und zu reduzieren. Für Nvidia könnte die politische Aufmerksamkeit langfristige Folgen für seine globale Geschäftsstrategie haben.",
+          "tag": "Tech & Spionage",
           "emoji": "🔬",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "wirtschaft-2",
-          "titel": "Thames Water: Gläubiger legen Rettungsplan vor",
-          "zusammenfassung": "Die Gläubiger des kriselnden britischen Wasserversorgers Thames Water haben in letzter Minute ein Sanierungskonzept vorgelegt. Es sieht unter anderem einen Schuldenverzicht von 40 Prozent auf die bestehenden Verbindlichkeiten von 17 Milliarden Pfund sowie frische Mittel und eine Rücklage für künftige Bußgelder vor.",
-          "bedeutung": "Die Zukunft des größten britischen Wasserversorgers, der Millionen Haushalte beliefert, hängt an diesem Plan – ein Scheitern hätte unmittelbare Konsequenzen für die öffentliche Infrastruktur.",
-          "hintergrund": "Thames Water steckt seit Monaten in einer schweren Finanz- und Reputationskrise. Neben dem Schuldenberg kämpft das Unternehmen mit milliardenschweren Investitionsstaus, Lecks im Leitungsnetz und mehreren aufsehenerregenden Umweltskandalen rund um ungeklärte Abwassereinleitungen in britische Gewässer.\n\nDer nun vorgelegte Plan der Gläubiger ist ein Versuch, eine staatliche Übernahme oder Insolvenz zu vermeiden. Die britische Regierung und die Regulierungsbehörde Ofwat müssen dem Vorhaben zustimmen und werden dabei abwägen, ob private Finanziers oder letztlich die Steuerzahler für die Sanierung des maroden Systems aufkommen sollen.",
-          "tag": "Infrastruktur",
-          "emoji": "💧",
-          "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,36 +78,36 @@
       "stories": [
         {
           "id": "boerse-0",
-          "titel": "Eurozone-Inflation sinkt – Zinserhöhung bleibt dennoch wahrscheinlich",
-          "zusammenfassung": "Die Inflationsrate in der Eurozone ist von ihrem Dreijahreshoch zurückgegangen, doch Ökonomen erwarten weiterhin eine baldige Leitzinsanhebung durch die Europäische Zentralbank. Treiber der anhaltend hohen Preise sind vor allem Energiekosten infolge des Krieges im Nahen Osten und des Russland-Ukraine-Konflikts.",
-          "bedeutung": "Jede Zinsänderung der EZB hat unmittelbare Auswirkungen auf Kreditmärkte, Staatsanleihen und die Wirtschaftsdynamik in der gesamten Eurozone.",
-          "hintergrund": "Die europäischen Volkswirtschaften leiden unter einem doppelten Energiepreisschock: Sowohl der anhaltende Krieg in der Ukraine als auch der Konflikt im Nahen Osten treiben die Importkosten für Öl und Gas in die Höhe. Trotz des leichten Rückgangs der Gesamtinflation bleibt die Kerninflation hartnäckig erhöht.\n\nFür die EZB bedeutet dies ein klassisches Dilemma: Eine Zinserhöhung dämpft die Inflation, bremst aber gleichzeitig das ohnehin schwache Wirtschaftswachstum in Ländern wie Deutschland und Frankreich. Märkte preisen derzeit eine moderate Anhebung noch im ersten Quartal 2027 ein.",
-          "tag": "EZB",
-          "emoji": "📈",
+          "titel": "Eurozone-Inflation sinkt, doch Zinserhöhung bleibt im Raum",
+          "zusammenfassung": "Die Inflation im Euroraum hat sich von ihrem Dreijahreshoch abgeschwächt, doch die Europäische Zentralbank hält eine weitere Zinserhöhung weiterhin für möglich. Anhaltend hohe Energiepreise infolge des Iran-Krieges und des Ukraine-Konflikts belasten die europäischen Volkswirtschaften.",
+          "bedeutung": "Jede weitere Zinserhöhung der EZB würde Kredite verteuern, das Wachstum dämpfen und die Rentenmärkte in der gesamten Eurozone unter Druck setzen.",
+          "hintergrund": "Die Energiepreisschocks der vergangenen Monate haben die europäische Inflation auf den höchsten Stand seit drei Jahren getrieben. Obwohl die jüngsten Daten eine leichte Entspannung zeigen, bleibt die Lage fragil: Solange die geopolitischen Konflikte im Nahen Osten und in der Ukraine anhalten, ist kein nachhaltiger Rückgang der Energiekosten in Sicht.\n\nDie EZB steht damit vor einem klassischen Dilemma: Erhöht sie die Zinsen weiter, riskiert sie eine Rezession in ohnehin schwächelnden Volkswirtschaften wie Deutschland oder Italien. Verzichtet sie darauf, könnte die Inflation wieder anziehen. Die Märkte beobachten die Datenlage und die Kommunikation aus Frankfurt mit wachsender Nervosität.",
+          "tag": "EZB-Zinsen",
+          "emoji": "📊",
           "quelle": "CNBC",
           "quelle_url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
         },
         {
           "id": "boerse-1",
-          "titel": "Bank of Japan warnt vor Inflation über 3% – Zinswende erwartet",
-          "zusammenfassung": "Der Gouverneur der Bank of Japan, Kazuo Ueda, hat signalisiert, dass die monatliche Kerninflation im Jahr 2027 die Marke von drei Prozent überschreiten könnte. Als Treiber nennt die Zentralbank hohe Erzeugerpreise, KI-bedingte Nachfrage, teures Öl und die schwache Yen-Entwicklung.",
-          "bedeutung": "Steigende Zinserwartungen in Japan bewegen globale Anleihemärkte und den Yen-Kurs und haben damit Ausstrahlungseffekte auf internationale Kapitalflüsse.",
-          "hintergrund": "Japan galt lange als Hort ultraniederer Zinsen – eine Politik, die weltweit Carry-Trades befeuerte und Kapital in Hochzinsregionen abfließen ließ. Erste Zinsschritte der Bank of Japan haben dieses Muster bereits erschüttert und im August 2024 einen kurzen globalen Marktschock ausgelöst.\n\nDer Erzeugerpreisindex liegt derzeit bei rund sieben Prozent, was darauf hindeutet, dass sich die Inflation in der Pipeline befindet und mittelfristig auf die Verbraucherpreise durchschlagen wird. Eine weitere Zinserhöhung der Bank of Japan könnte erneut erhebliche Volatilität an den internationalen Finanzmärkten auslösen.",
-          "tag": "Zinspolitik",
-          "emoji": "🇯🇵",
-          "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
-        },
-        {
-          "id": "boerse-2",
           "titel": "Südkoreas Exporte verdoppeln sich dank Chip-Boom",
-          "zusammenfassung": "Südkoreas Ausfuhren haben sich im November im Jahresvergleich mehr als verdoppelt, angetrieben von einem explosiven Anstieg der Halbleiterexporte um 265 Prozent. Die Zahlen übertreffen alle Markterwartungen deutlich.",
-          "bedeutung": "Südkorea gilt als Frühindikator für die globale Technologie- und Halbleiternachfrage, und die Daten deuten auf eine anhaltend robuste KI-getriebene Investitionswelle hin.",
-          "hintergrund": "Die Nachfrage nach Hochleistungschips – insbesondere für KI-Anwendungen und Rechenzentren – hat die koreanischen Halbleitergiganten Samsung und SK Hynix in eine komfortable Marktposition gebracht. Der sprunghafte Anstieg der Exportzahlen spiegelt wider, dass globale Technologiekonzerne massiv in KI-Infrastruktur investieren.\n\nFür die Finanzmärkte sind die südkoreanischen Handelsdaten ein wichtiger Gradmesser: Sie bestätigen, dass der KI-Investitionszyklus trotz makroökonomischer Unsicherheiten intakt ist, und dürften Aktien von Chip- und Technologieunternehmen weltweit Rückenwind geben.",
-          "tag": "Halbleiter",
+          "zusammenfassung": "Südkorea hat im November einen spektakulären Exportanstieg verbucht: Die Gesamtausfuhren verdoppelten sich im Jahresvergleich, getrieben von einem Halbleiterexport-Sprung um 265 Prozent. Der Chip-Boom spiegelt die weltweit explodierende Nachfrage nach KI-Hardware wider.",
+          "bedeutung": "Südkoreas Exportzahlen sind ein Frühindikator für den globalen Technologie- und Halbleiterzyklus und signalisieren anhaltend starke Nachfrage nach KI-Chips.",
+          "hintergrund": "Südkorea, Heimat von Samsung und SK Hynix, zählt zu den weltweit führenden Produzenten von Speicherchips. Der massive Exportsprung bestätigt, dass der durch künstliche Intelligenz ausgelöste Investitionsboom in Rechenzentren und Chips ungebrochen anhält. Besonders die Nachfrage nach Hochleistungsspeicher für KI-Anwendungen treibt die Zahlen in die Höhe.\n\nFür die Finanzmärkte sind die Daten ein positives Signal für den gesamten Halbleitersektor. Aktien von Chipherstellern und deren Zulieferern dürften von der Meldung profitieren. Gleichzeitig unterstreicht der Boom Südkoreas wachsende strategische Bedeutung in der globalen Lieferkette für kritische Technologien.",
+          "tag": "Halbleiter-Boom",
           "emoji": "💾",
           "quelle": "CNBC",
           "quelle_url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
+        },
+        {
+          "id": "boerse-2",
+          "titel": "US-Stellenangebote steigen auf Zweijahreshoch",
+          "zusammenfassung": "Im Oktober stieg die Zahl offener Stellen in den USA auf 7,74 Millionen und erreichte damit den höchsten Stand seit über zwei Jahren. Der Anstieg um rund 214.000 gegenüber dem Vormonat deutet auf einen robusten Arbeitsmarkt hin.",
+          "bedeutung": "Ein angespannter Arbeitsmarkt könnte die US-Notenbank Fed in ihrer Zinssenkungsstrategie bremsen und die Markterwartungen für 2027 neu kalibrieren.",
+          "hintergrund": "Die sogenannten JOLTS-Daten – die monatliche Erhebung offener Stellen und Arbeitskräftebewegungen – gelten als wichtiger Vorlaufindikator für den US-Arbeitsmarkt. Ein Anstieg auf den höchsten Stand seit Mai 2024 signalisiert, dass die Nachfrage nach Arbeitskräften trotz aller wirtschaftlicher Unsicherheiten robust bleibt.\n\nFür die Federal Reserve ist das ein zweischneidiges Signal: Einerseits spricht ein starker Arbeitsmarkt für die Gesundheit der Konjunktur, andererseits hält er den Lohndruck und damit die Inflation hoch. Investoren werden die am Freitag erwarteten offiziellen Beschäftigungszahlen (Non-Farm Payrolls) genau beobachten, um die weitere geldpolitische Richtung der Fed einzuschätzen.",
+          "tag": "US-Arbeitsmarkt",
+          "emoji": "💼",
+          "quelle": "CNBC",
+          "quelle_url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
         }
       ]
     }
