@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T18:17:44.689333+00:00",
-  "datum": "Mittwoch, 2. Dezember 2026",
+  "generated_at": "2026-12-03T22:09:52.225388+00:00",
+  "datum": "Donnerstag, 3. Dezember 2026",
   "ressorts": [
     {
       "id": "politik",
@@ -9,36 +9,36 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "Rubio warnt vor Ausweitung des Ukraine-Krieges",
-          "zusammenfassung": "US-Außenminister Marco Rubio hat beim NATO-Gipfel in Brüssel eindringlich vor einer geografischen Eskalation des Ukraine-Krieges gewarnt. Unter den Verbündeten wächst die Sorge, dass feindliche Aktionen zunehmend auf NATO-Territorium übergreifen könnten.",
-          "bedeutung": "Die Warnung des ranghöchsten US-Diplomaten auf NATO-Ebene signalisiert eine neue Eskalationsstufe in der Beurteilung des Krieges durch Washington.",
-          "hintergrund": "Beim Brüsseler NATO-Treffen rückte die Frage in den Mittelpunkt, ob der Konflikt in der Ukraine längst nicht mehr auf deren Territorium begrenzt bleibt. Rubio deutete an, dass Aktionen, die möglicherweise dem russischen Umfeld zuzurechnen sind, bereits Auswirkungen auf Mitgliedsstaaten haben könnten.\n\nDie Allianz steht damit vor einer schwierigen Abwägung: Wie stark muss die kollektive Verteidigungsbereitschaft hochgefahren werden, ohne eine direkte Konfrontation mit Russland zu riskieren? Die Aussagen des US-Außenministers dürften den Druck auf europäische Partner erhöhen, ihre Verteidigungsausgaben und Präsenz an der Ostflanke weiter zu verstärken.",
-          "tag": "NATO-Eskalation",
-          "emoji": "⚔️",
+          "titel": "Russland bombardiert Kiew mit massivem Drohnenangriff",
+          "zusammenfassung": "Russland hat Kiew mit einer beispiellosen Welle aus Drohnen und Marschflugkörpern attackiert, die die ukrainischen Luftabwehrsysteme überforderte. Unter den Treffern befand sich auch ein Einkaufszentrum, es gab zahlreiche zivile Opfer.",
+          "bedeutung": "Der Angriff markiert eine weitere Eskalation des russischen Krieges gegen die ukrainische Zivilinfrastruktur und erhöht den Druck auf westliche Verbündete, weitere Verteidigungssysteme zu liefern.",
+          "hintergrund": "Der Angriff gehört zu den schwersten seit Kriegsbeginn und zeigt, dass Russland seine Strategie der Erschöpfung der ukrainischen Luftabwehr intensiviert. Die schiere Anzahl der eingesetzten Flugkörper deutet auf eine bewusste Taktik hin, Lücken in den Abwehrschirmen zu erzwingen.\n\nDie internationale Gemeinschaft reagierte mit scharfer Verurteilung. Für die Ukraine stellt sich damit erneut die Frage nach ausreichenden Patriot-Systemen und weiterer westlicher Militärhilfe, insbesondere angesichts des nahenden Winters und der daraus resultierenden Abhängigkeit von Energieinfrastruktur.",
+          "tag": "Ukraine-Krieg",
+          "emoji": "💥",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-1",
-          "titel": "Deutsche Botschaft in Kiew bei Drohnenangriff beschädigt",
-          "zusammenfassung": "Russische Drohnenangriffe haben die deutsche Botschaft in Kiew getroffen und dabei acht Menschen das Leben gekostet. In Charkiw wurden bei einem russischen Luftangriff auf den zentralen Busbahnhof weitere sechs Personen getötet.",
-          "bedeutung": "Der direkte Treffer auf eine diplomatische Vertretung eines NATO-Mitglieds markiert eine gefährliche neue Qualität der russischen Kriegsführung.",
-          "hintergrund": "Die Beschädigung der deutschen Botschaft in Kiew durch einen russischen Drohnenangriff ist diplomatisch hochbrisant: Botschaftsgebäude gelten nach internationalem Recht als unantastbares Territorium des Entsendestaates. Berlin wird den Vorfall als gezielten oder zumindest billigend in Kauf genommenen Angriff auf deutsches Staatsgebiet werten müssen.\n\nGleichzeitig zeigt der schwere Anschlag auf den Busbahnhof in Charkiw, Ukraines zweitgrößter Stadt, dass Russland weiterhin zivile Infrastruktur ins Visier nimmt. Die Doppelattacke erhöht den Druck auf die westlichen Verbündeten, sowohl die Luftverteidigung der Ukraine zu stärken als auch diplomatisch schärfer zu reagieren.",
-          "tag": "Drohnenkrieg",
-          "emoji": "💥",
+          "titel": "Tech-Konzerne fordern dringend Upgrade der Verschlüsselungssysteme",
+          "zusammenfassung": "Führende Technologieunternehmen haben gemeinsam einen Appell für modernere Verschlüsselungsstandards veröffentlicht, nachdem der US-Geheimdienst NSA vor wachsenden KI-gestützten Cyberbedrohungen gewarnt hatte. Die Unternehmen sehen bestehende Sicherheitsarchitekturen als nicht mehr ausreichend an.",
+          "bedeutung": "Der koordinierte Ruf der Branche signalisiert, dass KI die Cyberbedrohungslage fundamental verändert und bisherige Verschlüsselungsstandards möglicherweise bald obsolet sind.",
+          "hintergrund": "Die NSA-Warnung bezieht sich insbesondere auf das Potenzial von KI-Systemen, klassische Verschlüsselungsverfahren schneller als je zuvor zu knacken. Betroffen wären nicht nur Unternehmenskommunikation, sondern auch kritische staatliche Infrastrukturen und militärische Kommunikationswege.\n\nDer Appell kommt zu einem Zeitpunkt, an dem auch die Nvidia-Anhörungen im US-Senat das Thema KI-Sicherheit in den Vordergrund rücken. Experten fordern einen beschleunigten Übergang zu sogenannter Post-Quanten-Kryptographie, die auch gegen KI-gestützte Angriffe resistent sein soll.",
+          "tag": "Cybersicherheit",
+          "emoji": "🔐",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-2",
-          "titel": "Kim besucht Peking: Nordkorea und China vertiefen Allianz",
-          "zusammenfassung": "Bei Kim Jong Uns erstem Staatsbesuch in China haben Pjöngjang und Peking eine engere Zusammenarbeit und stärkere bilaterale Beziehungen beschworen. Der Besuch findet zu einem Zeitpunkt statt, an dem US-Präsident Trump vergeblich auf ein Treffen mit dem nordkoreanischen Machthaber hofft.",
-          "bedeutung": "Die demonstrative Annäherung zwischen Nordkorea und China verschiebt die geopolitischen Gewichte in Ostasien und erschwert Washingtons Diplomatie mit Pjöngjang erheblich.",
-          "hintergrund": "Kim Jong Uns Reise nach Peking ist ein seltenes und damit umso bedeutsameres Signal: Nordkorea, das sich traditionell von ausländischen Besuchen abschottet, sucht aktiv die Nähe zu seinem mächtigsten Verbündeten. China wiederum hat ein Interesse daran, den Einfluss auf den isolierten Nachbarn zu festigen und ihn aus der Reichweite amerikanischer Diplomatie zu halten.\n\nFür die USA ist die Entwicklung eine doppelte Niederlage: Trump bemüht sich seit Monaten um einen direkten Kontakt zu Kim, der bislang unbeantwortet bleibt. Gleichzeitig sendet Pjöngjangs Schwenk nach Peking das Signal, dass Nordkorea seinen außenpolitischen Kurs klar an Chinas Seite ausrichtet – mit Folgen für Fragen der nuklearen Rüstungskontrolle und regionaler Stabilität.",
-          "tag": "Geopolitik Asien",
-          "emoji": "🤝",
+          "titel": "Stärkstes El Niño seit 1950 treibt Temperaturrekorde",
+          "zusammenfassung": "Die UN-Weltorganisation für Meteorologie hat bestätigt, dass das aktuelle El-Niño-Ereignis das stärkste seit Beginn systematischer Aufzeichnungen im Jahr 1950 ist. Die Folge sind weltweit neue Temperaturrekorde sowie eine Verschärfung von Extremwetterereignissen.",
+          "bedeutung": "Das Rekord-El-Niño verstärkt den durch den Klimawandel ohnehin schon vorhandenen Erwärmungstrend und erhöht den Druck auf die internationale Staatengemeinschaft bei bevorstehenden Klimaverhandlungen.",
+          "hintergrund": "El Niño beschreibt eine periodische Erwärmung des äquatorialen Pazifiks, die globale Wettermuster massiv beeinflusst. In Kombination mit dem langfristigen Klimawandel führt das aktuelle Ereignis zu besonders extremen Auswirkungen: Dürren in Teilen Afrikas und Südostasiens stehen Überschwemmungen in Südamerika gegenüber.\n\nWissenschaftler warnen, dass solche Extremereignisse in Zukunft häufiger und intensiver auftreten werden. Die Daten der UN-Behörde dürften bei den nächsten Klimagesprächen als zentrales Argument für ambitioniertere Emissionsreduktionsziele verwendet werden.",
+          "tag": "Klimakrise",
+          "emoji": "🌡️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -49,25 +49,36 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "Ford beendet Autoproduktion in Deutschland nach 100 Jahren",
-          "zusammenfassung": "Der US-Automobilkonzern Ford will die Fahrzeugfertigung in seinem Kölner Werk einstellen, da der Standort nach Unternehmensangaben nicht profitabel zu betreiben ist. Damit endet nach mehr als einem Jahrhundert Automobilproduktion in Deutschland für Ford.",
-          "bedeutung": "Die Schließung ist ein weiteres Alarmsignal für den kriselnden europäischen Automobilsektor und trifft eine ohnehin unter Druck stehende deutsche Industrieregion.",
-          "hintergrund": "Ford ist nicht das erste und wohl nicht das letzte Unternehmen, das mit der Profitabilität der europäischen Autoproduktion kämpft. Hohe Energiekosten, der schleppende Übergang zur Elektromobilität und ein schwieriges Marktumfeld belasten die Branche seit Jahren. Der Rückzug aus Köln reiht sich ein in eine Serie von Werksschließungen und Stellenabbau im deutschen Industriesektor.\n\nFür die Beschäftigten am Kölner Standort bedeutet die Entscheidung eine tiefe Zäsur. Gewerkschaften und Politik werden unter Druck stehen, Lösungen für die betroffenen Arbeitnehmer zu finden. Das Ende der Ford-Produktion in Deutschland wirft zudem grundsätzliche Fragen über die Wettbewerbsfähigkeit des Industriestandorts Europa auf.",
-          "tag": "Deindustrialisierung",
-          "emoji": "🏭",
+          "titel": "Krieg befeuert Boom junger Rüstungs-Startups weltweit",
+          "zusammenfassung": "Der Krieg in der Ukraine hat eine neue Generation junger Unternehmer inspiriert, in den Rüstungssektor einzusteigen und Defense-Tech-Startups zu gründen. Was früher ethisch verpönt war, gilt in Teilen der Startup-Szene inzwischen als patriotische Pflicht oder attraktives Geschäftsfeld.",
+          "bedeutung": "Der Wandel im gesellschaftlichen Verhältnis zur Rüstungsbranche markiert eine strukturelle Verschiebung im Risikokapitalmarkt und im technologischen Innovationsgeschehen westlicher Länder.",
+          "hintergrund": "Noch vor wenigen Jahren mieden viele Technologiegründer und Risikokapitalgeber den Verteidigungssektor aus ethischen Überzeugungen. Der russische Angriffskrieg auf die Ukraine hat dieses Bild grundlegend verändert: Drohnen, KI-gestützte Aufklärungssysteme und Cyberverteidigung sind zu begehrten Investitionsfeldern geworden.\n\nInsbesondere in Europa, wo Regierungen ihre Verteidigungsausgaben deutlich erhöhen, entstehen zahlreiche neue Unternehmen, die zivile Technologien für militärische Zwecke adaptieren. Kritiker warnen jedoch vor einem unkontrollierten Wildwuchs und mangelnden ethischen Standards in diesem schnell wachsenden Segment.",
+          "tag": "Defense-Tech",
+          "emoji": "🛡️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "Nvidia-Chef Huang bestreitet Weitergabe sensibler Daten an China",
-          "zusammenfassung": "Nvidia-Chef Jensen Huang hat vor dem US-Kongress Vorwürfe zurückgewiesen, er habe einem mutmaßlichen chinesischen Spion vertrauliche Informationen übermittelt. Zwei Kongressausschüsse befragen den Tech-Milliardär zu dem brisanten Vorgang.",
-          "bedeutung": "Der Fall berührt den Kern des amerikanisch-chinesischen Technologiekrieges und stellt den einflussreichsten Chipkonzern der Welt unter politischen Druck.",
-          "hintergrund": "Nvidia ist durch seine KI-Chips zum wichtigsten Unternehmen im globalen Technologiewettbewerb zwischen den USA und China aufgestiegen. Jede Verbindung des Konzerns zu chinesischen Nachrichtendiensten wäre daher nicht nur juristisch, sondern auch strategisch von größter Tragweite. Die Anhörung im Kongress zeigt, wie eng Wirtschaft und Sicherheitspolitik in diesem Sektor verwoben sind.\n\nHuang selbst betonte, keine sensiblen Informationen preisgegeben zu haben. Dennoch könnte der Fall den ohnehin intensiven Druck auf US-Technologieunternehmen erhöhen, ihre Verbindungen nach China zu überprüfen und zu reduzieren. Für Nvidia könnte die politische Aufmerksamkeit langfristige Folgen für seine globale Geschäftsstrategie haben.",
-          "tag": "Tech & Spionage",
-          "emoji": "🔬",
+          "titel": "Ransomware-Zahlungen kritischer Infrastruktur sollen verboten werden",
+          "zusammenfassung": "Behörden planen ein gesetzliches Verbot von Lösegeldzahlungen an Hacker für öffentlich finanzierte Einrichtungen wie Krankenhäuser, Schulen und Kraftwerke. Verstöße sollen mit empfindlichen Bußgeldern geahndet werden.",
+          "bedeutung": "Ein solches Verbot könnte die Finanzierungsgrundlage für kriminelle Ransomware-Gruppen erheblich schwächen und gleichzeitig einen globalen Präzedenzfall für den Umgang mit Cybererpressung schaffen.",
+          "hintergrund": "Ransomware-Angriffe auf kritische Infrastruktur haben in den vergangenen Jahren massiv zugenommen. Bislang entschieden sich viele betroffene Einrichtungen zur Zahlung, um den Betrieb schnell wiederherstellen zu können – was Experten als kontraproduktiv kritisieren, da es das Geschäftsmodell der Angreifer attraktiv hält.\n\nDas geplante Verbot soll den Teufelskreis durchbrechen, indem es Zahlungen an Kriminelle rechtlich unmöglich macht. Parallel sollen staatliche Unterstützungsstrukturen ausgebaut werden, damit betroffene Organisationen auch ohne Zahlung handlungsfähig bleiben.",
+          "tag": "Cyberkriminalität",
+          "emoji": "🏥",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "wirtschaft-2",
+          "titel": "Alstom sichert sich milliardenschweren britischen Zugauftrag",
+          "zusammenfassung": "Der französische Schienenfahrzeughersteller Alstom hat einen Vertrag über umgerechnet rund 1,7 Milliarden Pfund zur Lieferung einer neuen Zugflotte in Großbritannien gewonnen. Die Fahrzeuge sollen im englischen Derby gefertigt werden.",
+          "bedeutung": "Der Auftrag sichert Hunderte Industriearbeitsplätze in Großbritannien und stärkt Alstoms Position im hart umkämpften europäischen Schienenmarkt.",
+          "hintergrund": "Alstom hatte in den vergangenen Jahren wirtschaftlich schwierige Phasen durchlebt und mehrere Werke restrukturieren müssen. Der Großauftrag aus Großbritannien gilt daher intern als bedeutender Wendepunkt und wird im Unternehmen offenbar mit großer Erleichterung aufgenommen.\n\nFür Großbritannien hat der Deal ebenfalls industriepolitische Bedeutung: Das Werk in Derby gilt als eines der letzten großen Zentren für den heimischen Schienenfahrzeugbau. Die Entscheidung für eine Produktion vor Ort war politisch erwünscht und dürfte die Vertragsverhandlungen beeinflusst haben.",
+          "tag": "Industrie",
+          "emoji": "🚆",
+          "quelle": "BBC",
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,36 +89,36 @@
       "stories": [
         {
           "id": "boerse-0",
-          "titel": "Eurozone-Inflation sinkt, doch Zinserhöhung bleibt im Raum",
-          "zusammenfassung": "Die Inflation im Euroraum hat sich von ihrem Dreijahreshoch abgeschwächt, doch die Europäische Zentralbank hält eine weitere Zinserhöhung weiterhin für möglich. Anhaltend hohe Energiepreise infolge des Iran-Krieges und des Ukraine-Konflikts belasten die europäischen Volkswirtschaften.",
-          "bedeutung": "Jede weitere Zinserhöhung der EZB würde Kredite verteuern, das Wachstum dämpfen und die Rentenmärkte in der gesamten Eurozone unter Druck setzen.",
-          "hintergrund": "Die Energiepreisschocks der vergangenen Monate haben die europäische Inflation auf den höchsten Stand seit drei Jahren getrieben. Obwohl die jüngsten Daten eine leichte Entspannung zeigen, bleibt die Lage fragil: Solange die geopolitischen Konflikte im Nahen Osten und in der Ukraine anhalten, ist kein nachhaltiger Rückgang der Energiekosten in Sicht.\n\nDie EZB steht damit vor einem klassischen Dilemma: Erhöht sie die Zinsen weiter, riskiert sie eine Rezession in ohnehin schwächelnden Volkswirtschaften wie Deutschland oder Italien. Verzichtet sie darauf, könnte die Inflation wieder anziehen. Die Märkte beobachten die Datenlage und die Kommunikation aus Frankfurt mit wachsender Nervosität.",
-          "tag": "EZB-Zinsen",
-          "emoji": "📊",
+          "titel": "Gold springt fast drei Prozent – Bitcoin unter Druck",
+          "zusammenfassung": "Der Goldpreis legte am Donnerstag um knapp drei Prozent zu, während Bitcoin deutlich an Wert verlor. Auslöser war eine wachsende Verunsicherung der Märkte angesichts neuer Warnungen zu Sicherheitslücken in gängigen Verschlüsselungssystemen.",
+          "bedeutung": "Die gegenläufige Bewegung von Gold und Bitcoin verdeutlicht, dass Anleger in Phasen systemischer digitaler Risiken klassischen sicheren Häfen den Vorzug geben.",
+          "hintergrund": "Warnungen von Sicherheitsbehörden und Technologieunternehmen vor KI-gestützten Angriffen auf bestehende Verschlüsselungsarchitektur haben an den Märkten für Nervosität gesorgt. Besonders Kryptowährungen, deren gesamte Sicherheitsinfrastruktur auf kryptographischen Protokollen basiert, gerieten unter Verkaufsdruck.\n\nGold profitierte dagegen als klassischer Wertspeicher von der Risikoaversion der Investoren. Marktbeobachter sehen in der Bewegung ein Signal, dass die Debatte um digitale Sicherheitsrisiken zunehmend auch makroökonomische Auswirkungen entfaltet.",
+          "tag": "Rohstoffe",
+          "emoji": "🥇",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
         },
         {
           "id": "boerse-1",
-          "titel": "Südkoreas Exporte verdoppeln sich dank Chip-Boom",
-          "zusammenfassung": "Südkorea hat im November einen spektakulären Exportanstieg verbucht: Die Gesamtausfuhren verdoppelten sich im Jahresvergleich, getrieben von einem Halbleiterexport-Sprung um 265 Prozent. Der Chip-Boom spiegelt die weltweit explodierende Nachfrage nach KI-Hardware wider.",
-          "bedeutung": "Südkoreas Exportzahlen sind ein Frühindikator für den globalen Technologie- und Halbleiterzyklus und signalisieren anhaltend starke Nachfrage nach KI-Chips.",
-          "hintergrund": "Südkorea, Heimat von Samsung und SK Hynix, zählt zu den weltweit führenden Produzenten von Speicherchips. Der massive Exportsprung bestätigt, dass der durch künstliche Intelligenz ausgelöste Investitionsboom in Rechenzentren und Chips ungebrochen anhält. Besonders die Nachfrage nach Hochleistungsspeicher für KI-Anwendungen treibt die Zahlen in die Höhe.\n\nFür die Finanzmärkte sind die Daten ein positives Signal für den gesamten Halbleitersektor. Aktien von Chipherstellern und deren Zulieferern dürften von der Meldung profitieren. Gleichzeitig unterstreicht der Boom Südkoreas wachsende strategische Bedeutung in der globalen Lieferkette für kritische Technologien.",
-          "tag": "Halbleiter-Boom",
-          "emoji": "💾",
+          "titel": "US-Jobmarktbericht morgen: Erwartungen gedämpft",
+          "zusammenfassung": "Der monatliche US-Arbeitsmarktbericht wird an diesem Freitag veröffentlicht und dürfte laut Ökonomen einen Zuwachs von rund 86.000 Stellen außerhalb der Landwirtschaft ausweisen. Das wäre deutlich weniger als die 165.000 neuen Stellen im Oktober.",
+          "bedeutung": "Der Bericht ist ein zentraler Indikator für die weitere Zinspolitik der US-Notenbank Fed und damit für globale Kapitalmarktentscheidungen.",
+          "hintergrund": "Nach dem starken Oktober-Wert hatten einige Ökonomen auf eine Fortsetzung des Jobwachstums gehofft. Die bereits veröffentlichten ADP-Daten, die nur 76.000 neue Stellen im privaten Sektor auswiesen, haben die Erwartungen jedoch gedämpft und lassen auf eine spürbare Verlangsamung schließen.\n\nFür die Federal Reserve wäre eine deutliche Abschwächung des Jobmarktes ein weiteres Argument, den Zinssenkungszyklus fortzusetzen oder zumindest keine neuen Erhöhungen vorzunehmen. Die Märkte preisen die Zahlen bereits ein, weshalb überraschende Abweichungen nach oben oder unten zu erheblicher Volatilität führen könnten.",
+          "tag": "Arbeitsmarkt",
+          "emoji": "📊",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
         },
         {
           "id": "boerse-2",
-          "titel": "US-Stellenangebote steigen auf Zweijahreshoch",
-          "zusammenfassung": "Im Oktober stieg die Zahl offener Stellen in den USA auf 7,74 Millionen und erreichte damit den höchsten Stand seit über zwei Jahren. Der Anstieg um rund 214.000 gegenüber dem Vormonat deutet auf einen robusten Arbeitsmarkt hin.",
-          "bedeutung": "Ein angespannter Arbeitsmarkt könnte die US-Notenbank Fed in ihrer Zinssenkungsstrategie bremsen und die Markterwartungen für 2027 neu kalibrieren.",
-          "hintergrund": "Die sogenannten JOLTS-Daten – die monatliche Erhebung offener Stellen und Arbeitskräftebewegungen – gelten als wichtiger Vorlaufindikator für den US-Arbeitsmarkt. Ein Anstieg auf den höchsten Stand seit Mai 2024 signalisiert, dass die Nachfrage nach Arbeitskräften trotz aller wirtschaftlicher Unsicherheiten robust bleibt.\n\nFür die Federal Reserve ist das ein zweischneidiges Signal: Einerseits spricht ein starker Arbeitsmarkt für die Gesundheit der Konjunktur, andererseits hält er den Lohndruck und damit die Inflation hoch. Investoren werden die am Freitag erwarteten offiziellen Beschäftigungszahlen (Non-Farm Payrolls) genau beobachten, um die weitere geldpolitische Richtung der Fed einzuschätzen.",
-          "tag": "US-Arbeitsmarkt",
-          "emoji": "💼",
+          "titel": "Trump telefonierte mit möglichem Fed-Chef Warsh vor Zinsentscheid",
+          "zusammenfassung": "US-Präsident Trump hat nach eigenen Angaben mit Kevin Warsh telefoniert, der als möglicher künftiger Vorsitzender der Federal Reserve gehandelt wird. Themen des Gesprächs waren Konjunktur und Lage am Arbeitsmarkt.",
+          "bedeutung": "Das Telefonat nährt Spekulationen über Trumps Einflussnahme auf die Geldpolitik und könnte die Unabhängigkeit der Fed als Institution erneut in Frage stellen.",
+          "hintergrund": "Kevin Warsh war bereits von 2006 bis 2011 Mitglied des Fed-Gouverneursrats und gilt als Favorit Trumps für den Posten des Fed-Vorsitzenden, sollte Jerome Powells Amtszeit enden oder dieser vorzeitig abgelöst werden. Warsh ist für eine eher restriktivere Geldpolitik bekannt.\n\nDas Bekanntwerden des Telefonats kommt zu einem heiklen Zeitpunkt, da die Fed kurz vor einer Zinsentscheidung steht. Marktteilnehmer reagierten nervös, da jede Andeutung politischer Einflussnahme auf die Notenbank die Glaubwürdigkeit der Institution und damit die Stabilität der Finanzmärkte gefährden kann.",
+          "tag": "Geldpolitik",
+          "emoji": "🏦",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
         }
       ]
     }
