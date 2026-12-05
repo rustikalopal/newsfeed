@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T01:15:37.720170+00:00",
-  "datum": "Freitag, 4. Dezember 2026",
+  "generated_at": "2026-12-05T04:29:08.648135+00:00",
+  "datum": "Samstag, 5. Dezember 2026",
   "ressorts": [
     {
       "id": "politik",
@@ -9,36 +9,36 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "Russland bombardiert Kyjiw: Einkaufszentrum getroffen",
-          "zusammenfassung": "Ein massiver russischer Drohnen- und Raketenangriff hat die ukrainische Hauptstadt Kyjiw erschüttert und dabei ein Einkaufszentrum getroffen. Die schiere Menge der eingesetzten Flugkörper überforderte die ukrainische Luftabwehr und forderte zahlreiche Opfer.",
-          "bedeutung": "Der Angriff markiert eine weitere Eskalation des russischen Krieges gegen die Zivilbevölkerung und erhöht den Druck auf westliche Verbündete, weitere Luftabwehrsysteme zu liefern.",
-          "hintergrund": "Russland setzt seit Monaten auf den massenhaften Einsatz von Drohnen und Marschflugkörpern, um die ukrainische Infrastruktur und die Zivilbevölkerung zu zermürben. Die gleichzeitige Entsendung großer Schwärme zielt darauf ab, Abwehrsysteme zu sättigen und so Treffer in bewohnten Gebieten zu erzwingen.\n\nDie internationale Gemeinschaft reagiert mit wachsender Besorgnis auf die zunehmende Brutalität der Angriffe. NATO-Partner diskutieren erneut über die Lieferung zusätzlicher Flugabwehrkapazitäten, während humanitäre Organisationen vor einer weiteren Verschlechterung der Lage für Zivilisten warnen.",
-          "tag": "Ukraine-Krieg",
-          "emoji": "💥",
+          "titel": "Explosion in russischem Atomwaffenzentrum – fünf Tote",
+          "zusammenfassung": "Bei einem Vorfall in einer russischen Einrichtung zur Entwicklung und Erforschung von Atomwaffen kamen fünf Menschen ums Leben. Behörden versicherten, es bestehe keine nukleare Bedrohung für die Bevölkerung.",
+          "bedeutung": "Ein Unfall in einem Kernwaffenzentrum Russlands weckt international Fragen über Sicherheitsstandards und Transparenz in sensiblen Nuklearanlagen.",
+          "hintergrund": "Der Vorfall ereignete sich in einem streng gesicherten Forschungs- und Entwicklungskomplex, der mit dem russischen Atomwaffenprogramm in Verbindung steht. Offizielle Stellen bemühten sich rasch, Spekulationen über mögliche Strahlungsgefahren zu zerstreuen.\n\nAngesichts des laufenden Krieges in der Ukraine und der erhöhten nuklearen Rhetorik Moskaus in den vergangenen Jahren wird jeder sicherheitsrelevante Vorfall in russischen Atomeinrichtungen von der internationalen Gemeinschaft mit besonderer Aufmerksamkeit verfolgt.",
+          "tag": "Atomsicherheit",
+          "emoji": "☢️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-1",
-          "titel": "Nvidia-Chef vor US-Senat: KI-Chips in China geschmuggelt",
-          "zusammenfassung": "Nvidia-Gründer Jensen Huang musste sich in einer harten Anhörung vor dem US-Senat zu Berichten über den Schmuggel von KI-Chips nach China und zu Verbindungen einer mutmaßlichen chinesischen Agentin erklären. Die Befragung offenbarte tiefe Bedenken der US-Gesetzgeber hinsichtlich nationaler Sicherheitsrisiken durch Nvidia-Technologie.",
-          "bedeutung": "Die Anhörung verdeutlicht, wie stark der Konflikt zwischen westlichen Technologieunternehmen und Chinas Zugang zu fortschrittlicher KI-Hardware die geopolitische Agenda bestimmt.",
-          "hintergrund": "Die USA haben in den vergangenen Jahren schrittweise Exportbeschränkungen für leistungsfähige Halbleiter nach China eingeführt, um Pekings Aufrüstung im Bereich künstlicher Intelligenz zu bremsen. Dennoch gelangen immer wieder Chips über Umwege an chinesische Empfänger – ein Problem, das Behörden und Gesetzgeber gleichermaßen alarmiert.\n\nFür Nvidia, das mit seinen KI-Grafikprozessoren zum wertvollsten Unternehmen der Welt aufgestiegen ist, steht bei der Debatte mehr auf dem Spiel als Reputation: Mögliche schärfere Regulierungen könnten das Geschäftsmodell des Konzerns fundamental verändern und globale KI-Lieferketten neu ordnen.",
-          "tag": "KI-Sicherheit",
-          "emoji": "🔬",
+          "titel": "Trump verteidigt Nvidia-Chef nach hartem Kongress-Verhör",
+          "zusammenfassung": "US-Präsident Trump stellte sich hinter Jensen Huang, nachdem dieser sich stundenlangen Befragungen durch amerikanische Gesetzgeber gestellt hatte. Trump bezeichnete Halbleiterchips als die mächtigste Waffe der Welt und forderte Schutz für den Nvidia-Chef.",
+          "bedeutung": "Die Aussage verdeutlicht, wie zentral der Kampf um KI-Chips für die globale Machtpolitik geworden ist und wie eng Technologieunternehmen in geopolitische Konflikte eingebunden sind.",
+          "hintergrund": "Jensen Huang stand im Mittelpunkt harter Anhörungen im US-Kongress, bei denen Abgeordnete beider Parteien ihn zu mutmaßlichem Chip-Schmuggel nach China, persönlichen Beziehungen zu einer angeblichen chinesischen Agentin und nationalen Sicherheitsrisiken befragten. Die Sitzungen gelten als eine der intensivsten Befragungen eines Tech-Chefs durch den Kongress in jüngster Erinnerung.\n\nTrumps öffentliche Verteidigung Huangs unterstreicht die strategische Bedeutung, die Washington dem US-amerikanischen KI-Chipsektor beimisst – zugleich aber auch die Spannungen zwischen wirtschaftlichen Interessen und dem Ziel, Chinas technologischen Aufstieg zu bremsen.",
+          "tag": "KI-Geopolitik",
+          "emoji": "🇺🇸",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-2",
-          "titel": "Huthis greifen Saudi-Arabien an: Syriens Marinekommandant tot",
-          "zusammenfassung": "Beim Beschuss zweier saudi-arabischer Militärbasen durch die jemenitischen Huthis wurde offenbar auch Syriens Marinekommandant getötet, der sich zu Übungszwecken im Land befand. Damaskus bestätigte den Tod des hochrangigen Offiziers gegenüber der Nachrichtenagentur Reuters.",
-          "bedeutung": "Der Vorfall weitet den regionalen Konfliktherd im Nahen Osten weiter aus und zeigt, dass die Huthis zunehmend in der Lage sind, koordinierte Angriffe auf strategische Ziele in der gesamten Region durchzuführen.",
-          "hintergrund": "Die Huthis aus dem Jemen haben seit Beginn des Gaza-Krieges ihre Angriffe auf Israel, Saudi-Arabien und internationale Schifffahrtsrouten deutlich intensiviert und sich dabei als relevanter Akteur im regionalen Mächtespiel positioniert. Ihre Drohnen- und Raketenfähigkeiten haben sich trotz jahrelanger Bombardierungen durch die saudi-geführte Koalition weiterentwickelt.\n\nDer Tod eines syrischen Generals auf saudi-arabischem Boden wirft zudem Fragen über die Natur der militärischen Zusammenarbeit zwischen Syrien und Saudi-Arabien auf und könnte die ohnehin fragile Annäherung beider Länder belasten.",
-          "tag": "Naher Osten",
-          "emoji": "⚔️",
+          "titel": "Russland behauptet geleakten Macron-Burnham-Anruf – Empörung in Paris und London",
+          "zusammenfassung": "Russland behauptet, ein vertrauliches Telefonat zwischen dem französischen Präsidenten Macron und dem britischen Premierminister Burnham abgehört und zugespielt bekommen zu haben. Beide Regierungen verurteilten die Behauptungen als neue Eskalationsstufe der russischen Desinformationskampagne.",
+          "bedeutung": "Der Vorwurf gezielter Abhöraktionen gegen westliche Staatschefs und die anschließende öffentliche Inszenierung durch Moskau gefährden das diplomatische Vertrauensklima in Europa erheblich.",
+          "hintergrund": "Russland bestellte die Botschafter beider Länder ein und veröffentlichte Behauptungen über den angeblichen Inhalt des Gesprächs – ein Schritt, den London und Paris als bewusste Provokation und Versuch der Spaltung westlicher Allianzen werteten. Beide Regierungen wiesen die russischen Darstellungen entschieden zurück.\n\nDer Vorfall reiht sich in eine Serie russischer Informationsoperationen gegen europäische Verbündete ein und dürfte die ohnehin angespannten diplomatischen Beziehungen zwischen Moskau und dem Westen weiter belasten.",
+          "tag": "Desinformation",
+          "emoji": "🕵️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -49,25 +49,36 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "Ransomware-Verbote: Krankenhäuser dürfen Hacker nicht mehr zahlen",
-          "zusammenfassung": "Öffentlich finanzierte Einrichtungen wie Krankenhäuser, Schulen und Kraftwerke sollen künftig per Gesetz keine Lösegelder mehr an Cyberkriminelle zahlen dürfen. Bei Zuwiderhandlung drohen empfindliche Bußgelder, um den Anreiz für Hackerangriffe auf kritische Infrastruktur zu unterbinden.",
-          "bedeutung": "Das Vorhaben könnte das globale Geschäftsmodell von Ransomware-Gruppen fundamental erschüttern, da öffentliche Institutionen bisher zu den lukrativsten Zielen von Cybererpressern zählten.",
-          "hintergrund": "Cyberangriffe auf kritische Infrastruktur haben in den vergangenen Jahren drastisch zugenommen. Krankenhäuser und Energieversorger zahlen häufig Millionenbeträge, weil sie sich keinen längeren Ausfall ihrer Systeme leisten können – was Hacker erst recht zu weiteren Angriffen motiviert.\n\nExperten sehen in einem Zahlungsverbot ein zweischneidiges Schwert: Einerseits könnte es die finanzielle Grundlage krimineller Gruppen zerstören, andererseits steigt die Gefahr, dass Angreifer ihre Taktiken verschieben und statt Datenverschlüsselung verstärkt auf die Zerstörung von Systemen setzen.",
-          "tag": "Cybersicherheit",
-          "emoji": "🔐",
+          "titel": "Nvidia-Chef in Washington: Die größten Enthüllungen der Woche",
+          "zusammenfassung": "Jensen Huang wurde in öffentlichen und nicht öffentlichen Anhörungen stundenlang von US-Gesetzgebern befragt – zu Chip-Schmuggel, Sicherheitsbedenken und persönlichen Verstrickungen. Die Aussagen gelten als wegweisend für die künftige Regulierung des KI-Chip-Exports.",
+          "bedeutung": "Die Anhörungen könnten weitreichende Konsequenzen für Nvidias Geschäftsmodell und die gesamte US-amerikanische Halbleiterindustrie haben.",
+          "hintergrund": "Huang räumte ein, dass Nvidia-Chips trotz bestehender Exportkontrollen auf illegalem Weg nach China gelangt sind. Damit rückt die Frage in den Mittelpunkt, ob die bisherigen Handelsbeschränkungen ausreichen, um den Technologietransfer in sensible Bereiche zu verhindern.\n\nDie Woche in Washington dürfte auch intern bei Nvidia Spuren hinterlassen: Spekulationen über Huangs Zukunft als Unternehmenschef haben merklich zugenommen, nachdem heikle Details über persönliche Beziehungen an die Öffentlichkeit drangen.",
+          "tag": "Halbleiter",
+          "emoji": "💻",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "Alstom sichert sich 1,7-Milliarden-Pfund-Auftrag für britische Züge",
-          "zusammenfassung": "Der französische Schienenfahrzeughersteller Alstom hat einen Großauftrag über 1,7 Milliarden Pfund für die Lieferung einer neuen Zugflotte in Großbritannien erhalten. Die Fahrzeuge sollen im Alstom-Werk in Derby gefertigt werden und sichern damit Tausende britische Industriearbeitsplätze.",
-          "bedeutung": "Der Auftrag ist ein bedeutendes Signal für die Zukunft der europäischen Schienenfertigung und zeigt, dass trotz wirtschaftlicher Unsicherheiten massive Investitionen in die Bahninfrastruktur fließen.",
-          "hintergrund": "Alstom hatte zuletzt mit erheblichen finanziellen Schwierigkeiten zu kämpfen und musste sein Geschäft nach der Übernahme von Bombardier Transportation restrukturieren. Der britische Großauftrag kommt für den Konzern zur Entlastung und stärkt seinen Ruf als führender europäischer Zugbauer.\n\nFür Großbritannien wiederum ist der Deal industriepolitisch bedeutsam: Derby gilt als Herzstück der britischen Eisenbahnindustrie, und die Vergabe an ein lokal produzierendes Unternehmen entspricht der politischen Linie, Wertschöpfung im Inland zu halten.",
-          "tag": "Industrie",
-          "emoji": "🚆",
+          "titel": "Bitcoin auf Zweijahrestief – KI-Verschlüsselungsangst drückt Kurs",
+          "zusammenfassung": "Der Bitcoin-Kurs ist auf den niedrigsten Stand seit zwei Jahren gefallen, nachdem führende Technologieunternehmen eindringlich vor Schwachstellen bestehender Verschlüsselungssysteme im KI-Zeitalter gewarnt haben. Die Sorge, dass KI-basierte Angriffe kryptografische Sicherheitsstandards untergraben könnten, belastet den gesamten Kryptomarkt.",
+          "bedeutung": "Die Debatte um KI-gestützte Entschlüsselung bedroht die technologische Grundlage digitaler Währungen und zwingt die Branche zur grundlegenden Neubewertung ihrer Sicherheitsarchitektur.",
+          "hintergrund": "Mehrere der weltgrößten Technologiekonzerne haben Organisationen aufgerufen, ihre Verschlüsselungssysteme dringend auf den neuesten Stand zu bringen, da fortschrittliche KI-Modelle klassische Kryptografie potenziell angreifbar machen könnten. Diese Warnung traf den Kryptomarkt hart, da Blockchain-Technologien fundamental auf eben jener Verschlüsselung basieren.\n\nAnalysten sehen in der aktuellen Kursschwäche nicht nur eine kurzfristige Reaktion, sondern ein Symptom tiefergehender struktureller Unsicherheiten, mit denen sich die Kryptoindustrie in den kommenden Jahren auseinandersetzen muss.",
+          "tag": "Krypto",
+          "emoji": "₿",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "wirtschaft-2",
+          "titel": "Cyberangriff legt Rentenportale in Großbritannien lahm",
+          "zusammenfassung": "Ein Cyberangriff auf staatliche Systeme in Großbritannien hat Millionen Menschen vorübergehend den Zugang zu Renten- und Kindesunterhaltsdiensten verwehrt. Die betroffenen Plattformen werden schrittweise wiederhergestellt.",
+          "bedeutung": "Der Angriff auf kritische Sozialinfrastruktur zeigt die wachsende Verwundbarkeit staatlicher Digitaldienstleistungen gegenüber Cyberbedrohungen.",
+          "hintergrund": "Betroffen waren zentrale Online-Portale, über die Millionen britischer Bürgerinnen und Bürger ihre staatliche Rente verwalten oder Unterhaltsansprüche für Kinder geltend machen. Der Ausfall dauerte mehrere Tage und traf besonders vulnerable Bevölkerungsgruppen hart.\n\nDie Behörden arbeiten an der schrittweisen Wiederherstellung der Systeme, ohne bisher Details über Herkunft oder Ausmaß des Angriffs zu veröffentlichen. Der Vorfall entfacht erneut eine Debatte über die Cybersicherheit staatlicher IT-Infrastruktur in Europa.",
+          "tag": "Cybersicherheit",
+          "emoji": "🔐",
+          "quelle": "BBC",
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -78,36 +89,36 @@
       "stories": [
         {
           "id": "boerse-0",
-          "titel": "Gold springt drei Prozent – Bitcoin rutscht ab",
-          "zusammenfassung": "Der Goldpreis legte am Donnerstag um knapp drei Prozent zu, während Bitcoin deutlich nachgab. Auslöser war eine erneute Warnung zu Sicherheitslücken in bestehenden Verschlüsselungssystemen, die Investoren in sichere Häfen trieb.",
-          "bedeutung": "Die gegenläufige Bewegung von Gold und Bitcoin verdeutlicht, dass Krypto-Assets in Krisenszenarien mit Bezug zur digitalen Sicherheit nicht als gleichwertiger sicherer Hafen wahrgenommen werden.",
-          "hintergrund": "Warnungen vor Quantencomputing-Risiken für kryptographische Systeme treffen Bitcoin besonders hart, da die Blockchain-Technologie auf eben jenen Verschlüsselungsstandards basiert, die als potenziell verwundbar gelten. Anleger schichteten entsprechend in das klassische Krisenmetall Gold um.\n\nDer Goldpreis befindet sich damit wieder in der Nähe seiner Jahreshochs, während die Kryptomärkte seit Tagen unter erhöhtem Verkaufsdruck stehen. Marktbeobachter beobachten genau, ob sich dieser Trend vor dem Wochenende mit der Veröffentlichung der US-Arbeitsmarktdaten fortsetzt oder umkehrt.",
-          "tag": "Gold & Krypto",
-          "emoji": "📈",
+          "titel": "US-Jobmarkt bricht ein: Nur minus 6.000 Stellen im November",
+          "zusammenfassung": "Die US-Wirtschaft verlor im November netto rund 6.000 Stellen – ein schockierender Rückgang, der weit unter den Erwartungen von rund 90.000 neuen Jobs lag. Die Zahlen trüben das Bild für die bevorstehende Zinsentscheidung der US-Notenbank Federal Reserve erheblich.",
+          "bedeutung": "Ein unerwarteter Stellenabbau in der weltgrößten Volkswirtschaft könnte die Fed zu einer veränderten Zinsstrategie zwingen und die globalen Kapitalmärkte unter Druck setzen.",
+          "hintergrund": "Ökonomen hatten im Vorfeld mit einem moderaten Stellenwachstum gerechnet. Der tatsächliche Rückgang überraschte die Märkte und weckte Rezessionssorgen, obwohl die Arbeitslosenquote leicht zurückging – ein statistisches Paradoxon, das auf eine sinkende Erwerbsbeteiligung hindeutet.\n\nDie Zahlen kommen zu einem denkbar ungünstigen Zeitpunkt: Die Fed steht kurz vor einer Zinssitzung, und die neuen Arbeitsmarktdaten könnten das Lager der Zinssenkungsbefürworter im Offenmarktausschuss stärken.",
+          "tag": "Arbeitsmarkt",
+          "emoji": "📉",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
         },
         {
           "id": "boerse-1",
-          "titel": "US-Arbeitsmarktdaten heute: Ökonomen erwarten Abschwächung",
-          "zusammenfassung": "Der monatliche US-Arbeitsmarktbericht wird am heutigen Freitag veröffentlicht und gilt als wichtigster Datenpunkt der Woche für die Finanzmärkte. Ökonomen rechnen mit rund 86.000 neu geschaffenen Stellen im November, deutlich weniger als die 165.000 im Oktober.",
-          "bedeutung": "Schwächere Jobdaten könnten die Erwartung einer baldigen Zinssenkung durch die US-Notenbank Fed stärken und die Märkte in ihrer Richtung bis Jahresende maßgeblich beeinflussen.",
-          "hintergrund": "Die US-Wirtschaft sendet seit Monaten gemischte Signale: Während der Konsum robust bleibt, kühlt der Arbeitsmarkt graduell ab. Fed-Vertreter haben betont, dass sie weitere Daten abwarten wollen, bevor sie über den nächsten Zinsentscheid befinden.\n\nDer bereits vorab veröffentlichte ADP-Bericht, der nur den privaten Sektor abbildet, wies mit 76.000 neuen Stellen auf eine spürbare Verlangsamung hin. Sollte der offizielle Bericht ähnlich ausfallen, dürfte das Spekulationen über eine Zinssenkung im ersten Quartal 2027 anheizen.",
-          "tag": "Arbeitsmarkt",
-          "emoji": "📊",
+          "titel": "Indiens Zentralbank erhöht Leitzins überraschend stark um 50 Punkte",
+          "zusammenfassung": "Die Reserve Bank of India hob ihren Leitzins um einen halben Prozentpunkt an – deutlich mehr als von Märkten und Analysten erwartet. Auslöser ist eine hartnäckig hohe Inflation, die bis Mitte 2027 auf erhöhtem Niveau verharren dürfte.",
+          "bedeutung": "Eine aggressive Zinserhöhung in der fünftgrößten Volkswirtschaft der Welt signalisiert, dass der globale Inflationsdruck noch nicht überwunden ist und beeinflusst internationale Kapitalflüsse in Schwellenländer.",
+          "hintergrund": "Indiens Verbraucherpreise stiegen zuletzt auf über sechs Prozent, womit die Teuerung das Zielband der Zentralbank merklich überschreitet. Höhere Energiekosten und Nahrungsmittelpreise gelten als Haupttreiber.\n\nDie unerwartete Größenordnung der Zinsanhebung überraschte internationale Investoren und ließ die Rupie kurzfristig aufwerten. Ökonomen warnen jedoch, dass die restriktive Geldpolitik das Wirtschaftswachstum des Landes bremsen könnte.",
+          "tag": "Schwellenländer",
+          "emoji": "🇮🇳",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
         },
         {
           "id": "boerse-2",
-          "titel": "Trump telefoniert mit Notenbank-Favorit vor Fed-Sitzung",
-          "zusammenfassung": "US-Präsident Donald Trump hat nach eigenen Angaben mit Kevin Warsh telefoniert, der als möglicher künftiger Fed-Vorsitzender gilt. Themen des Gesprächs waren die Lage der Wirtschaft und des Arbeitsmarkts.",
-          "bedeutung": "Das Telefonat nährt Spekulationen über politischen Einfluss auf die Geldpolitik und könnte Fragen zur Unabhängigkeit der US-Notenbank aufwerfen, die Märkte weltweit sensibel verfolgen.",
-          "hintergrund": "Warsh, ein ehemaliges Fed-Gouverneursmitglied und Wall-Street-Banker, wird seit Längerem als potenzieller Nachfolger von Fed-Chef Jerome Powell gehandelt, dessen Amtszeit 2026 ausläuft. Trump hatte Powell in der Vergangenheit mehrfach öffentlich kritisiert und tiefere Zinsen gefordert.\n\nEin direkter Kontakt zwischen dem Präsidenten und einem potenziellen Notenbankkandidaten kurz vor einer Fed-Entscheidung ist zwar nicht illegal, gilt aber als heikles Signal. Devisenhändler reagierten auf die Meldung mit leichten Schwankungen beim US-Dollar, da Marktteilnehmer eine lockerere Geldpolitik unter einem Trump-nahen Fed-Chef einzupreisen begannen.",
-          "tag": "Fed & Zinspolitik",
-          "emoji": "🏦",
+          "titel": "OECD warnt: KI-Ausverkauf gefährdet globales Wachstum",
+          "zusammenfassung": "Die OECD hob ihre globale Wachstumsprognose leicht an, mahnte aber gleichzeitig vor dünner werdenden wirtschaftlichen Puffern. Ein anhaltender Ausverkauf an den KI-Märkten, hohe Staatsverschuldung und Inflationsrisiken könnten die Weltwirtschaft empfindlich treffen.",
+          "bedeutung": "Die Warnung der OECD unterstreicht, wie stark die Weltwirtschaft inzwischen von der Entwicklung an den Technologie- und KI-Märkten abhängt – eine neue strukturelle Verwundbarkeit.",
+          "hintergrund": "Trotz einer leicht optimistischeren Wachstumsprognose für 2027 betonen die OECD-Ökonomen, dass die wirtschaftlichen Reserven vieler Länder nach Jahren von Pandemie, Energiekrise und hoher Inflation deutlich geschrumpft sind. Unerwartete Schocks könnten daher größere Schäden anrichten als in früheren Zyklen.\n\nBesonders der jüngste Kursverfall bei KI-Aktien bereitet der Organisation Sorgen, da er Rückkopplungseffekte auf Investitionen, Vertrauen und letztlich auf die Realwirtschaft haben könnte.",
+          "tag": "Weltwirtschaft",
+          "emoji": "🌐",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
         }
       ]
     }
