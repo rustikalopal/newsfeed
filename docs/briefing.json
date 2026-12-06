@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T04:29:08.648135+00:00",
-  "datum": "Samstag, 5. Dezember 2026",
+  "generated_at": "2026-12-06T04:02:13.737489+00:00",
+  "datum": "Sonntag, 6. Dezember 2026",
   "ressorts": [
     {
       "id": "politik",
@@ -9,36 +9,36 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "Explosion in russischem Atomwaffenzentrum – fünf Tote",
-          "zusammenfassung": "Bei einem Vorfall in einer russischen Einrichtung zur Entwicklung und Erforschung von Atomwaffen kamen fünf Menschen ums Leben. Behörden versicherten, es bestehe keine nukleare Bedrohung für die Bevölkerung.",
-          "bedeutung": "Ein Unfall in einem Kernwaffenzentrum Russlands weckt international Fragen über Sicherheitsstandards und Transparenz in sensiblen Nuklearanlagen.",
-          "hintergrund": "Der Vorfall ereignete sich in einem streng gesicherten Forschungs- und Entwicklungskomplex, der mit dem russischen Atomwaffenprogramm in Verbindung steht. Offizielle Stellen bemühten sich rasch, Spekulationen über mögliche Strahlungsgefahren zu zerstreuen.\n\nAngesichts des laufenden Krieges in der Ukraine und der erhöhten nuklearen Rhetorik Moskaus in den vergangenen Jahren wird jeder sicherheitsrelevante Vorfall in russischen Atomeinrichtungen von der internationalen Gemeinschaft mit besonderer Aufmerksamkeit verfolgt.",
-          "tag": "Atomsicherheit",
-          "emoji": "☢️",
+          "titel": "USA vollstrecken erstmals seit 1965 Militärhinrichtung",
+          "zusammenfassung": "Das US-Militär hat den Attentäter vom Fort Hood durch ein Erschießungskommando hingerichtet – die erste Militärexekution seit über sechs Jahrzehnten. Der Fall war jahrelang durch die Instanzen gezogen worden.",
+          "bedeutung": "Die Hinrichtung markiert eine historische Zäsur im US-Militärjustizsystem und entfacht erneut die Debatte über die Todesstrafe auf Bundesebene.",
+          "hintergrund": "Der Verurteilte hatte 2009 auf dem Militärstützpunkt Fort Hood in Texas 13 Menschen getötet und Dutzende verletzt. Seitdem befand er sich in der Todeszelle des Militärs, während juristische Auseinandersetzungen die Vollstreckung immer wieder verzögerten.\n\nMit der Hinrichtung setzt die Regierung Trump ein klares Signal in der Strafpolitik. Es ist die erste Exekution durch das US-Militär seit 1961 und wirft grundlegende Fragen über die Zukunft der Militärgerichtsbarkeit und die Anwendung der Todesstrafe in den Vereinigten Staaten auf.",
+          "tag": "Militärjustiz",
+          "emoji": "⚖️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-1",
-          "titel": "Trump verteidigt Nvidia-Chef nach hartem Kongress-Verhör",
-          "zusammenfassung": "US-Präsident Trump stellte sich hinter Jensen Huang, nachdem dieser sich stundenlangen Befragungen durch amerikanische Gesetzgeber gestellt hatte. Trump bezeichnete Halbleiterchips als die mächtigste Waffe der Welt und forderte Schutz für den Nvidia-Chef.",
-          "bedeutung": "Die Aussage verdeutlicht, wie zentral der Kampf um KI-Chips für die globale Machtpolitik geworden ist und wie eng Technologieunternehmen in geopolitische Konflikte eingebunden sind.",
-          "hintergrund": "Jensen Huang stand im Mittelpunkt harter Anhörungen im US-Kongress, bei denen Abgeordnete beider Parteien ihn zu mutmaßlichem Chip-Schmuggel nach China, persönlichen Beziehungen zu einer angeblichen chinesischen Agentin und nationalen Sicherheitsrisiken befragten. Die Sitzungen gelten als eine der intensivsten Befragungen eines Tech-Chefs durch den Kongress in jüngster Erinnerung.\n\nTrumps öffentliche Verteidigung Huangs unterstreicht die strategische Bedeutung, die Washington dem US-amerikanischen KI-Chipsektor beimisst – zugleich aber auch die Spannungen zwischen wirtschaftlichen Interessen und dem Ziel, Chinas technologischen Aufstieg zu bremsen.",
-          "tag": "KI-Geopolitik",
-          "emoji": "🇺🇸",
+          "titel": "Terrorangriff auf Pakistans Kupfermine fordert acht Tote",
+          "zusammenfassung": "Bewaffnete Militante haben das Reko-Diq-Bergbauprojekt in der pakistanischen Provinz Belutschistan angegriffen und dabei acht Menschen getötet, darunter drei Ausländer. Dutzende weitere Personen wurden als Geiseln genommen.",
+          "bedeutung": "Der Anschlag auf eines der weltgrößten unerschlossenen Kupfer- und Goldvorkommen gefährdet milliardenschwere internationale Investitionen und unterstreicht die anhaltende Instabilität in Belutschistan.",
+          "hintergrund": "Das Reko-Diq-Projekt gilt als eines der bedeutendsten Bergbauvorhaben weltweit und zieht erhebliche ausländische Investitionen an. Belutschistische Separatistengruppen lehnen derartige Projekte jedoch seit Jahren ab und verüben regelmäßig Anschläge auf Infrastruktur und Personal.\n\nDer Angriff dürfte internationale Partner verunsichern und die ohnehin schwierigen Sicherheitsgespräche zwischen Islamabad und ausländischen Investoren weiter belasten. Pakistan steht vor der doppelten Herausforderung, die wirtschaftliche Entwicklung der Region voranzutreiben und gleichzeitig die Sicherheit zu gewährleisten.",
+          "tag": "Terrorismus",
+          "emoji": "💥",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-2",
-          "titel": "Russland behauptet geleakten Macron-Burnham-Anruf – Empörung in Paris und London",
-          "zusammenfassung": "Russland behauptet, ein vertrauliches Telefonat zwischen dem französischen Präsidenten Macron und dem britischen Premierminister Burnham abgehört und zugespielt bekommen zu haben. Beide Regierungen verurteilten die Behauptungen als neue Eskalationsstufe der russischen Desinformationskampagne.",
-          "bedeutung": "Der Vorwurf gezielter Abhöraktionen gegen westliche Staatschefs und die anschließende öffentliche Inszenierung durch Moskau gefährden das diplomatische Vertrauensklima in Europa erheblich.",
-          "hintergrund": "Russland bestellte die Botschafter beider Länder ein und veröffentlichte Behauptungen über den angeblichen Inhalt des Gesprächs – ein Schritt, den London und Paris als bewusste Provokation und Versuch der Spaltung westlicher Allianzen werteten. Beide Regierungen wiesen die russischen Darstellungen entschieden zurück.\n\nDer Vorfall reiht sich in eine Serie russischer Informationsoperationen gegen europäische Verbündete ein und dürfte die ohnehin angespannten diplomatischen Beziehungen zwischen Moskau und dem Westen weiter belasten.",
-          "tag": "Desinformation",
-          "emoji": "🕵️",
+          "titel": "US-Kampfjet über Hormuzsstraße abgeschossen, Pilot gerettet",
+          "zusammenfassung": "Ein amerikanisches Militärflugzeug ist über der strategisch bedeutsamen Straße von Hormuz abgestürzt, der Pilot konnte geborgen werden. US-Präsident Trump bestätigte den Vorfall, ließ die Ursache jedoch offen.",
+          "bedeutung": "Ein Zwischenfall in der Straße von Hormuz – einer der wichtigsten Schifffahrtsrouten der Welt – birgt erhebliches geopolitisches Eskalationspotenzial, insbesondere angesichts der angespannten Lage im Nahen Osten.",
+          "hintergrund": "Die Straße von Hormuz verbindet den Persischen Golf mit dem Arabischen Meer und ist eine Schlüsselroute für den globalen Öltransport. Die Region ist seit Jahren ein Brennpunkt militärischer Spannungen, insbesondere zwischen den USA und dem Iran.\n\nTrump hielt sich bewusst bedeckt über die Hintergründe des Vorfalls. Unklar ist, ob es sich um einen technischen Defekt, einen Unfall oder einen feindlichen Abschuss handelt – eine Frage, die in den kommenden Tagen die diplomatischen Kanäle beschäftigen dürfte.",
+          "tag": "Naher Osten",
+          "emoji": "✈️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -49,36 +49,36 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "Nvidia-Chef in Washington: Die größten Enthüllungen der Woche",
-          "zusammenfassung": "Jensen Huang wurde in öffentlichen und nicht öffentlichen Anhörungen stundenlang von US-Gesetzgebern befragt – zu Chip-Schmuggel, Sicherheitsbedenken und persönlichen Verstrickungen. Die Aussagen gelten als wegweisend für die künftige Regulierung des KI-Chip-Exports.",
-          "bedeutung": "Die Anhörungen könnten weitreichende Konsequenzen für Nvidias Geschäftsmodell und die gesamte US-amerikanische Halbleiterindustrie haben.",
-          "hintergrund": "Huang räumte ein, dass Nvidia-Chips trotz bestehender Exportkontrollen auf illegalem Weg nach China gelangt sind. Damit rückt die Frage in den Mittelpunkt, ob die bisherigen Handelsbeschränkungen ausreichen, um den Technologietransfer in sensible Bereiche zu verhindern.\n\nDie Woche in Washington dürfte auch intern bei Nvidia Spuren hinterlassen: Spekulationen über Huangs Zukunft als Unternehmenschef haben merklich zugenommen, nachdem heikle Details über persönliche Beziehungen an die Öffentlichkeit drangen.",
-          "tag": "Halbleiter",
-          "emoji": "💻",
+          "titel": "US-Jobmarkt bricht ein: Nur 6.000 neue Stellen im November",
+          "zusammenfassung": "Der amerikanische Arbeitsmarkt hat im November mit einem Zuwachs von lediglich 6.000 Stellen massiv enttäuscht – Ökonomen hatten mit 90.000 gerechnet. Die überraschenden Zahlen trüben das Bild kurz vor der nächsten Zinsentscheidung der US-Notenbank.",
+          "bedeutung": "Die drastisch schlechteren Jobzahlen erhöhen den Druck auf die Federal Reserve und könnten die Zinserwartungen sowie die globalen Finanzmärkte spürbar bewegen.",
+          "hintergrund": "Der US-Arbeitsmarkt galt zuletzt als eine der wenigen Stabilitätsanker der Weltwirtschaft. Ein derart starker Einbruch der Beschäftigung – kombiniert mit einer leicht gesunkenen Arbeitslosenquote – sendet widersprüchliche Signale und erschwert die geldpolitische Planung erheblich.\n\nDie Daten fallen in eine Phase, in der die Fed ohnehin zwischen Inflationsbekämpfung und Wachstumsunterstützung abwägt. Marktbeobachter rechnen nun mit einer erhöhten Wahrscheinlichkeit baldiger Zinssenkungen, was internationale Kapitalströme und Währungsmärkte beeinflussen dürfte.",
+          "tag": "Arbeitsmarkt",
+          "emoji": "📉",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "Bitcoin auf Zweijahrestief – KI-Verschlüsselungsangst drückt Kurs",
-          "zusammenfassung": "Der Bitcoin-Kurs ist auf den niedrigsten Stand seit zwei Jahren gefallen, nachdem führende Technologieunternehmen eindringlich vor Schwachstellen bestehender Verschlüsselungssysteme im KI-Zeitalter gewarnt haben. Die Sorge, dass KI-basierte Angriffe kryptografische Sicherheitsstandards untergraben könnten, belastet den gesamten Kryptomarkt.",
-          "bedeutung": "Die Debatte um KI-gestützte Entschlüsselung bedroht die technologische Grundlage digitaler Währungen und zwingt die Branche zur grundlegenden Neubewertung ihrer Sicherheitsarchitektur.",
-          "hintergrund": "Mehrere der weltgrößten Technologiekonzerne haben Organisationen aufgerufen, ihre Verschlüsselungssysteme dringend auf den neuesten Stand zu bringen, da fortschrittliche KI-Modelle klassische Kryptografie potenziell angreifbar machen könnten. Diese Warnung traf den Kryptomarkt hart, da Blockchain-Technologien fundamental auf eben jener Verschlüsselung basieren.\n\nAnalysten sehen in der aktuellen Kursschwäche nicht nur eine kurzfristige Reaktion, sondern ein Symptom tiefergehender struktureller Unsicherheiten, mit denen sich die Kryptoindustrie in den kommenden Jahren auseinandersetzen muss.",
-          "tag": "Krypto",
-          "emoji": "₿",
+          "titel": "Nvidia-Chef räumt KI-Chip-Schmuggel nach China ein",
+          "zusammenfassung": "Jensen Huang, Chef des Halbleiterkonzerns Nvidia, hat vor dem US-Senat eingestanden, dass amerikanische KI-Chips trotz Exportverboten nach China geschmuggelt wurden. Die Anhörung förderte zudem Fragen zu nationalen Sicherheitsrisiken und persönlichen Verbindungen zutage.",
+          "bedeutung": "Der Fall offenbart strukturelle Schwächen im US-Exportkontrollregime für Schlüsseltechnologien und verschärft den geopolitischen Technologiekonflikt zwischen Washington und Peking.",
+          "hintergrund": "Die USA haben in den vergangenen Jahren schrittweise strenge Exportbeschränkungen für hochentwickelte KI-Chips eingeführt, um Chinas militärische und technologische Entwicklung zu bremsen. Dass diese Schranken offenbar systematisch umgangen werden, stellt die Effektivität dieser Strategie fundamental in Frage.\n\nHuang wurde stundenlang von Senatoren aus beiden Parteien zu Schmuggelnetzwerken, mutmaßlichen Verbindungen zu chinesischen Akteuren und möglichen Interessenkonflikten befragt. Die Anhörung dürfte weitreichende Konsequenzen für die US-Halbleiterpolitik und Nvidias Zukunft haben.",
+          "tag": "Technologiekonflikt",
+          "emoji": "🔬",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-2",
-          "titel": "Cyberangriff legt Rentenportale in Großbritannien lahm",
-          "zusammenfassung": "Ein Cyberangriff auf staatliche Systeme in Großbritannien hat Millionen Menschen vorübergehend den Zugang zu Renten- und Kindesunterhaltsdiensten verwehrt. Die betroffenen Plattformen werden schrittweise wiederhergestellt.",
-          "bedeutung": "Der Angriff auf kritische Sozialinfrastruktur zeigt die wachsende Verwundbarkeit staatlicher Digitaldienstleistungen gegenüber Cyberbedrohungen.",
-          "hintergrund": "Betroffen waren zentrale Online-Portale, über die Millionen britischer Bürgerinnen und Bürger ihre staatliche Rente verwalten oder Unterhaltsansprüche für Kinder geltend machen. Der Ausfall dauerte mehrere Tage und traf besonders vulnerable Bevölkerungsgruppen hart.\n\nDie Behörden arbeiten an der schrittweisen Wiederherstellung der Systeme, ohne bisher Details über Herkunft oder Ausmaß des Angriffs zu veröffentlichen. Der Vorfall entfacht erneut eine Debatte über die Cybersicherheit staatlicher IT-Infrastruktur in Europa.",
-          "tag": "Cybersicherheit",
+          "titel": "Bitcoin auf Zweijahrestief wegen KI-Verschlüsselungsängsten",
+          "zusammenfassung": "Der Bitcoin-Kurs ist auf den niedrigsten Stand seit zwei Jahren gefallen, nachdem führende Technologieunternehmen vor den Risiken KI-gestützter Angriffe auf bestehende Verschlüsselungssysteme gewarnt hatten. Die Sorge um die langfristige Sicherheit digitaler Währungen lastet auf dem gesamten Kryptomarkt.",
+          "bedeutung": "Die Verknüpfung von KI-Risiken und Kryptowährungssicherheit könnte das Vertrauen in digitale Assets nachhaltig erschüttern und regulatorische Debatten weltweit neu entfachen.",
+          "hintergrund": "Quantencomputing und fortgeschrittene KI gelten seit Längerem als potenzielle Bedrohung für die kryptografischen Grundlagen von Blockchain-Technologien. Konkrete Warnungen großer Technologiekonzerne haben diese theoretische Gefahr nun in die öffentliche Wahrnehmung gerückt.\n\nDie Kursverluste beim Bitcoin spiegeln eine breitere Verunsicherung wider: Investoren hinterfragen, ob die bestehende Infrastruktur digitaler Währungen einer neuen Generation von KI-gestützten Sicherheitsbedrohungen standhalten kann. Zahlreiche Organisationen wurden aufgerufen, ihre Verschlüsselungssysteme dringend zu aktualisieren.",
+          "tag": "Krypto",
           "emoji": "🔐",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -89,36 +89,36 @@
       "stories": [
         {
           "id": "boerse-0",
-          "titel": "US-Jobmarkt bricht ein: Nur minus 6.000 Stellen im November",
-          "zusammenfassung": "Die US-Wirtschaft verlor im November netto rund 6.000 Stellen – ein schockierender Rückgang, der weit unter den Erwartungen von rund 90.000 neuen Jobs lag. Die Zahlen trüben das Bild für die bevorstehende Zinsentscheidung der US-Notenbank Federal Reserve erheblich.",
-          "bedeutung": "Ein unerwarteter Stellenabbau in der weltgrößten Volkswirtschaft könnte die Fed zu einer veränderten Zinsstrategie zwingen und die globalen Kapitalmärkte unter Druck setzen.",
-          "hintergrund": "Ökonomen hatten im Vorfeld mit einem moderaten Stellenwachstum gerechnet. Der tatsächliche Rückgang überraschte die Märkte und weckte Rezessionssorgen, obwohl die Arbeitslosenquote leicht zurückging – ein statistisches Paradoxon, das auf eine sinkende Erwerbsbeteiligung hindeutet.\n\nDie Zahlen kommen zu einem denkbar ungünstigen Zeitpunkt: Die Fed steht kurz vor einer Zinssitzung, und die neuen Arbeitsmarktdaten könnten das Lager der Zinssenkungsbefürworter im Offenmarktausschuss stärken.",
-          "tag": "Arbeitsmarkt",
-          "emoji": "📉",
+          "titel": "OECD warnt: KI-Ausverkauf gefährdet globales Wachstum",
+          "zusammenfassung": "Die OECD hat ihre globale Wachstumsprognose leicht angehoben, warnt aber eindringlich vor fragilen Puffern der Weltwirtschaft. Insbesondere ein anhaltender Ausverkauf bei KI-Aktien, hohe Staatsverschuldung und Inflationsrisiken könnten die Erholung gefährden.",
+          "bedeutung": "Die Einschätzung der OECD signalisiert, dass die globale Wirtschaft trotz positiver Kurzfristaussichten strukturell anfälliger geworden ist – mit direkten Folgen für Anleger und Notenbanken weltweit.",
+          "hintergrund": "Die Organisation für wirtschaftliche Zusammenarbeit und Entwicklung hebt zwar das globale Wachstum moderat an, betont aber, dass Schocks – etwa durch überbewertete KI-Titel an den Börsen oder steigende Energiepreise – schnell auf die Realwirtschaft durchschlagen könnten. Die sogenannten wirtschaftlichen Puffer, also staatliche Handlungsspielräume und Marktreserven, seien auf ein bedenklich niedriges Niveau gesunken.\n\nFür Anleger bedeutet das erhöhte Volatilität und die Notwendigkeit, Portfolios breiter abzusichern. Zentralbanken stehen vor dem Dilemma, Wachstum zu stützen, ohne Inflation und Finanzmarktstabilität zu gefährden.",
+          "tag": "Weltwirtschaft",
+          "emoji": "🌐",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
         },
         {
           "id": "boerse-1",
-          "titel": "Indiens Zentralbank erhöht Leitzins überraschend stark um 50 Punkte",
-          "zusammenfassung": "Die Reserve Bank of India hob ihren Leitzins um einen halben Prozentpunkt an – deutlich mehr als von Märkten und Analysten erwartet. Auslöser ist eine hartnäckig hohe Inflation, die bis Mitte 2027 auf erhöhtem Niveau verharren dürfte.",
-          "bedeutung": "Eine aggressive Zinserhöhung in der fünftgrößten Volkswirtschaft der Welt signalisiert, dass der globale Inflationsdruck noch nicht überwunden ist und beeinflusst internationale Kapitalflüsse in Schwellenländer.",
-          "hintergrund": "Indiens Verbraucherpreise stiegen zuletzt auf über sechs Prozent, womit die Teuerung das Zielband der Zentralbank merklich überschreitet. Höhere Energiekosten und Nahrungsmittelpreise gelten als Haupttreiber.\n\nDie unerwartete Größenordnung der Zinsanhebung überraschte internationale Investoren und ließ die Rupie kurzfristig aufwerten. Ökonomen warnen jedoch, dass die restriktive Geldpolitik das Wirtschaftswachstum des Landes bremsen könnte.",
-          "tag": "Schwellenländer",
-          "emoji": "🇮🇳",
+          "titel": "Indiens Zentralbank erhöht Leitzins um 50 Basispunkte",
+          "zusammenfassung": "Die Reserve Bank of India hat ihren Leitzins stärker als erwartet um 50 Basispunkte angehoben, um die hartnäckig hohe Inflation zu bekämpfen. Die indische Verbraucherinflation hatte im Oktober 6,09 Prozent erreicht und dürfte nach Einschätzung von Ökonomen bis Mitte 2027 erhöht bleiben.",
+          "bedeutung": "Als eine der am schnellsten wachsenden großen Volkswirtschaften der Welt sendet Indiens Zinsentscheid globale Signale über den Kampf gegen Inflation und die Belastbarkeit von Schwellenländern.",
+          "hintergrund": "Die überraschend aggressive Zinserhöhung übersteigt die Markterwartungen deutlich und zeigt, dass die indische Notenbank Preisstabilität klar vor kurzfristiges Wachstum stellt. Höhere Zinsen verteuern Kredite und könnten Indiens beeindruckendes Wachstumstempo dämpfen.\n\nFür internationale Investoren verschiebt sich damit das Bild: Höhere indische Zinsen machen Rupien-Anlagen attraktiver, erhöhen aber auch den Refinanzierungsdruck für indische Unternehmen. Der Schritt dürfte andere Schwellenländer-Notenbanken unter Druck setzen, ebenfalls restriktiver zu agieren.",
+          "tag": "Zinspolitik",
+          "emoji": "🏦",
           "quelle": "CNBC",
           "quelle_url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
         },
         {
           "id": "boerse-2",
-          "titel": "OECD warnt: KI-Ausverkauf gefährdet globales Wachstum",
-          "zusammenfassung": "Die OECD hob ihre globale Wachstumsprognose leicht an, mahnte aber gleichzeitig vor dünner werdenden wirtschaftlichen Puffern. Ein anhaltender Ausverkauf an den KI-Märkten, hohe Staatsverschuldung und Inflationsrisiken könnten die Weltwirtschaft empfindlich treffen.",
-          "bedeutung": "Die Warnung der OECD unterstreicht, wie stark die Weltwirtschaft inzwischen von der Entwicklung an den Technologie- und KI-Märkten abhängt – eine neue strukturelle Verwundbarkeit.",
-          "hintergrund": "Trotz einer leicht optimistischeren Wachstumsprognose für 2027 betonen die OECD-Ökonomen, dass die wirtschaftlichen Reserven vieler Länder nach Jahren von Pandemie, Energiekrise und hoher Inflation deutlich geschrumpft sind. Unerwartete Schocks könnten daher größere Schäden anrichten als in früheren Zyklen.\n\nBesonders der jüngste Kursverfall bei KI-Aktien bereitet der Organisation Sorgen, da er Rückkopplungseffekte auf Investitionen, Vertrauen und letztlich auf die Realwirtschaft haben könnte.",
-          "tag": "Weltwirtschaft",
-          "emoji": "🌐",
-          "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+          "titel": "Wall Street startet heute Nacht-Rund-um-die-Uhr-Handel",
+          "zusammenfassung": "Fünf US-Börsen, darunter die technologielastige Nasdaq, nehmen ab diesem Sonntag den 24-Stunden-Handel auf. Der Schritt soll internationalen Investoren den Marktzugang zu jeder Tageszeit ermöglichen.",
+          "bedeutung": "Rund-um-die-Uhr-Handel an US-Börsen revolutioniert die globale Marktstruktur und könnte die Volatilität erhöhen sowie Wettbewerb zwischen Zeitzonen und Handelsplätzen neu entfachen.",
+          "hintergrund": "Bislang war der Handel an US-Aktienbörsen auf reguläre Handelszeiten sowie begrenzte vorbörsliche und nachbörsliche Sitzungen beschränkt. Der Schritt zu echtem 24-Stunden-Handel stellt einen strukturellen Wandel dar, der besonders asiatischen und europäischen Investoren zugutekommen soll.\n\nKritiker warnen vor dünneren Handelsbüchern in den Nachtstunden, was zu stärkeren Preisschwankungen führen könnte. Befürworter sehen darin eine längst überfällige Modernisierung, die den dezentralisierten Kryptomarkt-Gepflogenheiten Rechnung trägt und traditionelle Börsen wettbewerbsfähiger macht.",
+          "tag": "Börsenhandel",
+          "emoji": "🕐",
+          "quelle": "BBC",
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
