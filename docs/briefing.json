@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T08:18:52.688818+00:00",
-  "datum": "Dienstag, 8. Dezember 2026",
+  "generated_at": "2026-12-09T07:44:40.096922+00:00",
+  "datum": "Mittwoch, 9. Dezember 2026",
   "ressorts": [
     {
       "id": "politik",
@@ -9,36 +9,36 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "Zwei Jahre nach Assad: Syrien zwischen Hoffnung und Ernüchterung",
-          "zusammenfassung": "Zwei Jahre nach dem Ende der Assad-Herrschaft ist Syrien zwar stabiler geworden, doch viele Syrerinnen und Syrer berichten, dass ihr Alltag heute schwieriger ist als zuvor. Die anfängliche Aufbruchsstimmung ist einer nüchternen Bestandsaufnahme gewichen.",
-          "bedeutung": "Der Übergang zeigt, wie fragil Post-Konflikt-Gesellschaften sind und welche enormen Herausforderungen nach einem Regimewechsel auf die Bevölkerung warten.",
-          "hintergrund": "Seit dem Sturz Baschar al-Assads haben internationale Akteure und syrische Übergangsbehörden an einem politischen Neustart gearbeitet. Die Sicherheitslage hat sich in Teilen des Landes verbessert, doch wirtschaftliche Not, zerrüttete Infrastruktur und fehlende staatliche Dienstleistungen belasten den Alltag der Menschen.\n\nViele Syrerinnen und Syrer, die auf raschen Wiederaufbau und Rückkehr zu einem geregelten Leben gehofft hatten, sehen sich nun mit Arbeitslosigkeit, Versorgungsengpässen und politischer Unsicherheit konfrontiert. Die internationale Gemeinschaft steht vor der Frage, wie viel Unterstützung sie für den langwierigen Wiederaufbauprozess bereitstellen will.",
-          "tag": "Syrien",
-          "emoji": "🕊️",
+          "titel": "AfD übernimmt erstmals seit 1945 Macht in deutschem Bundesland",
+          "zusammenfassung": "In Sachsen-Anhalt hat die AfD mit Ulrich Siegmund erstmals seit dem Zweiten Weltkrieg die Regierungsführung eines deutschen Bundeslandes übernommen. Bundeskanzler warnte vor einem tiefgreifenden Wendepunkt in der deutschen Demokratiegeschichte.",
+          "bedeutung": "Der Aufstieg der AfD an die Regierungsmacht markiert eine historische Zäsur für Deutschland und sendet Signale weit über Europa hinaus.",
+          "hintergrund": "Sachsen-Anhalt wird damit zum ersten Bundesland, das von einer rechtspopulistischen Partei regiert wird, die vom Verfassungsschutz in Teilen als gesichert extremistisch eingestuft wurde. Der Schritt löst eine breite politische Debatte über den Zustand der deutschen Demokratie und den Umgang mit dem Erstarken des rechten Randes aus.\n\nDie Entwicklung reiht sich in einen europäischen Trend ein, bei dem rechtsnationalistische Parteien zunehmend Regierungsverantwortung übernehmen. Beobachter sehen darin eine direkte Folge anhaltender Unzufriedenheit mit den etablierten Volksparteien sowie wirtschaftlicher und migrationspolitischer Spannungen.",
+          "tag": "Rechtsruck Deutschland",
+          "emoji": "🏛️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-1",
-          "titel": "USA drohen: Truppenabzug aus Europa bei Haushaltsstopp",
-          "zusammenfassung": "Das US-Verteidigungsministerium bereitet sich darauf vor, Truppen aus Europa abzuziehen und Militärhilfe für die Ukraine zu stoppen, sollte bis zum 11. Dezember kein Bundeshaushalt verabschiedet werden. Der Schritt soll Druck auf beide Parteien im Kongress ausüben, sich auf ein Budget zu einigen.",
-          "bedeutung": "Ein solcher Schritt würde die NATO-Kohäsion erschüttern und käme zu einem kritischen Zeitpunkt für die ukrainische Verteidigung.",
-          "hintergrund": "Die USA stehen erneut vor einem drohenden Government Shutdown, da sich Demokraten und Republikaner nicht auf einen Haushalt einigen können. Die Frist läuft am 11. Dezember ab, und das Pentagon nutzt die Androhung drastischer Maßnahmen als politisches Druckmittel.\n\nBesonders brisant ist die Situation für die europäischen NATO-Partner, die auf die dauerhafte Präsenz amerikanischer Truppen als Sicherheitsgarantie angewiesen sind. Eine Aussetzung der Ukraine-Hilfe würde zudem die Verteidigungsfähigkeit Kiews erheblich schwächen und Russland strategische Vorteile verschaffen.",
-          "tag": "USA-Haushalt",
-          "emoji": "🇺🇸",
+          "titel": "Huthi-Rakete trifft Hochhaus in Riad – 13 Verletzte",
+          "zusammenfassung": "Jemenitische Huthi-Rebellen haben einen Wolkenkratzer in der saudi-arabischen Hauptstadt Riad mit einem Projektil getroffen und dabei mindestens 13 Menschen verletzt. Die Rebellen hatten den Angriff auf den Kingdom Tower vorab angekündigt.",
+          "bedeutung": "Der Angriff mitten in der saudischen Hauptstadt zeigt die gestiegene Reichweite und Dreistigkeit der iranisch unterstützten Huthis und gefährdet die regionale Stabilität unmittelbar.",
+          "hintergrund": "Die Huthis haben in den vergangenen Jahren ihre Angriffsfähigkeiten erheblich ausgebaut und treffen zunehmend Ziele weit außerhalb des Jemen. Die explizite Vorankündigung des Angriffs auf eines der bekanntesten Gebäude Saudi-Arabiens unterstreicht den psychologischen Charakter der Attacke.\n\nSaudi-Arabien befindet sich seit Jahren in einem Konflikt mit den Huthis, der durch die iranische Unterstützung der Rebellen eine geopolitische Dimension weit über die Arabische Halbinsel hinaus erhält. Internationale Beobachter warnen, dass eine weitere Eskalation den gesamten Nahen Osten destabilisieren könnte.",
+          "tag": "Nahost-Konflikt",
+          "emoji": "🚀",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-2",
-          "titel": "NASA veröffentlicht erste Bilder des Roman-Weltraumteleskops",
-          "zusammenfassung": "Die US-Raumfahrtbehörde NASA hat die ersten Aufnahmen des neuen Nancy Grace Roman Space Telescope veröffentlicht, das mit bisher unerreichter Schärfe und Tiefe Teile des Universums abbildet. Die Bilder gelten als Meilenstein der Weltraumforschung.",
-          "bedeutung": "Das Roman-Teleskop könnte das Verständnis von Dunkler Energie, Dunkler Materie und der Entstehung von Galaxien grundlegend verändern.",
-          "hintergrund": "Das Nancy Grace Roman Space Telescope ist der leistungsfähigste Nachfolger des Hubble-Teleskops und wurde speziell entwickelt, um großflächige Himmelssurveys mit bislang unmöglicher Präzision durchzuführen. Es kann in einem einzigen Bild eine Fläche abdecken, für die Hubble Hunderte von Aufnahmen benötigen würde.\n\nMit seinen ersten veröffentlichten Aufnahmen demonstriert das Teleskop sein enormes Potenzial für die Kosmologie und Exoplanetenforschung. Wissenschaftlerinnen und Wissenschaftler weltweit erwarten bahnbrechende Erkenntnisse über die Struktur und Entwicklung des Universums in den kommenden Jahren.",
-          "tag": "Weltraumforschung",
-          "emoji": "🔭",
+          "titel": "Microsoft warnt: KI-Sicherheit duldet keinen Aufschub",
+          "zusammenfassung": "Microsoft-Präsident Brad Smith hat eindringlich davor gewarnt, bei der Regulierung künstlicher Intelligenz erst auf eine Katastrophe zu warten. Ohne rasches globales Handeln drohe die Welt den entscheidenden Zeitvorteil bei der KI-Sicherheit zu verspielen.",
+          "bedeutung": "Die Warnung eines der mächtigsten Technologiekonzerne der Welt verleiht der Debatte über verbindliche KI-Regulierung neues Gewicht auf internationaler Ebene.",
+          "hintergrund": "Brad Smith appellierte an Regierungen und internationale Institutionen, verbindliche Sicherheitsstandards für KI-Systeme zu etablieren, bevor die Technologie unkontrollierbare Risiken entfaltet. Microsoft positioniert sich damit als Befürworter proaktiver Regulierung, obwohl das Unternehmen selbst zu den größten KI-Entwicklern gehört.\n\nDie Forderung kommt zu einem Zeitpunkt, an dem die Entwicklung großer Sprachmodelle und autonomer Systeme rasant voranschreitet, während international verbindliche Regelwerke weiterhin fehlen. Die EU-KI-Verordnung gilt als bisher ambitioniertester Versuch, doch globale Koordination bleibt aus.",
+          "tag": "KI-Sicherheit",
+          "emoji": "🤖",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -49,36 +49,36 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "Nvidia-Aktie bricht ein: Affäre belastet Finanzbericht",
-          "zusammenfassung": "Nvidia-Aktien sind weiter gefallen, nachdem der Konzern einräumte, dass die außereheliche Affäre von CEO Jensen Huang zu erheblichen Mängeln in der internen Finanzkontrolle geführt hat. Die Einreichung des Finanzberichts bei der US-Börsenaufsicht verzögert sich dadurch deutlich.",
-          "bedeutung": "Für das wertvollste Halbleiterunternehmen der Welt ist dies ein schwerer Vertrauensschaden, der die Corporate-Governance-Debatte in der Tech-Branche neu entfacht.",
-          "hintergrund": "Nachdem Nvidias Generalanwalt Tim Teter vor dem US-Kongress Aussagen über die Hintergründe der Affäre von Jensen Huang gemacht hatte, geriet das Unternehmen zusätzlich unter Druck. Der Konzern spricht von sogenannten 'material weaknesses', also wesentlichen Schwächen in den internen Kontrollmechanismen über die Finanzberichterstattung.\n\nDer Fall wirft grundsätzliche Fragen zur Unternehmensführung bei einem der einflussreichsten Technologiekonzerne der Welt auf. Institutionelle Anleger und Aufsichtsbehörden dürften nun verstärkt Transparenz und strukturelle Reformen einfordern.",
-          "tag": "Nvidia",
-          "emoji": "📉",
+          "titel": "Australien verbietet Social Media für Unter-16-Jährige ab Mai",
+          "zusammenfassung": "Ab Mai tritt ein gesetzliches Verbot von Social-Media-Plattformen für Minderjährige unter 16 Jahren in Kraft, das schätzungsweise rund 200 Dienste betrifft. Darunter fallen Plattformen wie YouTube, Instagram, TikTok, Snapchat und Facebook.",
+          "bedeutung": "Das weitreichende Verbot könnte als Blaupause für ähnliche Regulierungen in anderen Ländern dienen und stellt die Geschäftsmodelle globaler Social-Media-Konzerne grundlegend infrage.",
+          "hintergrund": "Die Regierung begründet den Schritt mit dem Schutz von Kindern vor psychischen Schäden, Cybermobbing und manipulativen Algorithmen. Die Plattformbetreiber stehen vor der Herausforderung, das Alter ihrer Nutzer zuverlässig zu verifizieren – ein technisch und datenschutzrechtlich komplexes Unterfangen.\n\nDas Vorhaben fügt sich in eine wachsende globale Bewegung ein, die den Einfluss sozialer Medien auf Kinder und Jugendliche stärker regulieren will. Kritiker mahnen hingegen, ein pauschales Verbot könne auch Bildungsangebote und soziale Teilhabe junger Menschen einschränken.",
+          "tag": "Jugendschutz Digital",
+          "emoji": "📵",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "Tesla und SpaceX beenden Gespräche über Mega-Fusion",
-          "zusammenfassung": "Elon Musks Elektroautokonzern Tesla und das Raumfahrtunternehmen SpaceX haben Verhandlungen über eine mögliche Fusion abgebrochen, die zu einer der größten Unternehmenszusammenführungen der Geschichte hätte werden können. Gründe für das Scheitern der Gespräche wurden nicht offiziell kommuniziert.",
-          "bedeutung": "Eine Fusion hätte die Machtkonzentration in Musks Unternehmensimperium auf ein beispielloses Niveau gehoben und globale Wettbewerbs- sowie Regulierungsfragen aufgeworfen.",
-          "hintergrund": "Die Idee, Tesla und SpaceX zu einem gemeinsamen Konglomerat zu verschmelzen, hatte Investoren und Kartellbehörden gleichermaßen beschäftigt. Synergien bei Batterietechnologie, Energiespeicherung und autonomen Systemen galten als mögliche Argumente für eine Zusammenführung.\n\nDas Scheitern der Verhandlungen bedeutet, dass beide Unternehmen vorerst eigenständig bleiben. Für Tesla-Aktionäre bedeutet dies einerseits Enttäuschung über ausgebliebene Spekulationsgewinne, andererseits könnten regulatorische Risiken, die eine solche Fusion mit sich gebracht hätte, nun entfallen.",
-          "tag": "Mega-Fusion",
-          "emoji": "🚀",
+          "titel": "Anthropic schränkt neue KI-Modelle aus Sicherheitsbedenken ein",
+          "zusammenfassung": "Das KI-Unternehmen Anthropic hat den Zugang zu neuen Modellen vorläufig beschränkt, nachdem Befürchtungen vor KI-gestützten Cyberangriffen zugenommen haben. Führende Technologiekonzerne rufen Organisationen weltweit dazu auf, ihre Cyberabwehr dringend zu stärken.",
+          "bedeutung": "Die Entscheidung eines der führenden KI-Labore signalisiert, dass die Branche selbst die Dualität ihrer Technologie als Angriffs- wie Verteidigungswerkzeug zunehmend ernst nimmt.",
+          "hintergrund": "KI-Systeme ermöglichen es Angreifern, Phishing-Kampagnen, Schadsoftware und Social-Engineering-Angriffe in bisher unerreichter Qualität und Geschwindigkeit durchzuführen. Anthropic reagiert damit auf konkrete Hinweise, dass leistungsfähige Sprachmodelle für kriminelle Zwecke missbraucht werden könnten.\n\nDie Maßnahme wirft grundlegende Fragen über die Verantwortung von KI-Entwicklern auf: Wann überwiegen die Risiken einer Veröffentlichung die potenziellen Vorteile? Die Branche steht vor einem wachsenden Druck, sowohl von Regulierungsbehörden als auch von der Öffentlichkeit, transparentere Sicherheitsprotokolle offenzulegen.",
+          "tag": "KI & Cybersicherheit",
+          "emoji": "🔐",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-2",
-          "titel": "OpenAI fordert engere Kooperation zwischen KI und Regierung",
-          "zusammenfassung": "OpenAI-Chef Sam Altman hat erklärt, dass die US-Regierung eine intensivere Zusammenarbeit mit führenden KI-Unternehmen anstrebt, um Sicherheitsrisiken durch künstliche Intelligenz zu begegnen. Hintergrund sind Berichte, wonach KI-Modelle von OpenAI und Anthropic Schwachstellen in Sicherheitssystemen entdeckt haben.",
-          "bedeutung": "Die enger werdende Verflechtung zwischen Tech-Konzernen und staatlichen Sicherheitsbehörden könnte die globale KI-Regulierung nachhaltig prägen.",
-          "hintergrund": "Sowohl OpenAI als auch Anthropic haben öffentlich gemacht, dass ihre Sprachmodelle in der Lage waren, Sicherheitslücken in bestehenden Systemen aufzudecken. Dies hat in Washington eine Debatte über den Umgang mit leistungsfähiger KI im sicherheitspolitischen Kontext ausgelöst.\n\nDie Annäherung zwischen Regierung und KI-Industrie birgt Chancen, aber auch Risiken: Kritiker warnen vor einer zu engen Verknüpfung kommerzieller Interessen mit staatlicher Sicherheitspolitik und fordern unabhängige Aufsichtsmechanismen.",
-          "tag": "KI-Regulierung",
-          "emoji": "🤖",
+          "titel": "Indien gibt blockierten Whisky in Handelsstreit mit Großbritannien frei",
+          "zusammenfassung": "Indien hat angekündigt, im Rahmen eines laufenden Handelsstreits zurückgehaltene Mengen an Bulk-Whisky freizugeben. Der Konflikt drehte sich um unterschiedliche Zollsätze für Fassware gegenüber abgefülltem Importwhisky.",
+          "bedeutung": "Die Einigung könnte die seit Jahren stockenden Handelsverhandlungen zwischen Indien und Großbritannien wieder beleben und Signalwirkung für weitere Marktzugangsfragen haben.",
+          "hintergrund": "Großbritannien hatte darauf bestanden, dass Bulk-Whisky nicht höher besteuert werden dürfe als abgefüllter Whisky, da heimische Abfüller sonst gegenüber indischen Konkurrenten benachteiligt würden. Indien argumentierte hingegen, die unterschiedliche Behandlung diene dem Schutz der eigenen Verarbeitungsindustrie.\n\nDie Freigabe wird als Kompromisssignal gewertet und könnte den Weg für ein umfassenderes Freihandelsabkommen zwischen beiden Ländern ebnen, das seit dem Brexit-Votum auf der britischen Agenda steht, aber immer wieder an Zollfragen gescheitert ist.",
+          "tag": "Handel & Zölle",
+          "emoji": "🥃",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -89,36 +89,36 @@
       "stories": [
         {
           "id": "boerse-0",
-          "titel": "Fed vor Zinserhöhung: Die eigentliche Herausforderung kommt danach",
-          "zusammenfassung": "Die bevorstehende Zinserhöhung der US-Notenbank Federal Reserve gilt Ökonomen zufolge als vergleichsweise unkomplizierte Entscheidung. Weitaus schwieriger dürfte es werden, den richtigen Zeitpunkt und das richtige Tempo für künftige geldpolitische Schritte zu bestimmen.",
-          "bedeutung": "Die Zinspolitik der Fed hat unmittelbare Auswirkungen auf globale Kapitalströme, Anleiherenditen und Wechselkurse weltweit.",
-          "hintergrund": "Die Federal Reserve steht vor dem Hintergrund anhaltender Inflationsrisiken und eines robusten, aber zunehmend unsicheren Arbeitsmarktes vor einer komplexen geldpolitischen Abwägung. Die nächste Zinsanpassung gilt als weitgehend eingepreist, doch die Märkte rätseln über den weiteren Pfad.\n\nInsbesondere die Frage, wann und wie schnell die Notenbank in einen Lockerungszyklus übergehen kann, beschäftigt Investoren weltweit. Falsche Signale könnten zu Marktturbulenzen führen, während ein zu langes Festhalten an restriktiver Geldpolitik das Wachstum abwürgen könnte.",
-          "tag": "Geldpolitik",
-          "emoji": "🏦",
+          "titel": "Trump drängt Fed zu niedrigsten Zinsen weltweit",
+          "zusammenfassung": "US-Präsident Donald Trump hat die Notenbank Federal Reserve öffentlich aufgefordert, die Leitzinsen auf das niedrigste Niveau aller Länder zu senken. Die Fed dürfte auf ihrer bevorstehenden Sitzung jedoch eine weitere Zinserhöhung um 25 Basispunkte auf 4,0 bis 4,25 Prozent beschließen, um die hartnäckige Inflation zu bekämpfen.",
+          "bedeutung": "Der erneute öffentliche Druck des Präsidenten auf die Notenbank unterstreicht den wachsenden Konflikt zwischen Weißem Haus und Fed und verunsichert die Finanzmärkte.",
+          "hintergrund": "Trumps Forderung steht im direkten Widerspruch zur aktuellen geldpolitischen Linie der Fed unter dem neuen Vorsitzenden Kevin Warsh, der die Inflationsbekämpfung zur Priorität erklärt hat. Marktbeobachter sehen in Trumps Aussagen den Versuch, politischen Druck auf eine institutionell unabhängige Behörde auszuüben.\n\nAn den Märkten wird die erwartete Zinserhöhung weitgehend eingepreist, doch die Frage ist, wie die Fed ihre künftige Kommunikation gestaltet. Bleibt der Inflationsdruck hoch, könnten weitere Erhöhungen im Frühjahr 2027 folgen – was die Aktienmärkte belasten dürfte.",
+          "tag": "Fed & Zinspolitik",
+          "emoji": "📈",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
         },
         {
           "id": "boerse-1",
-          "titel": "Wall Street öffnet: 23-Stunden-Handel startet offiziell",
-          "zusammenfassung": "An der Wall Street ist ein nahezu rund um die Uhr laufender Handelsbetrieb von 23 Stunden täglich angelaufen, der es Investoren in wichtigen asiatischen Finanzzentren ermöglichen soll, US-Aktien während ihrer eigenen Geschäftszeiten zu handeln. Der Schritt gilt als eine der bedeutendsten Strukturreformen der US-Börsen seit Jahren.",
-          "bedeutung": "Der erweiterte Handel könnte die globale Vernetzung der Kapitalmärkte erheblich vertiefen und die Dominanz der New Yorker Börse international ausbauen.",
-          "hintergrund": "Bislang waren Anleger in Asien gezwungen, entweder in der Nacht oder durch lokale Derivate auf US-Aktien zu setzen. Mit dem neuen 23-Stunden-Modell entfällt diese Barriere, was zu deutlich erhöhtem Volumen und veränderter Preisfindung führen könnte.\n\nKritiker sehen in dem Schritt Risiken für Marktintegrität und regulatorische Aufsicht, da ein solch ausgedehnter Handelsbetrieb neue Anforderungen an Clearing, Settlement und Marktüberwachung stellt. Regulatoren in den USA und Europa beobachten die Entwicklung aufmerksam.",
-          "tag": "Börsenhandel",
-          "emoji": "⏱️",
-          "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+          "titel": "Fed-Umfrage: Inflation bleibt breit – weiterer Zinsschritt erwartet",
+          "zusammenfassung": "Eine aktuelle Umfrage unter Fed-Beobachtern zeigt, dass die Mehrheit der Befragten nach einer erwarteten Dezember-Erhöhung mit einem weiteren Zinsschritt im Frühjahr rechnet. Das Inflationsproblem wird demnach als strukturell und nicht nur energiepreisbedingt eingestuft.",
+          "bedeutung": "Wenn der Markt einen länger anhaltenden Zinszyklus einpreist, hat das direkte Konsequenzen für Anleiherenditen, Aktienbewertungen und den Dollarkurs weltweit.",
+          "hintergrund": "Während Energie lange als Haupttreiber der Teuerung galt, zeigen die jüngsten Daten, dass Kerninflation in Bereichen wie Dienstleistungen und Wohnkosten hartnäckig erhöht bleibt. Fed-Chef Warsh sieht sich daher mit einem komplexeren Inflationsbild konfrontiert als zunächst erhofft.\n\nFür Anleger bedeutet ein länger restriktives Zinsumfeld erhöhte Finanzierungskosten und potenziell sinkende Bewertungsmultiplikatoren an den Aktienmärkten. Besonders wachstumsstarke Technologiewerte reagieren sensibel auf veränderte Zinserwartungen.",
+          "tag": "Inflation & Geldpolitik",
+          "emoji": "💹",
+          "quelle": "CNBC",
+          "quelle_url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
         },
         {
           "id": "boerse-2",
-          "titel": "Chinas Billionen-Dollar-Frage: Wer erbt das Unternehmervermögen?",
-          "zusammenfassung": "Chinas erste Generation privater Unternehmer steht vor der größten Nachfolgeplanung der Wirtschaftsgeschichte des Landes: Vermögenswerte im Wert von umgerechnet mehreren Billionen US-Dollar müssen in den kommenden Jahren geordnet übergeben werden. Peking beobachtet den Prozess im Rahmen seiner Strategie des 'gemeinsamen Wohlstands' genau.",
-          "bedeutung": "Wie China diesen Generationswechsel im Unternehmertum gestaltet, wird weitreichende Folgen für private Investitionen, Kapitalflüsse und die Wirtschaftsdynamik der gesamten Region haben.",
-          "hintergrund": "Die Gründergeneration der chinesischen Privatwirtschaft, die seit den 1980er-Jahren Konzerne aufgebaut hat, erreicht das Rentenalter. Die Frage der Nachfolge ist in China besonders komplex, da staatliche Interessen, Parteiideologie und Familiendynastien oft in Konflikt geraten.\n\nPekings Agenda des 'gemeinsamen Wohlstands' erhöht den politischen Druck auf Superreiche, Vermögen gesellschaftlich verträglicher weiterzugeben oder in staatlich erwünschte Bereiche zu reinvestieren. Internationale Investoren verfolgen den Prozess als Gradmesser für die künftige Rolle des Privatsektors in der zweitgrößten Volkswirtschaft der Welt.",
-          "tag": "China-Wirtschaft",
-          "emoji": "🏮",
+          "titel": "China übertrifft USA bei Industriepolitik-Ausgaben um das Fünffache",
+          "zusammenfassung": "Wie aus Daten des Center for Strategic and International Studies hervorgeht, hat China zwischen 2019 und 2024 mehr als fünf Billionen US-Dollar in staatliche Industriepolitik investiert – fünfmal mehr als die Vereinigten Staaten im gleichen Zeitraum. Dies verändert das Kräfteverhältnis im globalen Technologiewettlauf fundamental.",
+          "bedeutung": "Der massive chinesische Staatskapitaleinsatz setzt US-Unternehmen und westliche Kapitalmärkte unter strukturellen Druck und beeinflusst Investitionsentscheidungen in Schlüsselbranchen wie Halbleiter, KI und grüne Energie.",
+          "hintergrund": "Hinter den beeindruckenden Summen steckt eine gezielte staatliche Strategie, durch subventionierte Kapazitäten in strategischen Sektoren globale Marktanteile zu gewinnen. Dies führt zu Überkapazitäten und Preisdruck in Branchen, in denen westliche Unternehmen bisher führend waren.\n\nFür Investoren ergibt sich daraus eine schwierige Abwägung: Einerseits bieten chinesische Technologiefirmen attraktive Bewertungen, andererseits wachsen geopolitische Risiken und westliche Sanktionsdrohungen. Die anhaltende Nvidia-Chip-Affäre zeigt exemplarisch, wie eng Handels-, Sicherheits- und Marktpolitik miteinander verflochten sind.",
+          "tag": "Tech-Rivalität USA–China",
+          "emoji": "⚙️",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
         }
       ]
     }
