@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T07:44:40.096922+00:00",
-  "datum": "Mittwoch, 9. Dezember 2026",
+  "generated_at": "2026-12-10T11:21:00.065216+00:00",
+  "datum": "Donnerstag, 10. Dezember 2026",
   "ressorts": [
     {
       "id": "politik",
@@ -9,36 +9,36 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "AfD übernimmt erstmals seit 1945 Macht in deutschem Bundesland",
-          "zusammenfassung": "In Sachsen-Anhalt hat die AfD mit Ulrich Siegmund erstmals seit dem Zweiten Weltkrieg die Regierungsführung eines deutschen Bundeslandes übernommen. Bundeskanzler warnte vor einem tiefgreifenden Wendepunkt in der deutschen Demokratiegeschichte.",
-          "bedeutung": "Der Aufstieg der AfD an die Regierungsmacht markiert eine historische Zäsur für Deutschland und sendet Signale weit über Europa hinaus.",
-          "hintergrund": "Sachsen-Anhalt wird damit zum ersten Bundesland, das von einer rechtspopulistischen Partei regiert wird, die vom Verfassungsschutz in Teilen als gesichert extremistisch eingestuft wurde. Der Schritt löst eine breite politische Debatte über den Zustand der deutschen Demokratie und den Umgang mit dem Erstarken des rechten Randes aus.\n\nDie Entwicklung reiht sich in einen europäischen Trend ein, bei dem rechtsnationalistische Parteien zunehmend Regierungsverantwortung übernehmen. Beobachter sehen darin eine direkte Folge anhaltender Unzufriedenheit mit den etablierten Volksparteien sowie wirtschaftlicher und migrationspolitischer Spannungen.",
-          "tag": "Rechtsruck Deutschland",
-          "emoji": "🏛️",
+          "titel": "Eisenkot löst Netanyahu als Israels Regierungschef ab",
+          "zusammenfassung": "Das israelische Parlament steht kurz davor, einer neuen Regierung unter Gadi Eisenkot das Vertrauen auszusprechen. Eisenkot benötigt dafür lediglich eine einfache Mehrheit und würde damit Israels langjährigsten Ministerpräsidenten ablösen.",
+          "bedeutung": "Ein Machtwechsel in Israel hätte weitreichende Folgen für die Sicherheitspolitik im Nahen Osten und die internationalen Beziehungen des Landes.",
+          "hintergrund": "Gadi Eisenkot, ehemaliger Generalstabschef der israelischen Streitkräfte, gilt als pragmatischer Sicherheitspolitiker. Seine mögliche Amtsübernahme markiert das Ende einer Ära, die von Benjamins Netanyahus jahrzehntelanger Dominanz der israelischen Politik geprägt war.\n\nDer Vertrauensvotum findet inmitten anhaltender innenpolitischer Spannungen und regionaler Konflikte statt. Beobachter erwarten, dass eine Regierung unter Eisenkot einen teils anderen außenpolitischen Kurs einschlagen könnte, insbesondere in Bezug auf den Gaza-Konflikt und die Beziehungen zu Washington.",
+          "tag": "Nahost-Politik",
+          "emoji": "🇮🇱",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-1",
-          "titel": "Huthi-Rakete trifft Hochhaus in Riad – 13 Verletzte",
-          "zusammenfassung": "Jemenitische Huthi-Rebellen haben einen Wolkenkratzer in der saudi-arabischen Hauptstadt Riad mit einem Projektil getroffen und dabei mindestens 13 Menschen verletzt. Die Rebellen hatten den Angriff auf den Kingdom Tower vorab angekündigt.",
-          "bedeutung": "Der Angriff mitten in der saudischen Hauptstadt zeigt die gestiegene Reichweite und Dreistigkeit der iranisch unterstützten Huthis und gefährdet die regionale Stabilität unmittelbar.",
-          "hintergrund": "Die Huthis haben in den vergangenen Jahren ihre Angriffsfähigkeiten erheblich ausgebaut und treffen zunehmend Ziele weit außerhalb des Jemen. Die explizite Vorankündigung des Angriffs auf eines der bekanntesten Gebäude Saudi-Arabiens unterstreicht den psychologischen Charakter der Attacke.\n\nSaudi-Arabien befindet sich seit Jahren in einem Konflikt mit den Huthis, der durch die iranische Unterstützung der Rebellen eine geopolitische Dimension weit über die Arabische Halbinsel hinaus erhält. Internationale Beobachter warnen, dass eine weitere Eskalation den gesamten Nahen Osten destabilisieren könnte.",
-          "tag": "Nahost-Konflikt",
-          "emoji": "🚀",
+          "titel": "Rubio nennt Selenskyj undankbar für Trump-Kritik",
+          "zusammenfassung": "US-Außenminister Marco Rubio hat den ukrainischen Präsidenten Wolodymyr Selenskyj öffentlich als undankbar bezeichnet, nachdem dieser der Trump-Regierung vorgeworfen hatte, keinen ukrainischen Sieg anzustreben. Der Konflikt offenbart wachsende Spannungen zwischen Kyjiw und Washington.",
+          "bedeutung": "Die öffentliche Auseinandersetzung zwischen den USA und der Ukraine gefährdet die westliche Einheit im Umgang mit dem russischen Angriffskrieg.",
+          "hintergrund": "Selenskyj hatte in einem Interview scharfe Kritik an der Trump-Regierung geübt und bezweifelt, dass Washington wirklich an einem ukrainischen Sieg interessiert sei. Rubios Reaktion fiel ungewöhnlich harsch aus und spiegelt die veränderte Tonlage der US-Außenpolitik unter Präsident Trump wider.\n\nDie Verstimmung kommt zu einem Zeitpunkt, an dem Verhandlungen über eine mögliche Waffenruhe im Raum stehen. Analysten warnen, dass eine Entfremdung zwischen Kyjiw und Washington Russland strategisch zugutekommen könnte.",
+          "tag": "Ukraine-Krieg",
+          "emoji": "🇺🇦",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-2",
-          "titel": "Microsoft warnt: KI-Sicherheit duldet keinen Aufschub",
-          "zusammenfassung": "Microsoft-Präsident Brad Smith hat eindringlich davor gewarnt, bei der Regulierung künstlicher Intelligenz erst auf eine Katastrophe zu warten. Ohne rasches globales Handeln drohe die Welt den entscheidenden Zeitvorteil bei der KI-Sicherheit zu verspielen.",
-          "bedeutung": "Die Warnung eines der mächtigsten Technologiekonzerne der Welt verleiht der Debatte über verbindliche KI-Regulierung neues Gewicht auf internationaler Ebene.",
-          "hintergrund": "Brad Smith appellierte an Regierungen und internationale Institutionen, verbindliche Sicherheitsstandards für KI-Systeme zu etablieren, bevor die Technologie unkontrollierbare Risiken entfaltet. Microsoft positioniert sich damit als Befürworter proaktiver Regulierung, obwohl das Unternehmen selbst zu den größten KI-Entwicklern gehört.\n\nDie Forderung kommt zu einem Zeitpunkt, an dem die Entwicklung großer Sprachmodelle und autonomer Systeme rasant voranschreitet, während international verbindliche Regelwerke weiterhin fehlen. Die EU-KI-Verordnung gilt als bisher ambitioniertester Versuch, doch globale Koordination bleibt aus.",
-          "tag": "KI-Sicherheit",
-          "emoji": "🤖",
+          "titel": "Bewaffnete töten Lehrer und entführen 25 Schüler in Nigeria",
+          "zusammenfassung": "Bei einem Überfall auf eine Schule im Norden Nigerias erschossen Bewaffnete einen Lehrer und verschleppten mindestens 25 Schülerinnen und Schüler. Der Angriff reiht sich in eine Serie ähnlicher Vorfälle ein, die das westafrikanische Land seit Jahren erschüttern.",
+          "bedeutung": "Die anhaltende Gewalt gegen Schulen in Nigeria bedroht das Recht auf Bildung für Millionen Kinder und destabilisiert die gesamte Region.",
+          "hintergrund": "Nigeria ist seit Jahren mit dem Problem bewaffneter Gruppen konfrontiert, die gezielt Schulen als Angriffsziele wählen. Besonders der Norden des Landes ist von Entführungen betroffen, die häufig mit Lösegeldforderungen verbunden sind und internationale Aufmerksamkeit erregen.\n\nMenschenrechtsorganisationen kritisieren die nigerianische Regierung wiederholt für unzureichende Schutzmaßnahmen. Die internationale Gemeinschaft steht vor der Frage, wie humanitäre und sicherheitspolitische Hilfe effektiver koordiniert werden kann.",
+          "tag": "Nigeria-Sicherheit",
+          "emoji": "🚨",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -49,36 +49,36 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "Australien verbietet Social Media für Unter-16-Jährige ab Mai",
-          "zusammenfassung": "Ab Mai tritt ein gesetzliches Verbot von Social-Media-Plattformen für Minderjährige unter 16 Jahren in Kraft, das schätzungsweise rund 200 Dienste betrifft. Darunter fallen Plattformen wie YouTube, Instagram, TikTok, Snapchat und Facebook.",
-          "bedeutung": "Das weitreichende Verbot könnte als Blaupause für ähnliche Regulierungen in anderen Ländern dienen und stellt die Geschäftsmodelle globaler Social-Media-Konzerne grundlegend infrage.",
-          "hintergrund": "Die Regierung begründet den Schritt mit dem Schutz von Kindern vor psychischen Schäden, Cybermobbing und manipulativen Algorithmen. Die Plattformbetreiber stehen vor der Herausforderung, das Alter ihrer Nutzer zuverlässig zu verifizieren – ein technisch und datenschutzrechtlich komplexes Unterfangen.\n\nDas Vorhaben fügt sich in eine wachsende globale Bewegung ein, die den Einfluss sozialer Medien auf Kinder und Jugendliche stärker regulieren will. Kritiker mahnen hingegen, ein pauschales Verbot könne auch Bildungsangebote und soziale Teilhabe junger Menschen einschränken.",
-          "tag": "Jugendschutz Digital",
-          "emoji": "📵",
+          "titel": "Fed erhöht Zinsen trotz Trumps lautem Widerspruch",
+          "zusammenfassung": "Die US-Notenbank Federal Reserve hat ihren Leitzins erneut angehoben, obwohl Präsident Trump öffentlich niedrigere Zinsen fordert. Die Entscheidung zeigt die anhaltende Unabhängigkeit der Fed gegenüber politischem Druck.",
+          "bedeutung": "Die Zinspolitik der Fed beeinflusst Hypotheken, Kredite und Investitionen weltweit und ist ein zentraler Indikator für die globale Konjunkturentwicklung.",
+          "hintergrund": "Fed-Chef Kevin Warsh hat sich bislang konsequent gegen Trumps Forderungen nach einer Zinssenkung gestellt und begründet den restriktiven Kurs mit weiterhin erhöhter Inflation. Die Differenz zwischen Weißem Haus und Zentralbank ist ungewöhnlich offen ausgetragen worden und sorgt für Unsicherheit an den Märkten.\n\nÖkonomen betonen, dass die Unabhängigkeit der Federal Reserve ein Grundpfeiler des Vertrauens in die US-Wirtschaftspolitik ist. Jede wahrgenommene Einmischung der Politik könnte die Glaubwürdigkeit der Institution und die Stabilität des Dollars gefährden.",
+          "tag": "Zinspolitik",
+          "emoji": "🏦",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "Anthropic schränkt neue KI-Modelle aus Sicherheitsbedenken ein",
-          "zusammenfassung": "Das KI-Unternehmen Anthropic hat den Zugang zu neuen Modellen vorläufig beschränkt, nachdem Befürchtungen vor KI-gestützten Cyberangriffen zugenommen haben. Führende Technologiekonzerne rufen Organisationen weltweit dazu auf, ihre Cyberabwehr dringend zu stärken.",
-          "bedeutung": "Die Entscheidung eines der führenden KI-Labore signalisiert, dass die Branche selbst die Dualität ihrer Technologie als Angriffs- wie Verteidigungswerkzeug zunehmend ernst nimmt.",
-          "hintergrund": "KI-Systeme ermöglichen es Angreifern, Phishing-Kampagnen, Schadsoftware und Social-Engineering-Angriffe in bisher unerreichter Qualität und Geschwindigkeit durchzuführen. Anthropic reagiert damit auf konkrete Hinweise, dass leistungsfähige Sprachmodelle für kriminelle Zwecke missbraucht werden könnten.\n\nDie Maßnahme wirft grundlegende Fragen über die Verantwortung von KI-Entwicklern auf: Wann überwiegen die Risiken einer Veröffentlichung die potenziellen Vorteile? Die Branche steht vor einem wachsenden Druck, sowohl von Regulierungsbehörden als auch von der Öffentlichkeit, transparentere Sicherheitsprotokolle offenzulegen.",
-          "tag": "KI & Cybersicherheit",
-          "emoji": "🔐",
+          "titel": "Kritische Sicherheitslücke in Microsoft-Software entdeckt",
+          "zusammenfassung": "Behörden warnen Unternehmen und Behörden dringend, ihre Systeme zu aktualisieren, nachdem eine schwerwiegende Schwachstelle in Microsoft-Software bekannt wurde. Angreifer könnten die Lücke nutzen, um aus der Ferne Schadcode auf betroffenen Computern auszuführen.",
+          "bedeutung": "Ungepatchte Systeme in Millionen Unternehmen weltweit könnten für Cyberangriffe anfällig sein, mit potenziell gravierenden wirtschaftlichen und sicherheitspolitischen Folgen.",
+          "hintergrund": "Das britische National Cyber Security Centre hat die Schwachstelle als besonders kritisch eingestuft, da Microsoft-Software in nahezu allen Branchen und öffentlichen Einrichtungen weltweit eingesetzt wird. Die Lücke erlaubt es Angreifern unter Umständen, vollständige Kontrolle über betroffene Systeme zu erlangen.\n\nExperten empfehlen unmittelbares Handeln und warnen, dass staatliche Hackergruppen solche Schwachstellen erfahrungsgemäß schnell ausnutzen. Der Vorfall reiht sich in eine wachsende Zahl von Cybersicherheitsvorfällen ein, die die globale digitale Infrastruktur unter Druck setzen.",
+          "tag": "Cybersicherheit",
+          "emoji": "🔓",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-2",
-          "titel": "Indien gibt blockierten Whisky in Handelsstreit mit Großbritannien frei",
-          "zusammenfassung": "Indien hat angekündigt, im Rahmen eines laufenden Handelsstreits zurückgehaltene Mengen an Bulk-Whisky freizugeben. Der Konflikt drehte sich um unterschiedliche Zollsätze für Fassware gegenüber abgefülltem Importwhisky.",
-          "bedeutung": "Die Einigung könnte die seit Jahren stockenden Handelsverhandlungen zwischen Indien und Großbritannien wieder beleben und Signalwirkung für weitere Marktzugangsfragen haben.",
-          "hintergrund": "Großbritannien hatte darauf bestanden, dass Bulk-Whisky nicht höher besteuert werden dürfe als abgefüllter Whisky, da heimische Abfüller sonst gegenüber indischen Konkurrenten benachteiligt würden. Indien argumentierte hingegen, die unterschiedliche Behandlung diene dem Schutz der eigenen Verarbeitungsindustrie.\n\nDie Freigabe wird als Kompromisssignal gewertet und könnte den Weg für ein umfassenderes Freihandelsabkommen zwischen beiden Ländern ebnen, das seit dem Brexit-Votum auf der britischen Agenda steht, aber immer wieder an Zollfragen gescheitert ist.",
-          "tag": "Handel & Zölle",
-          "emoji": "🥃",
-          "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss"
+          "titel": "China überholt USA massiv bei industrieller Technologieförderung",
+          "zusammenfassung": "China hat zwischen 2019 und 2024 mehr als fünf Billionen US-Dollar in industrielle Förderprogramme investiert – mehr als fünfmal so viel wie die USA im gleichen Zeitraum. Das geht aus einer Analyse des US-amerikanischen Center for Strategic and International Studies hervor.",
+          "bedeutung": "Das massive chinesische Investitionsvolumen in Schlüsseltechnologien verschiebt die globale Wettbewerbslandschaft und stellt westliche Industriepolitik vor grundlegende Fragen.",
+          "hintergrund": "Die Zahlen verdeutlichen, mit welcher staatlichen Entschlossenheit China den Aufbau eigener Kapazitäten in Bereichen wie Halbleiter, Künstliche Intelligenz und Elektromobilität vorantreibt. Während westliche Regierungen ebenfalls begonnen haben, strategische Industrien zu fördern, bleibt der Abstand erheblich.\n\nDer Befund gewinnt vor dem Hintergrund des eskalierenden Technologiekonflikts zwischen Washington und Peking besondere Brisanz. Experten diskutieren, ob die USA und Europa ihre Investitionsstrategien grundlegend überdenken müssen, um langfristig wettbewerbsfähig zu bleiben.",
+          "tag": "Tech-Rivalität",
+          "emoji": "🏭",
+          "quelle": "CNBC",
+          "quelle_url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
         }
       ]
     },
@@ -89,36 +89,36 @@
       "stories": [
         {
           "id": "boerse-0",
-          "titel": "Trump drängt Fed zu niedrigsten Zinsen weltweit",
-          "zusammenfassung": "US-Präsident Donald Trump hat die Notenbank Federal Reserve öffentlich aufgefordert, die Leitzinsen auf das niedrigste Niveau aller Länder zu senken. Die Fed dürfte auf ihrer bevorstehenden Sitzung jedoch eine weitere Zinserhöhung um 25 Basispunkte auf 4,0 bis 4,25 Prozent beschließen, um die hartnäckige Inflation zu bekämpfen.",
-          "bedeutung": "Der erneute öffentliche Druck des Präsidenten auf die Notenbank unterstreicht den wachsenden Konflikt zwischen Weißem Haus und Fed und verunsichert die Finanzmärkte.",
-          "hintergrund": "Trumps Forderung steht im direkten Widerspruch zur aktuellen geldpolitischen Linie der Fed unter dem neuen Vorsitzenden Kevin Warsh, der die Inflationsbekämpfung zur Priorität erklärt hat. Marktbeobachter sehen in Trumps Aussagen den Versuch, politischen Druck auf eine institutionell unabhängige Behörde auszuüben.\n\nAn den Märkten wird die erwartete Zinserhöhung weitgehend eingepreist, doch die Frage ist, wie die Fed ihre künftige Kommunikation gestaltet. Bleibt der Inflationsdruck hoch, könnten weitere Erhöhungen im Frühjahr 2027 folgen – was die Aktienmärkte belasten dürfte.",
-          "tag": "Fed & Zinspolitik",
-          "emoji": "📈",
+          "titel": "US-Inflationsdaten im Fokus: CPI-Bericht erscheint heute",
+          "zusammenfassung": "Der monatliche US-Verbraucherpreisindex wird am Donnerstag veröffentlicht und gilt als wichtigster Datenpunkt der Woche für die Märkte. Analysten erwarten einen leichten Rückgang der Gesamtinflation um 0,1 Prozent.",
+          "bedeutung": "Der CPI-Bericht dürfte die Erwartungen an die künftige Zinspolitik der Fed maßgeblich beeinflussen und damit Aktien-, Anleihe- und Devisenmärkte weltweit bewegen.",
+          "hintergrund": "Nach der jüngsten Leitzinserhöhung der Federal Reserve warten Investoren gespannt auf Signale, ob der Preisdruck weiter nachlässt. Ein stärker als erwarteter Rückgang der Inflation könnte Spekulationen über eine baldige Zinspause befeuern und die Risikobereitschaft an den Märkten erhöhen.\n\nGleichzeitig betonen Fed-Vertreter, dass Kerninflation – also die Preisentwicklung ohne Energie und Lebensmittel – hartnäckig erhöht bleibt. Der heutige Bericht dürfte die Debatte über den weiteren geldpolitischen Kurs erheblich prägen.",
+          "tag": "Inflation",
+          "emoji": "📊",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
         },
         {
           "id": "boerse-1",
-          "titel": "Fed-Umfrage: Inflation bleibt breit – weiterer Zinsschritt erwartet",
-          "zusammenfassung": "Eine aktuelle Umfrage unter Fed-Beobachtern zeigt, dass die Mehrheit der Befragten nach einer erwarteten Dezember-Erhöhung mit einem weiteren Zinsschritt im Frühjahr rechnet. Das Inflationsproblem wird demnach als strukturell und nicht nur energiepreisbedingt eingestuft.",
-          "bedeutung": "Wenn der Markt einen länger anhaltenden Zinszyklus einpreist, hat das direkte Konsequenzen für Anleiherenditen, Aktienbewertungen und den Dollarkurs weltweit.",
-          "hintergrund": "Während Energie lange als Haupttreiber der Teuerung galt, zeigen die jüngsten Daten, dass Kerninflation in Bereichen wie Dienstleistungen und Wohnkosten hartnäckig erhöht bleibt. Fed-Chef Warsh sieht sich daher mit einem komplexeren Inflationsbild konfrontiert als zunächst erhofft.\n\nFür Anleger bedeutet ein länger restriktives Zinsumfeld erhöhte Finanzierungskosten und potenziell sinkende Bewertungsmultiplikatoren an den Aktienmärkten. Besonders wachstumsstarke Technologiewerte reagieren sensibel auf veränderte Zinserwartungen.",
-          "tag": "Inflation & Geldpolitik",
-          "emoji": "💹",
+          "titel": "Chinesische KI-Modelle verlieren Boden gegenüber US-Rivalen",
+          "zusammenfassung": "Aktuelle Leistungsrankings zeigen, dass kein chinesisches KI-Modell derzeit unter den weltweit Top Ten gelistet ist, während amerikanische Systeme die Spitzenplätze dominieren. Der Rückstand Chinas bei der KI-Performance wächst trotz massiver staatlicher Investitionen.",
+          "bedeutung": "Die KI-Dominanz der USA hat direkte Auswirkungen auf Technologieaktien, Investitionsströme und die strategische Positionierung beider Länder im globalen Technologiewettbewerb.",
+          "hintergrund": "Laut aktuellen Benchmarks der Analyseplattform Artificial Analysis haben chinesische Modelle zwar in der Vergangenheit durch günstigere Betriebskosten gepunktet, können jedoch bei der Leistungsfähigkeit nicht mehr mit führenden amerikanischen Systemen mithalten. US-Anbieter haben den Kostenvorteil Chinas weitgehend egalisiert.\n\nFür Anleger und Technologieunternehmen unterstreicht die Entwicklung, wo die Innovationskraft im KI-Sektor derzeit konzentriert ist. Die Ergebnisse dürften den politischen Druck auf Peking erhöhen, eigene KI-Kapazitäten weiter zu beschleunigen.",
+          "tag": "KI-Wettbewerb",
+          "emoji": "🤖",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
         },
         {
           "id": "boerse-2",
-          "titel": "China übertrifft USA bei Industriepolitik-Ausgaben um das Fünffache",
-          "zusammenfassung": "Wie aus Daten des Center for Strategic and International Studies hervorgeht, hat China zwischen 2019 und 2024 mehr als fünf Billionen US-Dollar in staatliche Industriepolitik investiert – fünfmal mehr als die Vereinigten Staaten im gleichen Zeitraum. Dies verändert das Kräfteverhältnis im globalen Technologiewettlauf fundamental.",
-          "bedeutung": "Der massive chinesische Staatskapitaleinsatz setzt US-Unternehmen und westliche Kapitalmärkte unter strukturellen Druck und beeinflusst Investitionsentscheidungen in Schlüsselbranchen wie Halbleiter, KI und grüne Energie.",
-          "hintergrund": "Hinter den beeindruckenden Summen steckt eine gezielte staatliche Strategie, durch subventionierte Kapazitäten in strategischen Sektoren globale Marktanteile zu gewinnen. Dies führt zu Überkapazitäten und Preisdruck in Branchen, in denen westliche Unternehmen bisher führend waren.\n\nFür Investoren ergibt sich daraus eine schwierige Abwägung: Einerseits bieten chinesische Technologiefirmen attraktive Bewertungen, andererseits wachsen geopolitische Risiken und westliche Sanktionsdrohungen. Die anhaltende Nvidia-Chip-Affäre zeigt exemplarisch, wie eng Handels-, Sicherheits- und Marktpolitik miteinander verflochten sind.",
-          "tag": "Tech-Rivalität USA–China",
-          "emoji": "⚙️",
+          "titel": "Ökonomen erwarten weitere Fed-Zinserhöhung im Frühjahr",
+          "zusammenfassung": "Eine Umfrage unter Wirtschaftsexperten zeigt, dass die Mehrheit nach der heutigen Erhöhung mit einem weiteren Zinsschritt der US-Notenbank im Frühjahr 2027 rechnet. Als Hauptgrund wird eine breit angelegte Inflation jenseits der Energiepreise genannt.",
+          "bedeutung": "Die Aussicht auf anhaltend hohe Zinsen belastet Wachstumsaktien, Immobilienmärkte und Schwellenländerwährungen gleichermaßen.",
+          "hintergrund": "Die befragten Ökonomen sind mehrheitlich der Ansicht, dass der Preisdruck in den USA struktureller Natur ist und über temporäre Energiepreisausschläge hinausgeht. Besonders Dienstleistungspreise und Löhne gelten als hartnäckige Treiber der Kerninflation.\n\nFür die Märkte bedeutet dieses Szenario eine längere Phase erhöhter Kapitalkosten. Anleger werden die heute erscheinenden CPI-Daten daher besonders genau auf Hinweise prüfen, ob sich der Inflationstrend früher als erwartet abschwächt.",
+          "tag": "Zinsprognose",
+          "emoji": "📈",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
         }
       ]
     }
