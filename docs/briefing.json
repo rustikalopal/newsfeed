@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T12:07:47.295499+00:00",
-  "datum": "Freitag, 11. Dezember 2026",
+  "generated_at": "2026-12-12T12:22:10.641515+00:00",
+  "datum": "Samstag, 12. Dezember 2026",
   "ressorts": [
     {
       "id": "politik",
@@ -9,36 +9,36 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "Trump empfängt Israels neuen Premier Eisenkot im Weißen Haus",
-          "zusammenfassung": "US-Präsident Trump hat dem neuen israelischen Ministerpräsidenten Gadi Eisenkot zu seinem Amtsantritt gratuliert und ihn zu einem Besuch ins Weiße Haus eingeladen. Eisenkot hatte Netanyahu in einem historischen Koalitionswechsel aus dem Amt gedrängt.",
-          "bedeutung": "Der Führungswechsel in Israel könnte die US-amerikanisch-israelischen Beziehungen sowie die Nahostpolitik grundlegend neu gestalten.",
-          "hintergrund": "Gadi Eisenkot, ehemaliger Generalstabschef der israelischen Streitkräfte, steht an der Spitze der buntesten Regierungskoalition in der Geschichte Israels. Sein Aufstieg markiert das Ende der langjährigen Ära Netanyahus, der trotz seiner Abwahl angekündigt hat, politisch aktiv zu bleiben.\n\nDie neue Regierung steht vor enormen Herausforderungen: anhaltende regionale Spannungen, laufende Verhandlungen über die Zukunft Gazas sowie innenpolitische Risse, die Netanyahu hinterlassen hat. Eisenkots erster Auftritt in Washington wird als wichtiger Stimmungstest für das transatlantische Verhältnis gewertet.",
-          "tag": "Nahost-Politik",
-          "emoji": "🇮🇱",
+          "titel": "Ukraine und Russland signalisieren Bereitschaft zu Weihnachtsfrieden",
+          "zusammenfassung": "Sowohl Moskau als auch Kiew haben in separaten Gesprächen mit US-Präsident Trump grundsätzliche Offenheit für eine Waffenruhe über Weihnachten und Neujahr bekundet. Auch ein Gefangenenaustausch steht auf der Agenda.",
+          "bedeutung": "Es sind die konkretesten gegenseitigen Signale seit Langem – und sie könnten den Grundstein für weitergehende Verhandlungen legen.",
+          "hintergrund": "Trump hatte seit Amtsantritt wiederholt versprochen, den Krieg in der Ukraine rasch zu beenden. Nun scheint seine Shuttle-Diplomatie erste tastbare Ergebnisse zu zeigen: Beide Seiten äußerten sich gegenüber Washington zumindest nicht ablehnend zu begrenzten Feuerpausen.\n\nEntscheidend wird sein, ob aus symbolischen Gesten konkrete Vereinbarungen werden. Frühere Waffenstillstandsinitiativen – etwa zur Erntezeit oder zu orthodoxen Feiertagen – scheiterten stets an mangelnder Verifikation und gegenseitigem Misstrauen. Die internationale Gemeinschaft beobachtet die Entwicklung mit vorsichtigem Optimismus.",
+          "tag": "Ukraine-Krieg",
+          "emoji": "🕊️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-1",
-          "titel": "Zyklon Kaani trifft Malediven nach Überschwemmungen in Sri Lanka",
-          "zusammenfassung": "Die Malediven haben den nationalen Katastrophennotstand ausgerufen, nachdem Zyklon Kaani die Inselgruppe mit voller Wucht erfasste. Zuvor hatte das Unwetter in Sri Lanka schwere Überschwemmungen verursacht.",
-          "bedeutung": "Das Ereignis verdeutlicht die extreme Klimavulnerabilität kleiner Inselstaaten im Indischen Ozean und die wachsende Intensität tropischer Wirbelstürme.",
-          "hintergrund": "Zyklon Kaani zog eine Spur der Verwüstung durch den Indischen Ozean und traf zunächst Sri Lanka, wo weite Küstengebiete überflutet wurden. Für die Malediven, einen Inselstaat auf nahezu Meeresspiegel-Niveau, stellen solche Extremwetterereignisse eine existenzielle Bedrohung dar.\n\nDie Regierung in Malé rief den nationalen Katastrophenzustand aus und bat die internationale Gemeinschaft um Unterstützung. Klimaexperten warnen seit Jahren, dass der steigende Meeresspiegel und häufigere Zyklone die Existenz der Malediven langfristig gefährden könnten.",
-          "tag": "Naturkatastrophe",
-          "emoji": "🌀",
+          "titel": "US-Senat verhindert Regierungsstillstand in letzter Minute",
+          "zusammenfassung": "Der amerikanische Senat hat kurz vor Ablauf der Frist einen Übergangshaushalt verabschiedet und damit einen teilweisen Shutdown der Bundesbehörden abgewendet. Das Gesetz geht nun zur Unterschrift an Präsident Trump.",
+          "bedeutung": "Ein Regierungsstillstand hätte Millionen Bundesbedienstete und zahlreiche öffentliche Dienste unmittelbar getroffen – und das kurz vor Weihnachten.",
+          "hintergrund": "Die Einigung kam nach tagelangem Tauziehen im Kongress zustande. Besonders umstritten waren Ausgabenkürzungen und die Frage, wie viel Spielraum die neue Regierung beim Umbau des Staatshaushalts erhält.\n\nDer Kompromiss ist ein zeitlich begrenzter Übergangsetat und kein langfristiger Haushalt – das grundlegende Ringen um Ausgabenprioritäten und Schuldenbegrenzung wird daher im neuen Jahr weitergehen.",
+          "tag": "US-Haushalt",
+          "emoji": "🏛️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-2",
-          "titel": "Nvidia-Chef verärgert US-Kongress mit Aussagen zu China-Schmuggel",
-          "zusammenfassung": "Jensen Huangs Aussagen vor dem US-Kongress haben Gesetzgeber aufgebracht, obwohl er Reformen beim Vertrieb von KI-Chips versprochen hatte. Hintergrund sind Berichte, wonach Nvidia-Chips trotz Exportverboten nach China geschmuggelt wurden.",
-          "bedeutung": "Der Fall offenbart systemische Lücken in der US-Exportkontrolle bei fortschrittlichen Halbleitern und verschärft den technologischen Wettbewerb zwischen den USA und China.",
-          "hintergrund": "Huang hatte vor wenigen Tagen eingestanden, dass Nvidias hochleistungsfähige KI-Chips auf illegalem Weg nach China gelangt sind – ein Eingeständnis, das erhebliche nationale Sicherheitsbedenken ausgelöst hat. Vor dem Kongress stellten mehrere Abgeordnete seine Zusicherungen zur Verbesserung der Vertriebskontrollen in Frage.\n\nDer Vorfall kommt zu einem heiklen Zeitpunkt: Die USA haben Exportrestriktionen für fortschrittliche Chips verschärft, um Chinas Militär- und KI-Kapazitäten einzudämmen. Gleichzeitig laufen mehrere behördliche Untersuchungen gegen Nvidia – das Unternehmen hat Huang als symbolische Konsequenz das Gehalt auf einen symbolischen Dollar gesenkt.",
-          "tag": "Tech-Geopolitik",
-          "emoji": "🖥️",
+          "titel": "Zyklon Kaani verwüstet Malediven nach Sri-Lanka-Fluten",
+          "zusammenfassung": "Der Zyklon Kaani hat auf den Malediven einen nationalen Katastrophenfall ausgelöst, nachdem er zuvor Sri Lanka mit schweren Überschwemmungen getroffen hatte. Für einen Inselstaat mit kaum Erhebungen über dem Meeresspiegel ist ein solches Extremwetterereignis besonders gefährlich.",
+          "bedeutung": "Das Ereignis verdeutlicht einmal mehr die existenzielle Klimavulnerabilität kleiner Inselstaaten im Indischen Ozean.",
+          "hintergrund": "Die Malediven gelten als eines der am stärksten vom Klimawandel bedrohten Länder der Welt. Steigende Meeresspiegel und häufigere Extremwetterereignisse bedrohen langfristig die Existenz des Archipels.\n\nDie internationale Gemeinschaft wird beobachten, wie rasch humanitäre Hilfe anläuft. Der Vorfall dürfte auf bevorstehenden Klimagipfeln als mahnendes Beispiel für die dringend nötige Anpassungsfinanzierung für vulnerable Staaten angeführt werden.",
+          "tag": "Klimakatastrophe",
+          "emoji": "🌀",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -49,36 +49,36 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "Britische Wirtschaft stagniert im Oktober überraschend",
-          "zusammenfassung": "Das Wirtschaftswachstum im Vereinigten Königreich kam im Oktober zum Stillstand und blieb damit deutlich hinter den Erwartungen der Analysten zurück. Für das Gesamtjahr zeigt sich die Lage dennoch robuster als befürchtet.",
-          "bedeutung": "Die Stagnation erhöht den Druck auf die britische Regierung und die Bank of England, die Geldpolitik angesichts eines schwächelnden Konjunkturmomentes neu zu kalibrieren.",
-          "hintergrund": "Ökonomen hatten für Oktober zumindest ein geringes Wachstum erwartet, doch die aktuellen Daten zeigen Null-Wachstum. Besonders der Dienstleistungssektor schwächte sich ab, während die Industrieproduktion ebenfalls keine Impulse lieferte.\n\nDie Zahlen kommen zu einem ungünstigen Zeitpunkt für die Regierung in London, die mit strukturellen Haushaltsproblemen kämpft. Trotz des schwachen Einzelmonats bleibt das Jahreswachstum insgesamt stabiler als in vielen anderen europäischen Volkswirtschaften.",
-          "tag": "Konjunktur",
-          "emoji": "🇬🇧",
+          "titel": "Nvidia-Chef Huang im Kreuzfeuer des US-Kongresses",
+          "zusammenfassung": "Nvidia-Chef Jensen Huang hat bei einer Anhörung im US-Kongress erheblichen Unmut ausgelöst, nachdem er einräumen musste, dass KI-Chips des Unternehmens nach China geschmuggelt wurden. Seine Aussagen wurden von Abgeordneten als unzureichend kritisiert.",
+          "bedeutung": "Der Fall rückt die Frage in den Mittelpunkt, ob westliche Technologiekonzerne wirkungsvoll verhindern können, dass ihre Produkte in die Hände geopolitischer Rivalen gelangen.",
+          "hintergrund": "Nvidia ist der weltweit führende Hersteller von KI-Beschleunigern und damit ein zentrales Glied in der globalen Technologieversorgungskette. US-Exportkontrollen sollen verhindern, dass leistungsstarke Chips für militärische oder geheimdienstliche Zwecke in China eingesetzt werden – doch der Schmuggel zeigt, wie lückenhaft die Kontrollen in der Praxis sind.\n\nDer Kongress erwägt nun verschärfte Auflagen für Halbleiterhersteller. Für Nvidia, das einen Großteil seiner Wachstumsstory auf globale KI-Nachfrage stützt, könnten neue Compliance-Anforderungen erhebliche Folgen für das Geschäftsmodell haben.",
+          "tag": "KI & Sicherheit",
+          "emoji": "🔬",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "Nvidia kürzt Huangs Gehalt auf einen Dollar nach Spionage-Skandal",
-          "zusammenfassung": "Als Reaktion auf die Ermittlungen rund um den illegalen Export von KI-Chips nach China hat Nvidia das Jahresgehalt von Konzernchef Jensen Huang symbolisch auf einen US-Dollar reduziert. Dem Unternehmen drohen zudem empfindliche Strafzahlungen.",
-          "bedeutung": "Der Fall zeigt, wie stark geopolitische Risiken inzwischen direkt in die Unternehmensführung großer Technologiekonzerne hineinwirken.",
-          "hintergrund": "Nvidia sieht sich mit mehreren behördlichen Untersuchungen konfrontiert, nachdem bekannt wurde, dass Hochleistungschips des Unternehmens trotz US-Exportverboten ihren Weg nach China gefunden haben. Die symbolische Gehaltskürzung für Huang soll Handlungsfähigkeit demonstrieren, ohne konkrete personelle Konsequenzen zu ziehen.\n\nAnalysten warnen, dass Nvidia im schlimmsten Fall mit Milliardenstrafen und verschärften Lieferbeschränkungen rechnen muss. Der Konzern ist für rund 80 Prozent des globalen Markts für KI-Trainingschips verantwortlich – jede regulatorische Einschränkung hätte weitreichende Folgen für die gesamte KI-Industrie.",
-          "tag": "Halbleiter-Affäre",
-          "emoji": "⚠️",
+          "titel": "Ölpreis fällt auf Tiefstand seit August",
+          "zusammenfassung": "Die Rohölpreise sind auf den niedrigsten Stand seit August gesunken, nachdem Signale aus Washington und Jerusalem Hoffnungen auf eine Entspannung im Nahen Osten genährt haben. Geringere geopolitische Risikoprämien drücken den Markt spürbar.",
+          "bedeutung": "Günstigeres Öl entlastet Verbraucher und Unternehmen weltweit und könnte den globalen Inflationsdruck weiter dämpfen.",
+          "hintergrund": "Seit Monaten hielten Spannungen im Persischen Golf und die Unsicherheit über israelisch-iranische Konfrontationen die Ölpreise auf erhöhtem Niveau. Nun sorgen diplomatische Bewegungen – darunter Berichte über indirekte US-Iran-Kontakte – für eine Neubewertung der Risikolage.\n\nAuch die Nachfrageseite spielt eine Rolle: Chinas Wirtschaft erholt sich langsamer als erwartet, was die globale Ölnachfrage dämpft. OPEC+ steht damit unter wachsendem Druck, Förderkürzungen zu verlängern, um den Preisverfall zu bremsen.",
+          "tag": "Rohstoffe",
+          "emoji": "🛢️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-2",
-          "titel": "KI vernichtet Einstiegsjobs und kostet USA 11 Milliarden Dollar jährlich",
-          "zusammenfassung": "Ein neuer Bericht schätzt, dass der durch Künstliche Intelligenz ausgelöste Rückgang bei Einstiegsstellen in betroffenen Branchen die US-Wirtschaftsleistung jährlich um rund elf Milliarden Dollar mindert. Betroffen sind vor allem junge Berufseinsteiger.",
-          "bedeutung": "Die Studie liefert erstmals eine konkrete volkswirtschaftliche Zahl für den strukturellen Jobabbau durch KI – und befeuert die politische Debatte über Umschulungsprogramme und soziale Absicherung.",
-          "hintergrund": "Das Wirtschaftsforschungsinstitut Implan hat berechnet, dass weniger Neueinstellungen auf Einstiegsniveau in KI-exponierten Berufsfeldern messbare Wachstumslücken hinterlassen. Besonders betroffen sind Bereiche wie Datenanalyse, Kundenservice, Buchhaltung und einfache Programmieraufgaben.\n\nDie Studie warnt, dass der gesellschaftliche Schaden nicht nur wirtschaftlich, sondern auch strukturell ist: Fehlende Einstiegsjobs bedeuten weniger Aufstiegschancen für kommende Generationen. Politische Reaktionen – von Umschulungsförderung bis zu KI-Abgaben – werden derzeit kontrovers diskutiert.",
-          "tag": "KI & Arbeitsmarkt",
-          "emoji": "🤖",
-          "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
+          "titel": "Britische Wirtschaft stagniert – Wachstumshoffnungen getrübt",
+          "zusammenfassung": "Die britische Volkswirtschaft verzeichnete im Oktober kein Wachstum, was schlechter ausfiel als von Analysten erwartet. Trotz eines insgesamt noch robusten Jahresverlaufs schürt die Stagnation Sorgen über die wirtschaftliche Dynamik des Landes.",
+          "bedeutung": "Großbritannien kämpft weiter mit strukturellen Produktivitätsproblemen und einer hartnäckig hohen Inflation – eine schwierige Gemengelage für die Regierung.",
+          "hintergrund": "Der britische Arbeitsmarkt zeigt erste Abkühlungserscheinungen, und die Konsumlaune bleibt gedämpft. Hohe Energiekosten und gestiegene Zinsen belasten Haushalte wie Unternehmen gleichermaßen.\n\nFür die Bank of England ist die Lage heikel: Einerseits ist die Inflation noch nicht nachhaltig auf das Zwei-Prozent-Ziel zurückgekehrt, andererseits könnte eine zu restriktive Geldpolitik die schwächelnde Konjunktur weiter ausbremsen. Die Zinsentscheidungen der kommenden Monate dürften daher besonders aufmerksam beobachtet werden.",
+          "tag": "Konjunktur",
+          "emoji": "📉",
+          "quelle": "BBC",
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -89,36 +89,25 @@
       "stories": [
         {
           "id": "boerse-0",
-          "titel": "US-Inflation sinkt im November, bleibt aber hartnäckig bei 3,7 Prozent",
-          "zusammenfassung": "Der amerikanische Verbraucherpreisindex ist im November leicht zurückgegangen, die Jahresrate verharrt jedoch bei 3,7 Prozent und damit deutlich über dem Zwei-Prozent-Ziel der Federal Reserve. Monatlich ergab sich ein minimales Minus von 0,1 Prozent.",
-          "bedeutung": "Die anhaltend hohe Inflation bestätigt die restriktive Haltung der Fed und dämpft Hoffnungen auf rasche Zinssenkungen an den Märkten.",
-          "hintergrund": "Die Daten entsprechen weitgehend den Prognosen der Analysten, bieten dem Markt aber wenig Anlass zur Erleichterung. Fed-Chef Kevin Warsh hat zuletzt trotz politischen Drucks aus dem Weißen Haus an weiteren Zinserhöhungen festgehalten.\n\nFür Anleger bedeuten die Zahlen, dass ein Kurswechsel der Geldpolitik in naher Zukunft unwahrscheinlich bleibt. Besonders zinssensitive Sektoren wie Immobilien und Technologie stehen damit weiterhin unter Druck.",
-          "tag": "Inflation",
-          "emoji": "📊",
-          "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
-        },
-        {
-          "id": "boerse-1",
-          "titel": "US-Haushaltsdefizit springt um 28 Prozent – Schuldenlast wächst",
-          "zusammenfassung": "Das amerikanische Budgetdefizit ist im November deutlich gestiegen und beläuft sich nach nur zwei Monaten des Fiskaljahres bereits auf mehr als eine halbe Billion Dollar. Gestiegene Zinszahlungen auf Staatsschulden treiben das Loch immer tiefer.",
-          "bedeutung": "Das rasant wachsende Defizit erhöht den Druck auf US-Staatsanleihen und könnte die Handlungsspielräume der Fiskalpolitik langfristig erheblich einengen.",
-          "hintergrund": "Haupttreiber der Defizitausweitung sind die gestiegenen Zinszahlungen auf den rekordhohen US-Schuldenberg. Je länger die Leitzinsen auf erhöhtem Niveau bleiben, desto teurer wird die Staatsfinanzierung – ein Kreislauf, der Ökonomen zunehmend besorgt.\n\nAm Bondmarkt reagierten Investoren mit vorsichtigem Druck auf die Renditen langfristiger Treasuries. Ratingagenturen haben zuletzt mehrfach auf die strukturellen Risiken der amerikanischen Haushaltspolitik hingewiesen.",
-          "tag": "Staatsfinanzen",
+          "titel": "US-Haushaltsdefizit wächst rasant – 28 Prozent über Vorjahr",
+          "zusammenfassung": "Das amerikanische Bundesdefizit ist im November erneut stark gestiegen und liegt bereits nach zwei Monaten des Fiskaljahres bei über einer halben Billion Dollar. Als Haupttreiber gelten gestiegene Zinszahlungen auf die Staatsschulden.",
+          "bedeutung": "Explodierende Schuldendienstkosten engen den fiskalpolitischen Spielraum der USA erheblich ein und belasten langfristig den Dollar und die globalen Anleihemärkte.",
+          "hintergrund": "Die USA zahlen inzwischen mehr für den Schuldendienst als für Verteidigung – eine historische Verschiebung, die Haushaltspolitiker aller Lager alarmiert. Die hohen Zinsen, die die Fed zur Inflationsbekämpfung durchgesetzt hat, schlagen damit direkt auf den Staatshaushalt durch.\n\nInternationale Investoren beobachten die Fiskaldynamik der weltgrößten Volkswirtschaft mit wachsender Skepsis. Eine anhaltende Defizitausweitung könnte die Nachfrage nach US-Staatsanleihen langfristig dämpfen und die Renditen weiter nach oben treiben – mit Folgen für Hypothekenzinsen, Unternehmensfinanzierungen und Schwellenländer weltweit.",
+          "tag": "Staatsschulden",
           "emoji": "💸",
           "quelle": "CNBC",
           "quelle_url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
         },
         {
-          "id": "boerse-2",
-          "titel": "Fed-Chef Warsh trotzt Trump und erhöht Zinsen erneut",
-          "zusammenfassung": "Federal-Reserve-Vorsitzender Kevin Warsh hat trotz anhaltender Forderungen von Präsident Trump nach niedrigeren Zinsen eine weitere Leitzinserhöhung durchgesetzt. Die Entscheidung markiert ein weiteres Kapitel im offenen Konflikt zwischen Weißem Haus und Zentralbank.",
-          "bedeutung": "Die demonstrative Unabhängigkeit der Fed unter Warsh ist ein wichtiges Signal für die Glaubwürdigkeit der US-Geldpolitik gegenüber den internationalen Kapitalmärkten.",
-          "hintergrund": "Warsh, der von Trump selbst ins Amt gebracht wurde, hat sich zunehmend als eigenständige Stimme in der Zinspolitik profiliert. In Umfragen unter Ökonomen erhält er durchschnittliche Noten für sein Krisenmanagement, gewinnt aber Respekt für seine Standhaftigkeit gegenüber politischem Druck.\n\nDer Konflikt zwischen Trump und der Fed erinnert Beobachter an frühere Auseinandersetzungen zwischen dem ehemaligen Präsidenten und Jerome Powell. An den Börsen sorgt die Ungewissheit über den geldpolitischen Kurs für erhöhte Volatilität, insbesondere im Technologie- und Bankensektor.",
-          "tag": "Geldpolitik",
+          "id": "boerse-1",
+          "titel": "Fed gespalten: Goolsbee warnt vor Inflationsrückfall, Waller will mehr Erhöhungen",
+          "zusammenfassung": "Innerhalb der US-Notenbank wächst die Meinungsverschiedenheit über den weiteren Kurs: Fed-Gouverneur Goolsbee sieht alarmierende Anzeichen für eine Wiederbeschleunigung der Inflation, während sein Kollege Waller weitere Leitzinserhöhungen befürwortet. Die Aussagen verstärkten die Unsicherheit an den Märkten.",
+          "bedeutung": "Uneinigkeit im Fed-Führungsgremium erhöht die Volatilität an den Zins- und Aktienmärkten weltweit.",
+          "hintergrund": "Besonders besorgniserregend gilt Goolsbee zufolge die Inflation im Dienstleistungssektor sowie bei Gütern und Infrastruktur, die mit dem KI-Boom zusammenhängen – etwa Rechenzentrumsenergie und Netzwerkkapazitäten. Diese Bereiche sind weniger gut durch traditionelle geldpolitische Instrumente steuerbar.\n\nDie öffentliche Debatte unter Fed-Mitgliedern ist ungewöhnlich offen und spiegelt echte Unsicherheit über den Inflationspfad wider. Für Anleger bedeutet das: Die Hoffnung auf baldige Zinssenkungen bleibt fragil, und jede neue Wirtschaftsdatenpublikation dürfte starke Marktreaktionen auslösen.",
+          "tag": "Fed & Geldpolitik",
           "emoji": "🏦",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
         }
       ]
     }
