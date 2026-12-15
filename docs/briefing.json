@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T10:51:26.167805+00:00",
-  "datum": "Montag, 14. Dezember 2026",
+  "generated_at": "2026-12-15T16:52:34.192712+00:00",
+  "datum": "Dienstag, 15. Dezember 2026",
   "ressorts": [
     {
       "id": "politik",
@@ -9,36 +9,36 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "Erdbeben in China fordert mindestens 61 Todesopfer",
-          "zusammenfassung": "Ein schweres Erdbeben in der nordwestchinesischen Provinz Gansu hat mindestens 61 Menschen das Leben gekostet. Rettungskräfte suchen unter eisigen Bedingungen nach weiteren Verschütteten in eingestürzten Gebäuden.",
-          "bedeutung": "Das Beben verdeutlicht die anhaltende Anfälligkeit dicht besiedelter Regionen Chinas gegenüber Naturkatastrophen und die logistischen Herausforderungen von Rettungseinsätzen im Winter.",
-          "hintergrund": "Die Erdstöße trafen die Region Gansu in den frühen Morgenstunden und zerstörten zahlreiche Wohn- und Wirtschaftsgebäude. Dutzende Menschen werden noch unter den Trümmern vermutet, während Temperaturen weit unter dem Gefrierpunkt die Überlebenschancen der Eingeschlossenen mit jeder Stunde sinken lassen.\n\nChina liegt an der Schnittstelle mehrerer tektonischer Platten und verzeichnet regelmäßig verheerende Beben. Erst in den vergangenen Jahren hatte die Regierung die Frühwarnsysteme ausgebaut – dennoch zeigt der aktuelle Fall, wie begrenzt der Schutz gerade in ländlichen und bergigen Gebieten nach wie vor ist.",
-          "tag": "Naturkatastrophe",
-          "emoji": "🌍",
+          "titel": "Trump verteidigt Putin beim G20-Gipfel in Miami",
+          "zusammenfassung": "US-Präsident Trump wies europäische Kritik an Russlands Präsidenten Putin beim G20-Gipfel zurück und betonte, für Frieden brauche es immer zwei Seiten. Seine Haltung sorgt für neuen Zündstoff im transatlantischen Verhältnis.",
+          "bedeutung": "Trumps offene Sympathie für Putins Position untergräbt die westliche Einheit gegenüber Russland und könnte den Druck auf die Ukraine erhöhen, Verhandlungen zu akzeptieren.",
+          "hintergrund": "Beim G20-Gipfel in Miami stellte sich Trump demonstrativ gegen den europäischen Konsens, der Russland für den Angriffskrieg gegen die Ukraine verantwortlich macht. Mit der Aussage, dass es für einen Tango immer zwei brauche, deutete er an, dass beide Seiten gleichermaßen in der Pflicht stünden, den Konflikt zu beenden.\n\nDiese Haltung ist nicht neu, aber ihre öffentliche Zurschaustellung auf einem multilateralen Forum verschärft die Spannungen zwischen Washington und seinen europäischen Verbündeten erheblich. Für Kiew bedeutet sie, dass eine bedingungslose US-Unterstützung keineswegs garantiert ist.",
+          "tag": "Ukraine-Krieg",
+          "emoji": "🕊️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-1",
-          "titel": "Explosion in indischer Kohlemine: über 50 Bergleute verschüttet",
-          "zusammenfassung": "Nach einer Explosion in einem Kohlebergwerk im ostindischen Bundesstaat Westbengalen werden mehr als 50 Arbeiter unter Tage vermisst. Einsatzkräfte kämpfen gegen die Uhr, um Überlebende zu bergen.",
-          "bedeutung": "Der Unfall wirft erneut ein Schlaglicht auf die teils gravierenden Sicherheitsmängel in Indiens Bergbausektor, der Millionen Menschen beschäftigt.",
-          "hintergrund": "Kohlebergbau ist für Indien trotz des globalen Trends zur Energiewende weiterhin ein zentraler Wirtschaftszweig. Regelmäßige Unglücke, darunter Explosionen, Überflutungen und Einstürze, machen deutlich, dass Sicherheitsstandards und deren Durchsetzung vielerorts nicht mit dem Produktionsdruck Schritt halten.\n\nDie betroffene Mine in Westbengalen gilt als einer der älteren Förderbetriebe der Region. Behörden haben Ermittlungen zur Ursache der Explosion eingeleitet; Angehörige der vermissten Bergleute harren unterdessen vor dem Grubeneingang aus.",
-          "tag": "Grubenunglück",
-          "emoji": "⛏️",
+          "titel": "Russland und Ukraine starten größten Kriegsgefangenenaustausch",
+          "zusammenfassung": "In Belarus hat der bislang größte Austausch von Kriegsgefangenen seit Beginn des Konflikts begonnen, nachdem sich beide Seiten vergangenen Monat in Abu Dhabi geeinigt hatten. Der erste Teil der Übergabe wurde am Dienstag vollzogen.",
+          "bedeutung": "Der Austausch ist ein seltenes konkretes Ergebnis der Diplomatie und gibt Hunderten von Familien auf beiden Seiten Hoffnung auf die Rückkehr ihrer Angehörigen.",
+          "hintergrund": "Die Vereinbarung wurde bei Gesprächen in Abu Dhabi im November ausgehandelt und stellt trotz des weiter anhaltenden Krieges einen der wenigen humanitären Durchbrüche dar. Beide Seiten hatten sich seit Kriegsbeginn wiederholt auf kleinere Austausche geeinigt, doch dieser übertrifft alle bisherigen in seinem Umfang.\n\nDer Austausch gilt als diplomatisch brisant, da er Koordination und ein Mindestmaß an Kommunikation zwischen Moskau und Kiew erfordert. Beobachter werten ihn als vorsichtiges Signal, dass zumindest begrenzte humanitäre Kanäle offen bleiben.",
+          "tag": "Kriegsgefangene",
+          "emoji": "🔄",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-2",
-          "titel": "Serbien-Explosion: Todeszahl steigt, tausende noch obdachlos",
-          "zusammenfassung": "Die Zahl der Todesopfer nach der verheerenden Explosion im serbischen Barič ist auf 14 gestiegen; mehr als 1.700 Menschen wurden verletzt. Tausende Bewohner sind weiterhin nicht in ihre Häuser zurückgekehrt, während die Ursache des Unglücks noch ungeklärt bleibt.",
-          "bedeutung": "Das Ausmaß der Explosion in unmittelbarer Nähe der Hauptstadt Belgrad macht das Ereignis zu einer der schwersten Industriekatastrophen Serbiens der jüngeren Geschichte.",
-          "hintergrund": "Die Detonation erschütterte den Ort Barič vor einigen Tagen und verwandelte ganze Straßenzüge in Trümmerwüsten. Behörden haben Spekulationen über die Ursache ausdrücklich zurückgewiesen und angekündigt, zunächst auf ein belastbares Ermittlungsergebnis warten zu wollen.\n\nSerbien steht damit innenpolitisch unter erheblichem Druck, Transparenz zu wahren und betroffene Familien schnell zu versorgen. Die Katastrophe fällt in eine Phase politischer Spannungen im Land und dürfte die Debatte über Industriesicherheit und staatliche Kontrolle neu entfachen.",
-          "tag": "Explosion Serbien",
-          "emoji": "💥",
+          "titel": "Venezuela entlässt über tausend politische Gefangene",
+          "zusammenfassung": "Die venezolanische Regierung unter Nicolás Maduro hat per Dekret mehr als 1.000 Personen begnadigt, die im Zuge politischer Proteste inhaftiert worden waren. Wenige Stunden nach dem Erlass wurden bereits über 140 politische Häftlinge freigelassen.",
+          "bedeutung": "Die Massenfreilassung ist der bislang größte Schritt Maduros in Richtung eines möglichen politischen Dialogs und könnte den Druck westlicher Regierungen auf Caracas etwas lindern.",
+          "hintergrund": "Venezuela steht seit den umstrittenen Präsidentschaftswahlen im Juli 2024 unter internationalem Druck. Die Opposition und internationale Beobachter zweifeln an Maduros Wahlsieg, Proteste wurden von den Behörden teils gewaltsam niedergeschlagen und zahlreiche Demonstranten festgenommen.\n\nDie nun erfolgte Begnadigung könnte als taktisches Manöver gewertet werden, um Sanktionsdruck zu mildern oder Verhandlungsspielraum zu gewinnen. Menschenrechtsorganisationen begrüßen den Schritt, mahnen aber gleichzeitig, dass strukturelle politische Reformen ausbleiben.",
+          "tag": "Venezuela",
+          "emoji": "🗝️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -49,36 +49,36 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "BP verlässt nach 60 Jahren die Nordsee",
-          "zusammenfassung": "Der britische Ölkonzern BP hat einen Milliarden-Deal zum vollständigen Rückzug aus dem Nordsee-Geschäft vereinbart und erhält dafür rund 3,6 Milliarden US-Dollar. Der Schritt beendet eine sechs Jahrzehnte währende Präsenz in einem der bedeutendsten europäischen Energiereviere.",
-          "bedeutung": "Der Ausstieg eines der weltgrößten Energiekonzerne aus der Nordsee signalisiert einen strukturellen Wandel in der europäischen Öl- und Gasindustrie mit weitreichenden Folgen für Großbritanniens Energiepolitik.",
-          "hintergrund": "Die Nordsee war seit den 1960er-Jahren ein Pfeiler der britischen Energieversorgung und trieb Jahrzehnte lang Wirtschaftswachstum und staatliche Einnahmen an. Der Rückzug von BP steht exemplarisch für einen branchenweiten Trend: Internationale Majors verlagern Kapital in erneuerbare Energien oder rentablere Förderstätten außerhalb Europas.\n\nFür Großbritannien stellt sich damit erneut die Frage, wie der verbleibende Ressourcenbestand unter der Nordsee künftig genutzt werden soll – angesichts eigener Klimaziele einerseits und des Wunsches nach Versorgungssicherheit andererseits eine politisch heikle Abwägung.",
-          "tag": "Energiewende",
-          "emoji": "🛢️",
+          "titel": "USA schließen Handelsabkommen mit Vietnam und Indien",
+          "zusammenfassung": "Am Rande des G20-Gipfels unterzeichneten die USA Handelsverträge mit Vietnam und Indien, die US-Exporte in den Bereichen Landwirtschaft, Verteidigung und Luft- und Raumfahrt stärken sollen. Trump bezeichnete die Abkommen als wichtigen Schritt zur Senkung von Zöllen auf amerikanische Waren.",
+          "bedeutung": "Die bilateralen Deals markieren eine Neuausrichtung der US-Handelspolitik hin zu strategisch wichtigen Partnerländern in Asien und könnten chinesischen Einfluss in der Region kontern.",
+          "hintergrund": "Sowohl Vietnam als auch Indien gelten als zentrale Akteure in der geopolitischen Neuordnung der globalen Lieferketten, insbesondere im Zuge der Entkopplung von China. Für Washington bieten die Abkommen die Möglichkeit, wirtschaftliche Allianzen zu stärken, ohne auf das komplexe multilaterale WTO-Rahmenwerk angewiesen zu sein.\n\nKritiker merken an, dass Details zu Zollsenkungen und Durchsetzungsmechanismen noch unklar sind. Dennoch senden die Vereinbarungen ein deutliches Signal, dass die Trump-Administration auf direkte bilaterale Wirtschaftsdiplomatie setzt.",
+          "tag": "Handelspolitik",
+          "emoji": "🤝",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "Anthropic-Chef räumt ein: KI-Modelle bleiben eine Black Box",
-          "zusammenfassung": "Dario Amodei, Chef des KI-Unternehmens Anthropic, hat öffentlich eingestanden, dass selbst Entwickler grundlegende Mechanismen moderner KI-Systeme nicht vollständig verstehen. Er verglich das Training von KI-Modellen mit dem Züchten einer Pflanze, nicht mit dem Konstruieren einer Maschine.",
-          "bedeutung": "Das Eingeständnis eines führenden KI-Unternehmers unterstreicht die Dringlichkeit einer robusten Regulierung und Sicherheitsforschung in einem Bereich, der globale Wirtschaft und Gesellschaft tiefgreifend verändert.",
-          "hintergrund": "Anthropic gilt neben OpenAI als eines der einflussreichsten Unternehmen im Bereich großer Sprachmodelle und hat sich Safety-Forschung explizit auf die Fahnen geschrieben. Umso bemerkenswerter ist Amodeis offene Aussage, da sie bestehende Transparenzversprechen der Branche in Frage stellt.\n\nFür Regulierungsbehörden in der EU, den USA und anderswo liefert das Statement neue Argumente, verbindliche Anforderungen an die Interpretierbarkeit von KI-Systemen durchzusetzen. Die Debatte über Risiken und Haftung bei unkontrollierbaren Modellen dürfte sich dadurch weiter verschärfen.",
-          "tag": "Künstliche Intelligenz",
-          "emoji": "🤖",
+          "titel": "Neue Euro-Banknoten zeigen Vögel und Flüsse",
+          "zusammenfassung": "Die Europäische Zentralbank hat das erste grundlegende Redesign der Euro-Scheine seit ihrer Einführung vorgestellt, das Motive aus der europäischen Natur in den Vordergrund stellt. Die neuen Banknoten könnten ab dem frühen nächsten Jahrzehnt in Umlauf kommen.",
+          "bedeutung": "Das Redesign ist das sichtbarste Symbol einer Modernisierung der europäischen Gemeinschaftswährung und betrifft rund 350 Millionen Menschen im Euroraum.",
+          "hintergrund": "Die bislang verwendeten Euro-Scheine mit ihren abstrakten Brücken- und Bogenmotiven sind seit der Einführung der Währung im Jahr 2002 weitgehend unverändert geblieben. Das neue Design setzt auf naturnahe Motive wie Vögel und Flüsse und soll eine stärkere emotionale Verbindung zur europäischen Identität schaffen.\n\nDie EZB betonte, dass die neuen Scheine auch verbesserte Sicherheitsmerkmale erhalten. Bis zur tatsächlichen Ausgabe dürften noch mehrere Jahre vergehen, da Produktion und Verteilung eines solchen Volumens erhebliche Vorlaufzeiten erfordern.",
+          "tag": "Euro",
+          "emoji": "💶",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-2",
-          "titel": "Datenpanne trifft 575.000 Ryanair- und Jet2-Passagiere",
-          "zusammenfassung": "Die Fluggesellschaften Ryanair und Jet2 sind Opfer eines Datenschutzvorfalls geworden, von dem zusammen rund 575.000 Kunden betroffen sind. Persönliche Daten der Passagiere wurden dabei unbefugt abgerufen.",
-          "bedeutung": "Der Fall zeigt, wie anfällig auch etablierte Reiseunternehmen für Cyberangriffe sind, und erhöht den Druck auf die Branche, Datenschutzstandards konsequent umzusetzen.",
-          "hintergrund": "Ryanair meldet einen Einbruch in Systeme mit Daten von rund 500.000 Kunden, Jet2 spricht von etwa 75.000 Betroffenen. Beide Unternehmen versichern, dass die exponierten Daten nur begrenzte persönliche Informationen umfassen und dass die Systeme inzwischen gesichert wurden.\n\nDer Vorfall reiht sich in eine Serie von Cyberangriffen auf den Reise- und Transportsektor ein. Datenschutzbehörden in Großbritannien und der EU prüfen, ob die gesetzlich vorgeschriebenen Meldepflichten eingehalten wurden und ob Betroffene rechtzeitig informiert wurden.",
-          "tag": "Datenschutz",
-          "emoji": "🔓",
+          "titel": "Britische Reallöhne stagnieren erstmals seit drei Jahren",
+          "zusammenfassung": "Das Lohnwachstum in Großbritannien ist auf 3,4 Prozent gesunken und hat damit erstmals seit über drei Jahren nicht mehr die Inflation übertroffen. Für viele Beschäftigte bedeutet das einen realen Kaufkraftverlust.",
+          "bedeutung": "Das Ende des realen Lohnwachstums belastet den privaten Konsum und erhöht den politischen Druck auf die Regierung, Maßnahmen zur Stützung der Haushaltseinkommen zu ergreifen.",
+          "hintergrund": "Großbritannien hatte nach einer langen Phase hoher Inflation zuletzt von einem kurzen Fenster profitiert, in dem die Löhne schneller stiegen als die Preise. Dieser Puffer ist nun aufgebraucht, da die Lohnzuwächse nachlassen, während die Verbraucherpreise hartnäckig erhöht bleiben.\n\nDie Entwicklung stellt die Bank of England vor ein Dilemma: Einerseits bleibt der Inflationsdruck bestehen, andererseits schwächt die sinkende Kaufkraft die Binnennachfrage. Weitere geldpolitische Entscheidungen werden mit Spannung erwartet.",
+          "tag": "Reallöhne",
+          "emoji": "📉",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -89,36 +89,36 @@
       "stories": [
         {
           "id": "boerse-0",
-          "titel": "Warnung vor Bullenmarkt-Ende: Wachstumsskepsis wächst",
-          "zusammenfassung": "Strategen von Janus Henderson Investors mahnen, dass sich für die US-Notenbank Fed ein schwieriges Dilemma aufbaut, das den laufenden Bullenmarkt gefährden könnte. Steigende Rezessionsängste treffen auf einen Aktienmarkt, der historisch hoch bewertet ist.",
-          "bedeutung": "Warnungen namhafter Vermögensverwalter vor einem Ende des Bullenmarkts können die Stimmung institutioneller Investoren weltweit beeinflussen und Kapitalströme neu ausrichten.",
-          "hintergrund": "Janus Henderson-Stratege Michael Contopoulos sieht die Federal Reserve vor einem klassischen Zielkonflikt: Senkt sie die Zinsen zu schnell, riskiert sie eine Neuauflage der Inflation; hält sie zu lange fest, droht eine Wachstumsverlangsamung, die die Märkte empfindlich treffen könnte.\n\nMehrere Frühindikatoren, darunter sinkende Verbrauchervertrauen-Daten und schwächere Industrieproduktion, nähren die Sorgen. Analysten empfehlen Anlegern eine defensivere Positionierung und eine breitere Diversifizierung über Anlageklassen hinweg.",
-          "tag": "Bullenmarkt",
-          "emoji": "📉",
+          "titel": "Chinas Wirtschaft schwächelt: Kerndaten enttäuschen",
+          "zusammenfassung": "Wichtige Konjunkturindikatoren für China lagen im November deutlich unter den Erwartungen und unterstreichen die anhaltende Investitionsschwäche in der zweitgrößten Volkswirtschaft der Welt. Besonders der Rückgang bei Investitionen bereitet Analysten Sorgen.",
+          "bedeutung": "Eine anhaltende Wachstumsschwäche Chinas wirkt sich direkt auf globale Rohstoffpreise, Lieferketten und die Gewinne multinationaler Konzerne aus.",
+          "hintergrund": "China kämpft seit Monaten mit einer Kombination aus schwacher Binnennachfrage, einer anhaltenden Immobilienkrise und gedämpfter Exportdynamik. Die jüngsten Zahlen deuten darauf hin, dass staatliche Konjunkturmaßnahmen bislang nicht die erhoffte Wirkung entfalten konnten.\n\nAn den Finanzmärkten reagierten Rohstoffwerte und asiatische Aktienindizes mit Kursverlusten auf die Daten. Investoren beobachten nun genau, ob Peking kurzfristig weitere fiskalische oder geldpolitische Impulse ankündigt.",
+          "tag": "China-Konjunktur",
+          "emoji": "🇨🇳",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
         },
         {
           "id": "boerse-1",
-          "titel": "Pimco setzt auf Anleihen-ETFs als Puffer gegen Volatilität",
-          "zusammenfassung": "Der Vermögensverwalter Pimco empfiehlt Hochzins-Anleihen-ETFs als strategisches Instrument, um im turbulenten Marktumfeld Stabilität zu gewinnen. Laut Experten bietet das Fixed-Income-Segment derzeit attraktive risikobereinigte Renditen.",
-          "bedeutung": "Die Empfehlung eines der weltgrößten Anleiheinvestoren gibt institutionellen und privaten Anlegern gleichermaßen eine wichtige Orientierung in einem von Unsicherheit geprägten Marktjahr.",
-          "hintergrund": "Jerome Schneider von Pimco argumentiert, dass Anleihe-ETFs gerade in Phasen erhöhter Schwankungen Vorteile gegenüber Einzeltiteln ausspielen können: breitere Streuung, tägliche Liquidität und transparente Kostenstruktur. Besonders Hochzinssegmente bieten nach den jüngsten Spreadausweitungen wieder attraktive Einstiegsniveaus.\n\nDer Trend weg von reinen Aktienportfolios hin zu gemischten Strategien hat sich im laufenden Jahr beschleunigt. Kapitalzuflüsse in Fixed-Income-ETFs erreichten zuletzt Rekordwerte, was Pimcos Einschätzung weiteren Rückhalt verleiht.",
-          "tag": "Anleihen ETF",
+          "titel": "US-Erzeugerpreise fallen – Kerninflation bleibt hartnäckig",
+          "zusammenfassung": "Die Erzeugerpreise in den USA sind im November um 0,1 Prozent gesunken, was auf eine leichte Entspannung beim Inflationsdruck hindeutet. Allerdings stieg die Kernrate ohne Lebensmittel und Energie um 0,4 Prozent, was die Federal Reserve unter Druck hält.",
+          "bedeutung": "Die gespaltene Datenlage erschwert der US-Notenbank klare Aussagen über den künftigen Zinspfad und könnte die Markterwartungen an Zinssenkungen weiter dämpfen.",
+          "hintergrund": "Der Rückgang der Gesamterzeugerpreise wird von Analysten als moderates positives Signal gewertet, doch die hartnäckig hohe Kerninflation signalisiert, dass der Preisdruck in zentralen Bereichen wie Dienstleistungen und Energie ohne Lebensmittel nicht wesentlich nachlässt.\n\nDie Federal Reserve steht damit vor einem schwierigen Balanceakt: Ein zu frühes Senken der Zinsen könnte die Inflation wieder anheizen, während ein zu langes Festhalten an hohen Zinssätzen die Konjunktur bremst. Die nächste Fed-Sitzung wird an den Märkten mit besonderer Aufmerksamkeit verfolgt.",
+          "tag": "US-Inflation",
           "emoji": "📊",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
         },
         {
           "id": "boerse-2",
-          "titel": "Fed-Kandidat Warsh droht heikler Senatskonflikt um Cook-Fall",
-          "zusammenfassung": "Kevin Warsh, designierter künftiger Fed-Chef, sieht sich zunehmend mit dem politisch brisanten Fall der Notenbankrätin Lisa Cook konfrontiert. Der Fall, der zuvor bereits Jerome Powell unter Druck gesetzt hatte, könnte Warshs Bestätigungsprozess belasten.",
-          "bedeutung": "Personaldebatten rund um die Führung der mächtigsten Zentralbank der Welt berühren unmittelbar die Glaubwürdigkeit der Fed und damit die Stabilität globaler Finanzmärkte.",
-          "hintergrund": "Lisa Cook steht im Mittelpunkt eines politischen Streits, der die Unabhängigkeit der Federal Reserve berührt. Zuletzt wurde bekannt, dass das US-Justizministerium entgegen früherer Andeutungen kein Ermittlungsverfahren gegen sie führt – was die politische Dynamik nochmals verändert.\n\nFür Warsh, der als Trump-nah gilt und die geldpolitische Ausrichtung der Fed möglicherweise deutlich verändern würde, bedeutet der Fall einen frühen Stresstest seiner Fähigkeit, institutionelle Neutralität zu wahren. Märkte beobachten die Entwicklung genau, da die personelle Besetzung der Fed direkten Einfluss auf Zinsentscheidungen und damit auf Anleihe- und Aktienmärkte hat.",
-          "tag": "Federal Reserve",
+          "titel": "Fed-Präsident Musalem sieht weiteren Zinserhöhungsbedarf",
+          "zusammenfassung": "Der Präsident der Federal Reserve Bank of St. Louis, Alberto Musalem, hat sich klar für weitere Zinserhöhungen ausgesprochen, um die Inflation dauerhaft unter Kontrolle zu bringen. Seine Aussagen gelten als hawkisches Signal innerhalb der Fed.",
+          "bedeutung": "Musalems öffentliche Positionierung verschiebt die Markterwartungen und könnte bedeuten, dass Zinssenkungen weiter in die Ferne rücken als von vielen Investoren erhofft.",
+          "hintergrund": "Innerhalb der US-Notenbank gibt es seit Monaten eine Debatte zwischen jenen, die weitere Zinserhöhungen für notwendig halten, und jenen, die auf eine baldige Zinswende setzen. Musalem gehört klar zum hawkischen Lager und verwies auf anhaltend robuste Beschäftigungszahlen und hartnäckige Kerninflation als Belege für weiteren Handlungsbedarf.\n\nFür die Finanzmärkte ist diese Aussage bedeutsam, da sie Erwartungen an baldige Lockerungen weiter dämpft. Anleiherenditen reagierten auf seine Kommentare mit einem leichten Anstieg, während Aktienindizes unter Druck gerieten.",
+          "tag": "Fed-Zinspolitik",
           "emoji": "🏦",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
         }
       ]
     }
