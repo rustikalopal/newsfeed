@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T03:19:47.245994+00:00",
-  "datum": "Donnerstag, 17. Dezember 2026",
+  "generated_at": "2026-12-18T02:29:44.438536+00:00",
+  "datum": "Freitag, 18. Dezember 2026",
   "ressorts": [
     {
       "id": "politik",
@@ -9,36 +9,36 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "Israelische Artillerie tötet vier UN-Soldaten in Syrien",
-          "zusammenfassung": "Vier nepalesische UN-Blauhelmsoldaten kamen ums Leben, als israelische Artillerie eine UN-Stellung auf den Golanhöhen traf. Israel bezeichnete den Vorfall als unbeabsichtigten Beschuss.",
-          "bedeutung": "Der Tod von UN-Friedenstruppen durch Feuer einer Konfliktpartei stellt eine schwere Verletzung des humanitären Völkerrechts dar und belastet Israels internationale Beziehungen weiter.",
-          "hintergrund": "Die UN-Mission UNDOF ist seit Jahrzehnten auf den Golanhöhen stationiert, um die Pufferzone zwischen Israel und Syrien zu überwachen. Seit dem Ausbruch der jüngsten Kämpfe in Südsyrien ist die Region erneut hochgradig instabil.\n\nIsrael hat in den vergangenen Wochen seine Militärpräsenz und Operationen in angrenzenden syrischen Gebieten ausgeweitet. Die nepalesische Regierung forderte umgehend eine vollständige und transparente Untersuchung des Vorfalls.",
-          "tag": "Nahost-Konflikt",
-          "emoji": "🕊️",
+          "titel": "Kongress zwingt Trump: Epstein-Akten werden Gesetz",
+          "zusammenfassung": "Der US-Kongress hat ein Veto von Präsident Trump überstimmt und damit ein Gesetz zur Offenlegung der Epstein-Akten in Kraft gesetzt. Trump hatte das Gesetz zuvor mit dem Argument abgelehnt, es gefährde die Privatsphäre von Opfern.",
+          "bedeutung": "Die seltene Niederlage des Präsidenten im Kongress zeigt, dass parteiübergreifende Mehrheiten Transparenz in einem der meistdiskutierten Missbrauchsskandale der USA durchsetzen können.",
+          "hintergrund": "Der Fall Jeffrey Epstein beschäftigt die amerikanische Öffentlichkeit seit Jahren. Der verurteilte Sexualstraftäter starb 2019 in Haft, und zahlreiche Dokumente über sein Netzwerk blieben bislang unter Verschluss.\n\nMit der Überstimmung des Vetos setzt der Kongress ein klares Signal: Selbst ein amtierender Präsident kann die Freigabe politisch brisanter Akten nicht dauerhaft blockieren. Kritiker hatten Trumps Veto als Versuch gewertet, Verbündete zu schützen.",
+          "tag": "Transparenz",
+          "emoji": "⚖️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-1",
-          "titel": "Größter Ukraine-Russland-Gefangenenaustausch seit Kriegsbeginn",
-          "zusammenfassung": "Über 2.000 Kriegsgefangene wurden zwischen Dienstag und Mittwoch in Belarus ausgetauscht – der umfangreichste Austausch seit Beginn des russischen Angriffskriegs. US-Sondergesandte Kushner und Witkoff waren als Beobachter anwesend.",
-          "bedeutung": "Der historisch größte Gefangenenaustausch dieses Krieges ist ein seltenes Zeichen diplomatischer Kommunikation und signalisiert möglicherweise einen begrenzten Verhandlungskanal zwischen beiden Seiten.",
-          "hintergrund": "Gefangenenaustasche zwischen Russland und der Ukraine fanden bislang in kleineren Tranchen statt, vermittelt durch Drittstaaten und internationale Organisationen. Dieser Austausch übersteigt alle bisherigen in seiner Größenordnung erheblich.\n\nDie Anwesenheit von Vertretern der Trump-Administration deutet auf eine aktivere Rolle Washingtons bei möglichen Verhandlungsprozessen hin, auch wenn ein umfassender Waffenstillstand weiterhin nicht absehbar ist.",
+          "titel": "Zelensky wirft Trump vor, Russland zu begünstigen",
+          "zusammenfassung": "Der ukrainische Präsident Wolodymyr Zelensky hat Aussagen von Donald Trump scharf zurückgewiesen, wonach die Ukraine keinen Frieden wolle. Trump hatte diese Einschätzung beim G20-Gipfel in Miami geäußert.",
+          "bedeutung": "Der öffentliche Konflikt zwischen Kiew und Washington gefährdet die westliche Einheit und könnte die Verhandlungsposition der Ukraine gegenüber Russland erheblich schwächen.",
+          "hintergrund": "Beim G20-Gipfel in Miami hatte Trump erklärt, die Ukraine blockiere eine Friedenslösung – eine Darstellung, die Zelensky als Wiedergabe russischer Propaganda bezeichnete. Für Kiew ist die Unterstützung durch die USA unverzichtbar, sowohl militärisch als auch diplomatisch.\n\nDie Spannungen zwischen Trump und Zelensky haben sich seit Trumps Rückkehr ins Weiße Haus wiederholt zugespitzt. Beobachter warnen, dass eine zunehmende Entfremdung zwischen Washington und Kiew Moskau in die Hände spielen könnte.",
           "tag": "Ukraine-Krieg",
-          "emoji": "🤝",
+          "emoji": "🕊️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-2",
-          "titel": "Kuba kündigt Freilassung von über 700 Gefangenen an",
-          "zusammenfassung": "Die kubanische Regierung hat angekündigt, mehr als 700 Gefangene vor Weihnachten zu entlassen, darunter Berichten zufolge auch politische Häftlinge. Oppositionsmedien zufolge wurden bislang jedoch nur vereinzelte Personen tatsächlich freigelassen.",
-          "bedeutung": "Die Ankündigung steht unter dem Druck internationaler Kritik an Kubas Umgang mit politischen Gefangenen und könnte als diplomatisches Signal an westliche Regierungen zu werten sein.",
-          "hintergrund": "Kuba geriet nach den landesweiten Protesten von 2021 international massiv in die Kritik, da Hunderte Demonstranten zu teils langen Haftstrafen verurteilt wurden. Menschenrechtsorganisationen fordern seit Jahren die Freilassung aller politischen Gefangenen.\n\nDie Diskrepanz zwischen der staatlichen Ankündigung und den tatsächlich gemeldeten Freilassungen nährt Zweifel an der Reichweite der Maßnahme. Ob ein nachhaltiger Politikwandel folgt, bleibt abzuwarten.",
-          "tag": "Menschenrechte",
-          "emoji": "🗝️",
+          "titel": "Gaza-Übergangspolitik: Neue Polizeitruppe in Ägypten ausgebildet",
+          "zusammenfassung": "Das sogenannte Board of Peace und Kairo haben ein Abkommen unterzeichnet, das die Ausbildung einer zivilen Polizeitruppe für den Gazastreifen in Ägypten vorsieht. Die neue Kraft soll die Grundlage für eine Nachfolgeverwaltung nach der Hamas-Herrschaft bilden.",
+          "bedeutung": "Das Abkommen ist ein konkreter Schritt in Richtung einer politischen Nachkriegsordnung für Gaza und könnte die internationale Diplomatie rund um den Konflikt neu beleben.",
+          "hintergrund": "Seit dem Ausbruch des Gaza-Krieges im Oktober 2023 ist die Frage, wer nach einem möglichen Ende der Hamas-Herrschaft die Kontrolle übernimmt, international hoch umstritten. Pläne für eine zivile Übergangsverwaltung gelten als Voraussetzung für nachhaltige Stabilität.\n\nDie Ausbildung einer neuen Polizeitruppe in Ägypten deutet darauf hin, dass hinter den Kulissen konkrete Vorbereitungen für eine Machtübergabe laufen. Ob und wann eine solche Transition gelingt, hängt jedoch von zahlreichen politischen und militärischen Faktoren ab.",
+          "tag": "Gaza-Nachkrieg",
+          "emoji": "🕌",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -49,36 +49,36 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "Microsoft und Amazon treten Trumps KI-Pakt bei",
-          "zusammenfassung": "Microsoft und Amazon haben sich dem KI-Abkommen der Trump-Administration angeschlossen. Microsoft-Chef Brad Smith warnte dabei vor einer drastischen Zunahme von Cyberangriffen, mit denen die gesamte Branche zu kämpfen habe.",
-          "bedeutung": "Der Beitritt der größten Cloud- und KI-Konzerne zum Regierungspakt vertieft die Verflechtung zwischen US-Tech-Industrie und der Regierung Trump – mit weitreichenden Folgen für globale KI-Regulierung.",
-          "hintergrund": "Die Trump-Administration hat seit Anfang 2025 gezielt auf freiwillige Industrievereinbarungen statt verbindlicher Regulierung gesetzt, um die globale Führungsrolle der USA im KI-Bereich zu sichern. Kritiker bemängeln, dass solche Abkommen ohne gesetzliche Verbindlichkeit wirkungslos bleiben.\n\nDie Warnung von Microsoft vor eskalierenden Cyberangriffen trifft die Branche zu einem heiklen Moment: Gleichzeitig laufen in mehreren US-Bundesstaaten Klagen gegen KI-Unternehmen, die auf schärfere Haftungsregeln für KI-Schäden abzielen.",
-          "tag": "KI-Regulierung",
-          "emoji": "🤖",
+          "titel": "Bank of England hält Zinsen – Februar-Erhöhung möglich",
+          "zusammenfassung": "Die Bank of England hat ihren Leitzins überraschend bei vier Prozent belassen und damit Markterwartungen einer Erhöhung nicht erfüllt. Analysten halten eine Zinsanhebung im Februar jedoch weiterhin für wahrscheinlich.",
+          "bedeutung": "Die Entscheidung beeinflusst direkt Millionen britischer Haushalte mit variablen Hypotheken und signalisiert zugleich die Unsicherheit der Notenbanken im Umgang mit hartnäckiger Inflation.",
+          "hintergrund": "Viele Ökonomen hatten im Vorfeld mit einem Zinsschritt auf 4,25 Prozent gerechnet, um die weiterhin erhöhte Inflation zu dämpfen. Die knappe Abstimmung im geldpolitischen Ausschuss zeigt, wie gespalten die Einschätzungen innerhalb der Notenbank sind.\n\nFür Verbraucher und Unternehmen bedeutet die Pause zunächst Erleichterung. Doch die Aussicht auf eine baldige Erhöhung hält den Druck auf den Hypotheken- und Kreditmarkt aufrecht.",
+          "tag": "Zinspolitik",
+          "emoji": "🏦",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "Google zahlt Rekordstrafe für KI-Nutzung in Schulen",
-          "zusammenfassung": "Google muss eine Milliarde US-Dollar Strafe zahlen, weil KI-Tools Kindern und Schulen aufgezwungen wurden. Zugleich rudert der Konzern zurück und erlaubt Schulen künftig, seine Suchmaschine zu nutzen, selbst wenn sie KI-Anwendungen verboten haben.",
-          "bedeutung": "Die Rekordstrafe setzt einen Präzedenzfall für den Einsatz kommerzieller KI-Produkte im Bildungsbereich und dürfte weiteren regulatorischen Druck auf Tech-Konzerne auslösen.",
-          "hintergrund": "Der Fall dreht sich um den Vorwurf, Google habe seine KI-Produkte in Bildungseinrichtungen ohne ausreichende Einwilligung eingesetzt und dabei die besonderen Schutzrechte Minderjähriger verletzt. Datenschützer kritisieren seit Jahren die aggressive Marktdurchdringung von Bildungs-Tech-Produkten.\n\nDie Kehrtwende bei der Suchmaschinen-Regelung wird als Reaktion auf massiven Druck von Schulbehörden und Elternverbänden gewertet. Die Einigung folgt einem ähnlichen Muster wie frühere Datenschutzverfahren gegen große Plattformen.",
-          "tag": "Bildung & Technik",
-          "emoji": "🏫",
+          "titel": "USA verbieten chinesische Fahrzeuge bis 2042",
+          "zusammenfassung": "Das US-amerikanische Repräsentantenhaus hat mit breiter Mehrheit für ein Gesetz gestimmt, das den Verkauf chinesischer Fahrzeuge im Inland bis zum Jahr 2042 untersagt. Praktisch sind chinesische Autos durch hohe Zölle ohnehin bereits vom Markt ausgeschlossen.",
+          "bedeutung": "Das Votum unterstreicht den anhaltenden wirtschaftlichen Entkopplungskurs der USA gegenüber China und setzt ein politisches Signal für die globale Automobilindustrie.",
+          "hintergrund": "Trotz seiner weitgehend symbolischen Natur verschärft das Gesetz den regulatorischen Rahmen gegenüber chinesischen Autoherstellern und erschwert künftige Marktzugänge dauerhaft. Hintergrund ist die Sorge, dass chinesische Hersteller wie BYD trotz bestehender Zölle langfristig in den US-Markt eindringen könnten.\n\nDer Schritt passt in das größere Muster des US-chinesischen Handelskonflikts, der sich zunehmend auf strategische Industrien wie Elektromobilität, Halbleiter und Telekommunikation konzentriert.",
+          "tag": "Handelskrieg",
+          "emoji": "🚗",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-2",
-          "titel": "US-Bundesstaaten klagen gegen OpenAI, Google und Anthropic",
-          "zusammenfassung": "Mehrere US-Bundesstaaten haben gemeinsam Klage gegen die führenden KI-Unternehmen OpenAI, Google und Anthropic eingereicht. Sie fordern verbindliche Sicherheitsauflagen und die Haftbarmachung der Firmen für Schäden, die ihre KI-Modelle verursachen.",
-          "bedeutung": "Die koordinierte Sammelklage ist der bislang weitreichendste rechtliche Vorstoß gegen die KI-Branche in den USA und könnte die globale Debatte über KI-Regulierung grundlegend verändern.",
-          "hintergrund": "Die klagenden Bundesstaaten berufen sich auf den Begriff 'ultragefährliche Technologie' und argumentieren, dass die rasante Verbreitung leistungsstarker KI-Systeme ohne ausreichende Kontrollen eine gesellschaftliche Bedrohung darstelle. Die Klagen zielen darauf ab, Lücken in der bisherigen Bundesgesetzgebung zu schließen.\n\nFür die betroffenen Unternehmen kommt die Klage zu einem kritischen Zeitpunkt: Sie befinden sich mitten in einer massiven Expansionsphase, während Investoren und Regulatoren weltweit die Risikobewertung von KI-Systemen intensivieren.",
-          "tag": "KI-Haftung",
-          "emoji": "⚖️",
+          "titel": "US-Handelsminister im Kreuzfeuer wegen Nvidia-Chip-Schmuggel",
+          "zusammenfassung": "US-Handelsminister Howard Lutnick wies im Kongress Forderungen nach seinem Rücktritt zurück und bestritt jede Mitverantwortung für den Schmuggel von Nvidia-Hochleistungschips nach China. Sowohl Demokraten als auch Republikaner warfen ihm vor, die nationale Sicherheit zu gefährden.",
+          "bedeutung": "Der Vorfall verdeutlicht die strukturellen Schwächen in der US-amerikanischen Exportkontrolle bei Halbleitern und befeuert den Streit um die Technologiepolitik gegenüber China.",
+          "hintergrund": "Hochleistungschips von Nvidia gelten als Schlüsseltechnologie für künstliche Intelligenz und militärische Systeme. Ihre illegale Verbringung nach China trotz bestehender Exportverbote hat in Washington erheblichen politischen Schaden angerichtet.\n\nLutnicks öffentlicher Schlagabtausch mit Senatoren beider Parteien zeigt, wie explosiv das Thema Technologieexport geworden ist. Kritiker fordern strengere Kontrollen und personelle Konsequenzen.",
+          "tag": "Halbleiter",
+          "emoji": "🔬",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -89,36 +89,36 @@
       "stories": [
         {
           "id": "boerse-0",
-          "titel": "EZB und Bank of England heben Leitzinsen weiter an",
-          "zusammenfassung": "Die Europäische Zentralbank und die Bank of England erhöhten ihre Leitzinsen um jeweils einen Viertelprozentpunkt auf 2,75 bzw. 4,25 Prozent. Beide Notenbanken folgen damit der US-Notenbank Fed, die zuvor ebenfalls die Zinsen angehoben hatte.",
-          "bedeutung": "Die synchronisierten Zinserhöhungen der großen westlichen Zentralbanken signalisieren, dass der Kampf gegen die Inflation trotz konjunktureller Abschwächungstendenzen noch nicht beendet ist.",
-          "hintergrund": "Sowohl die EZB als auch die Bank of England stehen unter dem Druck, die Inflation weiter zu drosseln, ohne dabei die wirtschaftliche Erholung vollständig abzuwürgen. Marktbeobachter diskutieren seit Wochen über den möglichen Zinsgipfel und wann eine erste Lockerung der Geldpolitik realistisch erscheint.\n\nDie Zinserhöhungen belasten vor allem den europäischen Immobilien- und Anleihenmarkt. An den Aktienmärkten rechnen Analysten kurzfristig mit erhöhter Volatilität, da Anleger die neuen Zinsprojektionen in ihre Bewertungen einpreisen.",
-          "tag": "Zinspolitik",
-          "emoji": "🏦",
+          "titel": "EZB erhöht Zinsen – Inflation bis 2029 über Ziel",
+          "zusammenfassung": "Die Europäische Zentralbank hat ihren Leitzins angehoben und folgt damit der US-Notenbank Fed. Laut neuen EZB-Projektionen wird die Inflation in der Eurozone erst 2029 wieder dauerhaft das Zwei-Prozent-Ziel erreichen.",
+          "bedeutung": "Eine anhaltend restriktive Geldpolitik in Europa und den USA belastet Anleihemärkte und wachstumsabhängige Aktien und zwingt Investoren zu einer Neubewertung langfristiger Portfolios.",
+          "hintergrund": "Die EZB-Entscheidung fiel zeitgleich mit einer überraschenden Zinspause der Bank of England, was die Divergenz innerhalb der westlichen Notenbanken betont. Die EZB-Prognose sieht die durchschnittliche Inflation 2026 und 2027 bei 3,1 Prozent – deutlich über dem angestrebten Zielwert.\n\nFür europäische Staatsanleihen bedeutet dies weiter steigende Renditen, während Aktien exportorientierter Unternehmen unter dem stärkeren Euro leiden könnten. Anleger rechnen mit weiteren Zinsschritten im ersten Quartal 2027.",
+          "tag": "EZB-Zinsen",
+          "emoji": "📈",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
         },
         {
           "id": "boerse-1",
-          "titel": "Chinas Wirtschaft schwächelt: Schlüsselindikatoren enttäuschen",
-          "zusammenfassung": "Chinas wichtigste Wirtschaftsindikatoren für November haben Markterwartungen verfehlt. Besonders der anhaltende Investitionsrückgang bereitet Ökonomen Sorgen über die Wachstumsdynamik der zweitgrößten Volkswirtschaft der Welt.",
-          "bedeutung": "Schwache chinesische Wirtschaftsdaten belasten globale Rohstoffmärkte und exportabhängige Volkswirtschaften wie Deutschland, da China als weltgrößter Importeur von Rohstoffen und Industriegütern gilt.",
-          "hintergrund": "Die chinesische Wirtschaft leidet weiterhin unter den Nachwirkungen der Immobilienkrise, gedämpfter Binnennachfrage und rückläufigem Verbrauchervertrauen. Staatliche Konjunkturpakete konnten bislang keinen nachhaltigen Aufschwung bewirken.\n\nInternationale Investoren beobachten die Entwicklung genau, da schwache chinesische Daten typischerweise auf globale Lieferketten und Schwellenländer ausstrahlen. Rohstoffpreise, insbesondere für Kupfer und Eisenerz, gerieten nach den Veröffentlichungen unter Druck.",
-          "tag": "China-Konjunktur",
-          "emoji": "📉",
+          "titel": "Japans Kerninflation auf Jahreshoch – BOJ-Entscheid erwartet",
+          "zusammenfassung": "Die japanische Kerninflation ist auf den höchsten Stand seit einem Jahr gestiegen und schürt Spekulationen über eine baldige Zinserhöhung der Bank of Japan. Die Headline-Inflation kletterte auf 2,5 Prozent, während die Kerngröße ohne Energie und Lebensmittel bei 2,2 Prozent verharrte.",
+          "bedeutung": "Eine Zinserhöhung der Bank of Japan hätte globale Auswirkungen, da billiges japanisches Kapital seit Jahren internationale Finanzmärkte stützt.",
+          "hintergrund": "Japan hat jahrzehntelang eine Niedrigzinspolitik verfolgt, die weltweit als Quelle günstiger Finanzierung gilt – bekannt als der sogenannte Yen-Carry-Trade. Steigt der japanische Leitzins, droht eine Rückabwicklung dieser Positionen mit potenziell destabilisierender Wirkung auf globale Aktienmärkte.\n\nDie BOJ-Sitzung wird von Investoren weltweit genau beobachtet. Bereits kleine Signale einer Straffung können erhebliche Kapitalströme auslösen.",
+          "tag": "BOJ-Inflation",
+          "emoji": "🇯🇵",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
         },
         {
           "id": "boerse-2",
-          "titel": "Bankensektor rutscht nach zwölf Verlusttagen in Bärenmarkt",
-          "zusammenfassung": "Zwei große Bank-ETFs verzeichneten zwölf aufeinanderfolgende Verlustsitzungen und sind damit offiziell in einen Bärenmarkt abgerutscht. Anleger reagieren auf eine flacher werdende Zinskurve und zunehmende Cybersicherheitsrisiken.",
-          "bedeutung": "Ein Bärenmarkt im Bankensektor ist ein frühes Warnsignal für breitere Finanzstabilität, da Banken als Puls der Realwirtschaft gelten und ihre Schwäche Kreditvergabe und Investitionsklima beeinflussen kann.",
-          "hintergrund": "Die Verflachung der Zinskurve – also die sinkende Differenz zwischen kurz- und langfristigen Zinsen – drückt die Margen der Banken, da ihr klassisches Geschäftsmodell auf einem positiven Zinsgefälle basiert. Zinserhöhungen am kurzen Ende helfen dabei weniger, als oft angenommen.\n\nZusätzlich wächst die Besorgnis über die Anfälligkeit des Finanzsektors gegenüber Cyberangriffen, die laut Microsoft-Chef Brad Smith rapide zunehmen. Regulatoren in den USA und Europa haben die Anforderungen an die IT-Sicherheit von Finanzinstituten zuletzt deutlich verschärft.",
-          "tag": "Bankensektor",
-          "emoji": "🐻",
+          "titel": "Fed-Banker warnt: KI befeuert gefährliche Inflation",
+          "zusammenfassung": "Aurel Goolsbee von der Chicago Fed hat vor inflationären Risiken durch den massiven Einsatz künstlicher Intelligenz gewarnt. Gleichzeitig signalisierte er, dass preistreibende Effekte von Energie und Zöllen allmählich nachlassen.",
+          "bedeutung": "Wenn KI-bedingte Produktivitäts- und Nachfrageschübe die Inflation neu anfachen, könnten Zinssenkungserwartungen für 2027 deutlich zurückgeschraubt werden.",
+          "hintergrund": "Die Debatte über die inflationären oder deflationären Auswirkungen von KI auf die Wirtschaft ist unter Notenbankökonomen noch nicht entschieden. Während manche erwarten, dass KI durch Produktivitätssteigerungen die Preise drückt, sieht Goolsbee kurzfristig Risiken durch eine angeheizte Nachfrage.\n\nSeine Äußerungen kommen zu einem Zeitpunkt, an dem die Fed bereits mehrere Zinserhöhungen hinter sich hat und Märkte sehnsüchtig auf eine Lockerungspause warten. Zusätzliche Inflationsrisiken könnten diese Hoffnungen zunichtemachen.",
+          "tag": "KI & Inflation",
+          "emoji": "🤖",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
         }
       ]
     }
