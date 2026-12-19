@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T02:29:44.438536+00:00",
-  "datum": "Freitag, 18. Dezember 2026",
+  "generated_at": "2026-12-19T02:19:23.594803+00:00",
+  "datum": "Samstag, 19. Dezember 2026",
   "ressorts": [
     {
       "id": "politik",
@@ -9,36 +9,36 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "Kongress zwingt Trump: Epstein-Akten werden Gesetz",
-          "zusammenfassung": "Der US-Kongress hat ein Veto von Präsident Trump überstimmt und damit ein Gesetz zur Offenlegung der Epstein-Akten in Kraft gesetzt. Trump hatte das Gesetz zuvor mit dem Argument abgelehnt, es gefährde die Privatsphäre von Opfern.",
-          "bedeutung": "Die seltene Niederlage des Präsidenten im Kongress zeigt, dass parteiübergreifende Mehrheiten Transparenz in einem der meistdiskutierten Missbrauchsskandale der USA durchsetzen können.",
-          "hintergrund": "Der Fall Jeffrey Epstein beschäftigt die amerikanische Öffentlichkeit seit Jahren. Der verurteilte Sexualstraftäter starb 2019 in Haft, und zahlreiche Dokumente über sein Netzwerk blieben bislang unter Verschluss.\n\nMit der Überstimmung des Vetos setzt der Kongress ein klares Signal: Selbst ein amtierender Präsident kann die Freigabe politisch brisanter Akten nicht dauerhaft blockieren. Kritiker hatten Trumps Veto als Versuch gewertet, Verbündete zu schützen.",
-          "tag": "Transparenz",
-          "emoji": "⚖️",
+          "titel": "Ukraine trifft russische Brücke auf Krim",
+          "zusammenfassung": "Ukrainische Streitkräfte haben nach russischen Angaben eine strategisch wichtige Brücke auf der Krim angegriffen. Der Zugverkehr wurde vorübergehend eingestellt, das genaue Ausmaß der Schäden blieb zunächst unklar.",
+          "bedeutung": "Der Angriff auf die Verbindungsachse zur annektierten Halbinsel zeigt, wie tief Kiew mittlerweile russische Nachschubwege bedrohen kann.",
+          "hintergrund": "Die Krim-Brücken zählen zu den neuralgischen Verbindungen für die russische Versorgung der besetzten Gebiete im Süden der Ukraine. Schon frühere Treffer hatten erhebliche logistische Folgen und galten als symbolisch bedeutsame Schläge gegen die russische Kontrolle über die Halbinsel.\n\nDer jüngste Angriff reiht sich in eine Serie ukrainischer Fernwaffeneinsätze ein, mit denen Kiew versucht, den russischen Nachschub zu stören und die Verteidigungslinie im Süden zu schwächen. Russland sprach von einem gezielten Treffer auf die Bahninfrastruktur, bestätigte aber keine dauerhaften Schäden.",
+          "tag": "Ukraine-Krieg",
+          "emoji": "🌉",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-1",
-          "titel": "Zelensky wirft Trump vor, Russland zu begünstigen",
-          "zusammenfassung": "Der ukrainische Präsident Wolodymyr Zelensky hat Aussagen von Donald Trump scharf zurückgewiesen, wonach die Ukraine keinen Frieden wolle. Trump hatte diese Einschätzung beim G20-Gipfel in Miami geäußert.",
-          "bedeutung": "Der öffentliche Konflikt zwischen Kiew und Washington gefährdet die westliche Einheit und könnte die Verhandlungsposition der Ukraine gegenüber Russland erheblich schwächen.",
-          "hintergrund": "Beim G20-Gipfel in Miami hatte Trump erklärt, die Ukraine blockiere eine Friedenslösung – eine Darstellung, die Zelensky als Wiedergabe russischer Propaganda bezeichnete. Für Kiew ist die Unterstützung durch die USA unverzichtbar, sowohl militärisch als auch diplomatisch.\n\nDie Spannungen zwischen Trump und Zelensky haben sich seit Trumps Rückkehr ins Weiße Haus wiederholt zugespitzt. Beobachter warnen, dass eine zunehmende Entfremdung zwischen Washington und Kiew Moskau in die Hände spielen könnte.",
-          "tag": "Ukraine-Krieg",
-          "emoji": "🕊️",
+          "titel": "Zwölf Bundesländer prüfen AfD-Verbotsverfahren",
+          "zusammenfassung": "Eine deutliche Mehrheit der deutschen Bundesländer hat sich dafür ausgesprochen, eine unabhängige Kommission einzusetzen, die die verfassungsrechtliche Zulässigkeit eines AfD-Verbots untersuchen soll. Damit wächst der politische Druck auf die Bundesregierung, das Thema formal anzugehen.",
+          "bedeutung": "Ein mögliches Verbotsverfahren gegen die zweitstärkste Partei im Bundestag wäre das folgenreichste verfassungsrechtliche Ereignis in der deutschen Nachkriegsgeschichte.",
+          "hintergrund": "Das Bundesverfassungsgericht hat bislang erst zweimal eine Partei verboten – zuletzt die SRP 1952 und die KPD 1956. Ein Verfahren gegen die AfD wäre juristisch hoch komplex, da die Partei eine breite Wählerschaft repräsentiert und parlamentarisch aktiv ist.\n\nVoraussetzung für ein Verbot ist der Nachweis, dass die Partei aktiv darauf hinarbeitet, die freiheitlich-demokratische Grundordnung zu beseitigen. Der Verfassungsschutz stuft Teile der AfD bereits als gesichert extremistisch ein, was als wichtige Grundlage für ein mögliches Verfahren gilt.",
+          "tag": "AfD-Verbot",
+          "emoji": "⚖️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-2",
-          "titel": "Gaza-Übergangspolitik: Neue Polizeitruppe in Ägypten ausgebildet",
-          "zusammenfassung": "Das sogenannte Board of Peace und Kairo haben ein Abkommen unterzeichnet, das die Ausbildung einer zivilen Polizeitruppe für den Gazastreifen in Ägypten vorsieht. Die neue Kraft soll die Grundlage für eine Nachfolgeverwaltung nach der Hamas-Herrschaft bilden.",
-          "bedeutung": "Das Abkommen ist ein konkreter Schritt in Richtung einer politischen Nachkriegsordnung für Gaza und könnte die internationale Diplomatie rund um den Konflikt neu beleben.",
-          "hintergrund": "Seit dem Ausbruch des Gaza-Krieges im Oktober 2023 ist die Frage, wer nach einem möglichen Ende der Hamas-Herrschaft die Kontrolle übernimmt, international hoch umstritten. Pläne für eine zivile Übergangsverwaltung gelten als Voraussetzung für nachhaltige Stabilität.\n\nDie Ausbildung einer neuen Polizeitruppe in Ägypten deutet darauf hin, dass hinter den Kulissen konkrete Vorbereitungen für eine Machtübergabe laufen. Ob und wann eine solche Transition gelingt, hängt jedoch von zahlreichen politischen und militärischen Faktoren ab.",
-          "tag": "Gaza-Nachkrieg",
-          "emoji": "🕌",
+          "titel": "UN verlängern UNIFIL-Mandat im Libanon schrittweise",
+          "zusammenfassung": "Der UN-Sicherheitsrat hat mit einer Resolution beschlossen, den Rückzug der UNIFIL-Friedenstruppen aus dem Libanon gestaffelt über das nächste Jahr zu gestalten. Die Mission darf dabei weiterhin bestimmte Aufgaben wahrnehmen, auch wenn ihr eigentliches Mandat ausläuft.",
+          "bedeutung": "Die Entscheidung beeinflusst die Stabilisierung der südlibanesischen Grenzregion in einer ohnehin fragilen Nachkriegsphase nach dem Konflikt zwischen Israel und der Hisbollah.",
+          "hintergrund": "UNIFIL ist seit Jahrzehnten im Südlibanon stationiert und soll die Umsetzung der UN-Resolution 1701 überwachen, die einen Waffenstillstand zwischen Israel und der Hisbollah verankert. Zuletzt hatte die Mission angesichts erneuter Spannungen erheblich an Handlungsspielraum verloren.\n\nDer gestaffelte Rückzug soll verhindern, dass ein abrupter Abzug ein Sicherheitsvakuum hinterlässt. Kritiker warnen, dass ohne robuste internationale Präsenz die Gefahr einer Rückkehr zu bewaffneten Auseinandersetzungen steigt.",
+          "tag": "Nahost-Sicherheit",
+          "emoji": "🇺🇳",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -49,36 +49,36 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "Bank of England hält Zinsen – Februar-Erhöhung möglich",
-          "zusammenfassung": "Die Bank of England hat ihren Leitzins überraschend bei vier Prozent belassen und damit Markterwartungen einer Erhöhung nicht erfüllt. Analysten halten eine Zinsanhebung im Februar jedoch weiterhin für wahrscheinlich.",
-          "bedeutung": "Die Entscheidung beeinflusst direkt Millionen britischer Haushalte mit variablen Hypotheken und signalisiert zugleich die Unsicherheit der Notenbanken im Umgang mit hartnäckiger Inflation.",
-          "hintergrund": "Viele Ökonomen hatten im Vorfeld mit einem Zinsschritt auf 4,25 Prozent gerechnet, um die weiterhin erhöhte Inflation zu dämpfen. Die knappe Abstimmung im geldpolitischen Ausschuss zeigt, wie gespalten die Einschätzungen innerhalb der Notenbank sind.\n\nFür Verbraucher und Unternehmen bedeutet die Pause zunächst Erleichterung. Doch die Aussicht auf eine baldige Erhöhung hält den Druck auf den Hypotheken- und Kreditmarkt aufrecht.",
-          "tag": "Zinspolitik",
+          "titel": "Japan erhöht Zinsen – meiste Anhebungen seit 1989",
+          "zusammenfassung": "Die japanische Notenbank hat ihren Leitzins erneut angehoben und beendet damit ein Jahr mit der dichtesten Folge von Zinserhöhungen seit fast 35 Jahren. Es handelt sich um die dritte Anhebung im laufenden Jahr im Kampf gegen hartnäckige Inflation.",
+          "bedeutung": "Japans geldpolitische Wende nach Jahrzehnten ultralocker Zinsen hat globale Ausstrahlungseffekte auf Währungen, Anleihen und internationale Kapitalflüsse.",
+          "hintergrund": "Die Bank of Japan hatte über viele Jahre an einer Nullzinspolitik festgehalten und war damit weltweit eine Ausnahme. Der schrittweise Ausstieg aus dieser Politik begann 2024 und beschleunigt sich nun spürbar, da die Inflation in Japan strukturell über dem Zielwert verharrt.\n\nDie Zinsanhebungen verteuern den Yen als Finanzierungswährung und könnten sogenannte Carry Trades – bei denen Anleger günstige Yen-Kredite aufnehmen, um in höher verzinste Anlagen zu investieren – zunehmend unattraktiv machen. Das hätte Rückwirkungen auf globale Finanzmärkte.",
+          "tag": "Geldpolitik",
           "emoji": "🏦",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "USA verbieten chinesische Fahrzeuge bis 2042",
-          "zusammenfassung": "Das US-amerikanische Repräsentantenhaus hat mit breiter Mehrheit für ein Gesetz gestimmt, das den Verkauf chinesischer Fahrzeuge im Inland bis zum Jahr 2042 untersagt. Praktisch sind chinesische Autos durch hohe Zölle ohnehin bereits vom Markt ausgeschlossen.",
-          "bedeutung": "Das Votum unterstreicht den anhaltenden wirtschaftlichen Entkopplungskurs der USA gegenüber China und setzt ein politisches Signal für die globale Automobilindustrie.",
-          "hintergrund": "Trotz seiner weitgehend symbolischen Natur verschärft das Gesetz den regulatorischen Rahmen gegenüber chinesischen Autoherstellern und erschwert künftige Marktzugänge dauerhaft. Hintergrund ist die Sorge, dass chinesische Hersteller wie BYD trotz bestehender Zölle langfristig in den US-Markt eindringen könnten.\n\nDer Schritt passt in das größere Muster des US-chinesischen Handelskonflikts, der sich zunehmend auf strategische Industrien wie Elektromobilität, Halbleiter und Telekommunikation konzentriert.",
-          "tag": "Handelskrieg",
-          "emoji": "🚗",
+          "titel": "Krypto-Diebstähle überschreiten neun Milliarden Dollar",
+          "zusammenfassung": "Kriminelle haben im laufenden Jahr Kryptowährungen im Gesamtwert von mehr als neun Milliarden US-Dollar gestohlen – ein neuer Höchstwert. Ein einzelner Raubzug auf die Binance-Börse in Höhe von 6,3 Milliarden Dollar macht den Großteil aus.",
+          "bedeutung": "Die Dimension des Binance-Hacks und der Gesamtschaden unterstreichen, wie anfällig der globale Kryptomarkt trotz wachsender institutioneller Beteiligung weiterhin ist.",
+          "hintergrund": "Kriminelle Hacker haben ihre Methoden in den vergangenen Jahren zunehmend professionalisiert, oft mit Unterstützung staatlich geförderter Gruppen. Nordkoreanische Akteure stehen laut Forschern regelmäßig hinter den spektakulärsten Angriffen auf Kryptoplattformen.\n\nDer Binance-Angriff gilt als der größte Einzeldiebstahl in der Geschichte dezentraler Finanzsysteme. Er hat erneut Forderungen nach verbindlichen Sicherheitsstandards und einer stärkeren regulatorischen Aufsicht über Kryptobörsen weltweit laut werden lassen.",
+          "tag": "Krypto-Kriminalität",
+          "emoji": "💸",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-2",
-          "titel": "US-Handelsminister im Kreuzfeuer wegen Nvidia-Chip-Schmuggel",
-          "zusammenfassung": "US-Handelsminister Howard Lutnick wies im Kongress Forderungen nach seinem Rücktritt zurück und bestritt jede Mitverantwortung für den Schmuggel von Nvidia-Hochleistungschips nach China. Sowohl Demokraten als auch Republikaner warfen ihm vor, die nationale Sicherheit zu gefährden.",
-          "bedeutung": "Der Vorfall verdeutlicht die strukturellen Schwächen in der US-amerikanischen Exportkontrolle bei Halbleitern und befeuert den Streit um die Technologiepolitik gegenüber China.",
-          "hintergrund": "Hochleistungschips von Nvidia gelten als Schlüsseltechnologie für künstliche Intelligenz und militärische Systeme. Ihre illegale Verbringung nach China trotz bestehender Exportverbote hat in Washington erheblichen politischen Schaden angerichtet.\n\nLutnicks öffentlicher Schlagabtausch mit Senatoren beider Parteien zeigt, wie explosiv das Thema Technologieexport geworden ist. Kritiker fordern strengere Kontrollen und personelle Konsequenzen.",
-          "tag": "Halbleiter",
-          "emoji": "🔬",
+          "titel": "Elizabeth Holmes kämpft erneut um Freispruch",
+          "zusammenfassung": "Anwälte der verurteilten Theranos-Gründerin Elizabeth Holmes behaupten, Staatsanwälte hätten entlastendes Beweismaterial zurückgehalten, das für ihre Verteidigung ausschlaggebend gewesen wäre. Sie streben damit die Aufhebung des Schuldspruchs an.",
+          "bedeutung": "Der Fall steht exemplarisch für die Haftbarkeit von Start-up-Gründern und das Vertrauen der Öffentlichkeit in technologische Innovationsversprechen.",
+          "hintergrund": "Holmes wurde 2022 wegen Betrugs an Investoren verurteilt, nachdem sich herausgestellt hatte, dass ihr Bluttest-Unternehmen Theranos über Jahre nie funktionierende Technologie als revolutionäre Medizintechnik vermarktet hatte. Sie erhielt eine mehrjährige Haftstrafe.\n\nDer neue Vorstoß ihrer Verteidigung ist juristisch eine sogenannte Brady-Rüge – der Vorwurf, dass Exkulpationsmaterial pflichtwidrig nicht offengelegt wurde. Solche Anträge haben selten Erfolg, könnten bei Erfolg jedoch zu einem neuen Verfahren führen.",
+          "tag": "Wirtschaftskriminalität",
+          "emoji": "🩺",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -89,36 +89,36 @@
       "stories": [
         {
           "id": "boerse-0",
-          "titel": "EZB erhöht Zinsen – Inflation bis 2029 über Ziel",
-          "zusammenfassung": "Die Europäische Zentralbank hat ihren Leitzins angehoben und folgt damit der US-Notenbank Fed. Laut neuen EZB-Projektionen wird die Inflation in der Eurozone erst 2029 wieder dauerhaft das Zwei-Prozent-Ziel erreichen.",
-          "bedeutung": "Eine anhaltend restriktive Geldpolitik in Europa und den USA belastet Anleihemärkte und wachstumsabhängige Aktien und zwingt Investoren zu einer Neubewertung langfristiger Portfolios.",
-          "hintergrund": "Die EZB-Entscheidung fiel zeitgleich mit einer überraschenden Zinspause der Bank of England, was die Divergenz innerhalb der westlichen Notenbanken betont. Die EZB-Prognose sieht die durchschnittliche Inflation 2026 und 2027 bei 3,1 Prozent – deutlich über dem angestrebten Zielwert.\n\nFür europäische Staatsanleihen bedeutet dies weiter steigende Renditen, während Aktien exportorientierter Unternehmen unter dem stärkeren Euro leiden könnten. Anleger rechnen mit weiteren Zinsschritten im ersten Quartal 2027.",
-          "tag": "EZB-Zinsen",
+          "titel": "Japan hebt Zinsen auf 31-Jahres-Hoch an",
+          "zusammenfassung": "Die japanische Notenbank hat ihren Leitzins auf den höchsten Stand seit 1995 angehoben, nachdem die Kerninflation den stärksten Jahreswert seit zwölf Monaten erreichte. Die Gesamtinflation stieg auf 2,5 Prozent, die sogenannte Kern-Kern-Inflationsrate verharrte stabil bei 2,2 Prozent.",
+          "bedeutung": "Der historische Zinsschritt Japans sendet ein klares Signal an die globalen Anleihemärkte und setzt den Yen-Carry-Trade erneut unter Druck.",
+          "hintergrund": "Für Märkte und Investoren weltweit ist Japans Zinspfad von besonderer Bedeutung, weil der Yen als billige Finanzierungswährung in internationalen Portfolios tief verwurzelt ist. Steigende japanische Zinsen zwingen Anleger, diese Positionen aufzulösen, was Kapitalabflüsse in anderen Märkten auslösen kann.\n\nAn den Tokioter Börsen reagierten Bankaktien mit Kursgewinnen, während zinssensitive Wachstumstitel nachgaben. Der Yen wertete nach der Entscheidung spürbar auf.",
+          "tag": "Zinswende Japan",
           "emoji": "📈",
-          "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
-        },
-        {
-          "id": "boerse-1",
-          "titel": "Japans Kerninflation auf Jahreshoch – BOJ-Entscheid erwartet",
-          "zusammenfassung": "Die japanische Kerninflation ist auf den höchsten Stand seit einem Jahr gestiegen und schürt Spekulationen über eine baldige Zinserhöhung der Bank of Japan. Die Headline-Inflation kletterte auf 2,5 Prozent, während die Kerngröße ohne Energie und Lebensmittel bei 2,2 Prozent verharrte.",
-          "bedeutung": "Eine Zinserhöhung der Bank of Japan hätte globale Auswirkungen, da billiges japanisches Kapital seit Jahren internationale Finanzmärkte stützt.",
-          "hintergrund": "Japan hat jahrzehntelang eine Niedrigzinspolitik verfolgt, die weltweit als Quelle günstiger Finanzierung gilt – bekannt als der sogenannte Yen-Carry-Trade. Steigt der japanische Leitzins, droht eine Rückabwicklung dieser Positionen mit potenziell destabilisierender Wirkung auf globale Aktienmärkte.\n\nDie BOJ-Sitzung wird von Investoren weltweit genau beobachtet. Bereits kleine Signale einer Straffung können erhebliche Kapitalströme auslösen.",
-          "tag": "BOJ-Inflation",
-          "emoji": "🇯🇵",
           "quelle": "CNBC",
           "quelle_url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
         },
         {
+          "id": "boerse-1",
+          "titel": "EZB erhöht Zinsen – UK-Notenbank überrascht mit Pause",
+          "zusammenfassung": "Die Europäische Zentralbank hat ihren Leitzins angehoben und folgt damit der US-Notenbank Fed, während die Bank of England in einer knappen Abstimmung überraschend eine Zinspause einlegte. EZB-Prognosen sehen die Inflation erst 2029 wieder dauerhaft auf dem Zwei-Prozent-Ziel.",
+          "bedeutung": "Die divergierenden Entscheidungen der drei großen Notenbanken verstärken Währungsschwankungen und erschweren eine koordinierte globale Inflationsbekämpfung.",
+          "hintergrund": "Die EZB begründete ihre Entscheidung mit anhaltend erhöhten Inflationswerten in der Eurozone und einer robusten Kerninflation im Dienstleistungssektor. Die neue Projektion, die das Inflationsziel erst für 2029 erreicht sieht, signalisiert einen langen Zinserhöhungszyklus.\n\nDie britische Entscheidung zur Pause kam für viele Marktteilnehmer unerwartet und löste Spekulationen über eine wirtschaftliche Abschwächung in Großbritannien aus. Analysten schließen eine Erhöhung im Februar jedoch nicht aus.",
+          "tag": "Notenbanken",
+          "emoji": "🏛️",
+          "quelle": "CNBC",
+          "quelle_url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+        },
+        {
           "id": "boerse-2",
-          "titel": "Fed-Banker warnt: KI befeuert gefährliche Inflation",
-          "zusammenfassung": "Aurel Goolsbee von der Chicago Fed hat vor inflationären Risiken durch den massiven Einsatz künstlicher Intelligenz gewarnt. Gleichzeitig signalisierte er, dass preistreibende Effekte von Energie und Zöllen allmählich nachlassen.",
-          "bedeutung": "Wenn KI-bedingte Produktivitäts- und Nachfrageschübe die Inflation neu anfachen, könnten Zinssenkungserwartungen für 2027 deutlich zurückgeschraubt werden.",
-          "hintergrund": "Die Debatte über die inflationären oder deflationären Auswirkungen von KI auf die Wirtschaft ist unter Notenbankökonomen noch nicht entschieden. Während manche erwarten, dass KI durch Produktivitätssteigerungen die Preise drückt, sieht Goolsbee kurzfristig Risiken durch eine angeheizte Nachfrage.\n\nSeine Äußerungen kommen zu einem Zeitpunkt, an dem die Fed bereits mehrere Zinserhöhungen hinter sich hat und Märkte sehnsüchtig auf eine Lockerungspause warten. Zusätzliche Inflationsrisiken könnten diese Hoffnungen zunichtemachen.",
+          "titel": "New Yorker Fed-Chef: KI treibt Inflation nach oben",
+          "zusammenfassung": "New York Fed-Präsident John Williams warnte, dass die rasant wachsende Nachfrage durch Künstliche Intelligenz inflationäre Effekte entfalte, die möglicherweise dauerhaft höhere Leitzinsen erfordern. KI erzeuge Kaufkraft im System, die über klassische Nachfragemodelle hinausgehe.",
+          "bedeutung": "Wenn führende Notenbanker KI strukturell als Inflationstreiber einordnen, verändert das die Erwartungen für den gesamten Zinsausblick in den USA und darüber hinaus.",
+          "hintergrund": "Bislang wurde Künstliche Intelligenz vor allem als Produktivitätsbeschleuniger und damit als potenziell inflationsdämpfend betrachtet. Williams' Einschätzung dreht diese Perspektive um: Massive Investitionen in Rechenzentren, Energie und Fachkräfte heizten die Preise in wichtigen Sektoren bereits spürbar an.\n\nAuch der Chicagoer Fed-Präsident Austan Goolsbee hatte zuletzt ähnliche Bedenken geäußert, wenngleich er gleichzeitig auf nachlassenden Preisdruck durch Energiekosten und Zölle hinwies. Die Debatte innerhalb der Fed über den richtigen Zinspfad für 2027 dürfte sich damit weiter verschärfen.",
           "tag": "KI & Inflation",
           "emoji": "🤖",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
         }
       ]
     }
