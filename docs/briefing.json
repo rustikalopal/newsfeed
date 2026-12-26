@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T03:13:43.044001+00:00",
-  "datum": "Freitag, 25. Dezember 2026",
+  "generated_at": "2026-12-26T03:08:27.440062+00:00",
+  "datum": "Samstag, 26. Dezember 2026",
   "ressorts": [
     {
       "id": "politik",
@@ -9,36 +9,36 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "Ukraine-Waffenruhe hält – Verlängerung gefordert",
-          "zusammenfassung": "Der vereinbarte Waffenstillstand zwischen Russland und der Ukraine hält nach Angaben beider Seiten weitgehend. Kyjiw und seine Verbündeten drängen auf eine Verlängerung der Feuerpause über die Feiertage hinaus.",
-          "bedeutung": "Ein anhaltender Waffenstillstand könnte einen ersten diplomatischen Öffnungsspalt in einem der verheerendsten Konflikte der jüngsten Geschichte schaffen.",
-          "hintergrund": "Präsident Selenskyj beschrieb die Lage an den meisten Frontabschnitten als ruhig, Moskau räumte lediglich geringfügige Verstöße ein, die militärisch nicht ins Gewicht fielen. Die Atmosphäre ist angespannt, aber stabil – ein Zustand, der seit Kriegsbeginn selten war.\n\nDie Ukraine und ihre westlichen Partner nutzen den Moment, um auf eine förmliche Verlängerung zu drängen. Beobachter warnen jedoch, dass kurzfristige Feuerpausen ohne politischen Rahmen historisch selten zu dauerhaften Lösungen führen.",
-          "tag": "Waffenruhe",
-          "emoji": "🕊️",
+          "titel": "Russland greift Kiew nach Weihnachtsangriffspause erneut an",
+          "zusammenfassung": "Unmittelbar nach dem Auslaufen einer kurzen Waffenruhe zu Weihnachten hat Russland Kiew mit Raketen beschossen. Bürgermeister Klitschko rief die Bevölkerung auf, sofort Schutzräume aufzusuchen.",
+          "bedeutung": "Der Angriff zeigt, dass die russische Führung selbst humanitäre Pausen nur als taktische Geste betrachtet und keinen ernsthaften Verhandlungswillen signalisiert.",
+          "hintergrund": "Russland hatte rund um das orthodoxe Weihnachtsfest eine begrenzte Feuerpause angekündigt, die international mit Skepsis aufgenommen worden war. Schon in der Vergangenheit waren ähnliche Ankündigungen kaum eingehalten worden.\n\nDie erneuten Einschläge in der ukrainischen Hauptstadt erhöhen den Druck auf westliche Verbündete, weitere Luftabwehrsysteme zu liefern. Gleichzeitig belastet der Angriff laufende diplomatische Sondierungsgespräche erheblich.",
+          "tag": "Ukraine-Krieg",
+          "emoji": "🚀",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-1",
-          "titel": "Selbstmordanschlag auf Beerdigung in Pakistan tötet 19",
-          "zusammenfassung": "Bei einem Selbstmordanschlag auf eine Beerdigung in der nordwestpakistanischen Provinz Khyber Pakhtunkhwa kamen mindestens 19 Menschen ums Leben. Die Opferzahl könnte nach Angaben lokaler Medien noch weiter steigen.",
-          "bedeutung": "Der Anschlag unterstreicht die anhaltende Bedrohungslage durch islamistischen Terror in einer der instabilsten Regionen Südasiens.",
-          "hintergrund": "Khyber Pakhtunkhwa grenzt an Afghanistan und ist seit Jahren ein Brennpunkt militanter Gewalt. Bewaffnete Gruppen, darunter Ableger der pakistanischen Taliban, verüben regelmäßig Anschläge auf Zivilisten und Sicherheitskräfte.\n\nDie gezielte Attacke auf eine Trauerversammlung zeigt ein bekanntes taktisches Muster: Menschenansammlungen werden bewusst ausgewählt, um maximale Opferzahlen zu erzielen und soziale Angst zu verbreiten. Internationale Beobachter fordern verstärkte Unterstützung für die zivile Sicherheitsinfrastruktur der Region.",
-          "tag": "Terroranschlag",
-          "emoji": "💣",
+          "titel": "China warnt vor globalem Chaos durch US-Chipgesetz",
+          "zusammenfassung": "Peking hat scharfe Kritik an neuen amerikanischen Exportbeschränkungen für Halbleiter geäußert und vor wirtschaftlichem Chaos weltweit gewarnt. Selbst Trump räumte ein, das Gesetz könne einen massiven Handelskrieg auslösen.",
+          "bedeutung": "Ein eskalierender Technologiekonflikt zwischen den beiden größten Volkswirtschaften der Welt hätte weitreichende Folgen für globale Lieferketten und die internationale Konjunktur.",
+          "hintergrund": "Die USA versuchen seit Jahren, China den Zugang zu modernsten Chip-Technologien zu erschweren, um militärische und wirtschaftliche Vorteile zu sichern. Die jüngsten Verschärfungen gehen deutlich über frühere Maßnahmen hinaus und betreffen auch Verbündete, die mit US-Technologie handeln.\n\nChina hat Gegensanktionen angedroht und exportiert seinerseits strategische Rohstoffe, die für die westliche Halbleiterindustrie unentbehrlich sind. Analysten sehen in der Eskalation ein ernstes Risiko für die ohnehin fragile Weltwirtschaft.",
+          "tag": "Handelskrieg",
+          "emoji": "⚡",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-2",
-          "titel": "Kanada warnt vor Cyberangriff – Bargeldnachfrage steigt",
-          "zusammenfassung": "Die kanadische Regierung hat Bürgerinnen und Bürger dazu aufgerufen, einen Bargeldvorrat anzulegen, falls ein Cyberangriff den digitalen Zahlungsverkehr lahmlegt. In der Folge kam es an mehreren Bankautomaten zu Versorgungsengpässen.",
-          "bedeutung": "Die Warnung verdeutlicht, wie verwundbar moderne Volkswirtschaften durch Angriffe auf digitale Infrastrukturen geworden sind – ein Problem mit globaler Dimension.",
-          "hintergrund": "Ottawa reagierte mit dem Aufruf auf konkrete Hinweise auf mögliche feindliche Cyberoperationen gegen kritische Finanzinfrastruktur. Die Empfehlung, Bargeld vorzuhalten, löste bei Teilen der Bevölkerung Besorgnis und unmittelbare Hamsterkäufe an Geldautomaten aus.\n\nDer Vorfall reiht sich ein in eine wachsende Zahl staatlicher Warnungen westlicher Regierungen vor hybriden Angriffen auf Versorgungsnetze und Finanzsysteme. Experten sehen darin ein Zeichen, dass die Schwelle zu einem ernsthaften Cyberkonflikt zwischen Großmächten gesunken ist.",
-          "tag": "Cybersicherheit",
-          "emoji": "🔐",
+          "titel": "Überschwemmungen in Kinshasa fordern mindestens 115 Todesopfer",
+          "zusammenfassung": "Schwere Fluten haben in der kongolesischen Hauptstadt Kinshasa innerhalb weniger Tage mindestens 115 Menschen das Leben gekostet. Neben Ertrinkenden gab es auch Opfer durch Stromschläge und einstürzende Gebäude.",
+          "bedeutung": "Die Katastrophe verdeutlicht die extreme Verwundbarkeit dicht besiedelter afrikanischer Städte gegenüber klimabedingten Extremwetterereignissen.",
+          "hintergrund": "Kinshasa gehört zu den bevölkerungsreichsten Städten Afrikas und leidet unter maroder Infrastruktur sowie unzureichenden Entwässerungssystemen. Starkregen führt dort regelmäßig zu Überflutungen, doch das Ausmaß der aktuellen Katastrophe ist außergewöhnlich.\n\nHilfsorganisationen warnen, dass Tausende Bewohner obdachlos geworden sind und die medizinische Versorgung der Verletzten kaum gesichert werden kann. Internationale Nothilfe wurde angefordert.",
+          "tag": "Naturkatastrophe",
+          "emoji": "🌊",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -49,34 +49,34 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "US-Chipexportkontrollen gegen China kaum durchsetzbar",
-          "zusammenfassung": "Fachleute warnen, dass die neuen amerikanischen Exportbeschränkungen für Halbleiter nach China an Schlupflöchern und Zollkontrollproblemen scheitern dürften. Die Wirksamkeit der Maßnahmen wird grundlegend in Frage gestellt.",
-          "bedeutung": "Wenn die Kontrollen nicht greifen, bleibt der zentrale westliche Hebel im Technologiestreit mit China stumpf – mit Folgen für die globale Chip-Industrie und die geopolitische Machtbalance.",
-          "hintergrund": "Washington hatte die Exportkontrollen als strategisches Mittel eingeführt, um Chinas Zugang zu fortschrittlichen Halbleitern und damit zu militärisch relevanter KI-Technologie zu begrenzen. Doch Zollbehörden stoßen bei der Kontrolle hochkomplexer Elektronikprodukte an faktische Kapazitätsgrenzen.\n\nGleichzeitig nutzen chinesische Unternehmen Drittländer als Umschlagplätze, um Beschränkungen zu umgehen. Experten bezweifeln, dass ohne engere internationale Koordination mit Verbündeten wie den Niederlanden, Japan und Südkorea eine effektive Kontrolle möglich ist.",
-          "tag": "Technologiekrieg",
-          "emoji": "🔧",
-          "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+          "titel": "Westliche Ölkonzerne kassieren Rekordgewinne durch Iran-Krieg",
+          "zusammenfassung": "Acht große westliche Ölgesellschaften dürften in diesem Jahr zusammen mehr als 200 Milliarden Dollar Gewinn einfahren, angetrieben von drastisch gestiegenen Öl- und Gaspreisen. Auslöser ist der durch den Iran-Konflikt verursachte Preisschub auf den Energiemärkten.",
+          "bedeutung": "Derartige Gewinnkonzentrationen bei Energiekonzernen verschärfen politische Debatten über Übergewinnsteuern und befeuern die globale Inflation.",
+          "hintergrund": "Seit der militärischen Eskalation rund um den Iran sind die Rohölpreise sprunghaft gestiegen, weil Marktteilnehmer Lieferausfälle aus der Golfregion fürchten. Davon profitieren vor allem westliche Majors wie Shell, BP, ExxonMobil und Chevron, die ihre Förderkapazitäten außerhalb der Krisenregion ausweiten konnten.\n\nKritiker fordern eine stärkere Beteiligung der Konzerne an Kriegsfolgekosten und humanitärer Hilfe. In mehreren europäischen Ländern werden Debatten über temporäre Sondersteuern auf Energiegewinne neu entfacht.",
+          "tag": "Energiepreise",
+          "emoji": "🛢️",
+          "quelle": "The Guardian",
+          "quelle_url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "US-Konsum boomt trotz wachsender Ungleichheit",
-          "zusammenfassung": "Amerikanische Verbraucher geben in der Weihnachtssaison 2026 so viel aus wie selten zuvor, obwohl das wirtschaftliche Stimmungsbild getrübt ist. Die Schere zwischen Luxusausgaben und notwendigen Käufen zieht sich zunehmend auseinander.",
-          "bedeutung": "Der wachsende Widerspruch zwischen Konsumverhalten und Wirtschaftsstimmung in der größten Volkswirtschaft der Welt ist ein Frühindikator für soziale und politische Spannungen.",
-          "hintergrund": "Einkommensungleichheit in den USA hat ein neues Niveau erreicht: Wohlhabende Haushalte kaufen Luxusgüter, während einkommensschwächere Schichten ihre Ausgaben auf das Nötigste beschränken – beide Gruppen aber konsumieren. Makroökonomisch entsteht so ein trügerisches Gesamtbild.\n\nÖkonomen warnen, dass dieses Muster nicht nachhaltig ist. Steigende Kreditkartenverbindlichkeiten, auslaufende Sparreserven aus der Pandemiezeit und eine anhaltend hohe Kerninflation könnten die Konsumstütze der US-Wirtschaft im Jahr 2027 unter Druck setzen.",
-          "tag": "Konsumklima",
-          "emoji": "🛍️",
-          "quelle": "The Guardian",
-          "quelle_url": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality"
+          "titel": "USA und China verlängern Handelsauszeit um sechs Monate",
+          "zusammenfassung": "Washington und Peking haben sich auf eine Verlängerung ihrer bestehenden Handelswaffenruhe um ein halbes Jahr geeinigt. Die Einigung fällt in eine Phase wachsender Spannungen um neue US-Chipexportbeschränkungen.",
+          "bedeutung": "Die Verlängerung verhindert vorerst eine offene Eskalation des Handelskonflikts, schafft aber keine nachhaltige Lösung der strukturellen Differenzen.",
+          "hintergrund": "Der bestehende Handelskompromiss war ursprünglich nach den intensiven Verhandlungen der vergangenen Jahre zustande gekommen und hatte gegenseitige Strafzölle auf ausgewählte Güter ausgesetzt. Beide Seiten hatten mehrfach mit einem Ausstieg aus dem Abkommen gedroht.\n\nExperten bewerten die Verlängerung als Zeichen, dass beide Regierungen eine offene Konfrontation kurzfristig scheuen, die grundlegenden Konflikte um Technologie, Marktöffnung und geopolitischen Einfluss aber ungeklärt bleiben. Die parallel eskalierende Chip-Debatte könnte die Einigung rasch wieder untergraben.",
+          "tag": "Handelspolitik",
+          "emoji": "🤝",
+          "quelle": "BBC",
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-2",
-          "titel": "Imperial Brands verlässt die Londoner Börse",
-          "zusammenfassung": "Der britische Tabakkonzern Imperial Brands, Hersteller von Davidoff-Zigaretten und Blu-Vapes, soll in einer Übernahme im Wert von rund 30 Milliarden Pfund von der Londoner Börse genommen werden. Es wäre einer der größten Abgänge aus dem FTSE 100 seit Jahren.",
-          "bedeutung": "Der Fall steht exemplarisch für den anhaltenden Bedeutungsverlust des Londoner Kapitalmarkts als globaler Finanzplatz nach dem Brexit.",
-          "hintergrund": "Bereits in den vergangenen Jahren haben mehrere namhafte britische Konzerne ihren Börsensitz nach New York oder Amsterdam verlagert oder sind durch Übernahmen vom Markt verschwunden. Der FTSE 100 verliert damit erneut an Gewicht und Tiefe.\n\nFür den britischen Finanzplatz London sendet die Transaktion ein weiteres Warnsignal: Ohne strukturelle Reformen und attraktivere Rahmenbedingungen für Börsengänge und Notierungen könnte die City of London weiter an Strahlkraft verlieren.",
-          "tag": "Kapitalmarkt",
-          "emoji": "📉",
+          "titel": "Tabakriese Imperial Brands verlässt Londoner Börse",
+          "zusammenfassung": "Der britische Tabakkonzern Imperial Brands soll im Rahmen einer Übernahme für rund 30 Milliarden Pfund von der Londoner Börse genommen werden. Das Unternehmen wäre damit einer der jüngsten prominenten Abgänge aus dem FTSE 100.",
+          "bedeutung": "Der Exodus großer Konzerne aus dem Londoner Börsenparkett setzt die britische Finanzmetropole zunehmend unter Druck und befeuert die Debatte über die Wettbewerbsfähigkeit des Standorts.",
+          "hintergrund": "London hat in den vergangenen Jahren mehrere bedeutende Börsengänge und Konzerne an New York, Amsterdam und andere Finanzplätze verloren. Regulatorische Belastungen, niedrigere Bewertungen und das Brexit-Erbe gelten als Hauptursachen.\n\nFür Imperial Brands bedeutet der Schritt das Ende einer langen Geschichte als börsennotiertes Unternehmen in Großbritannien. Politisch verschärft der Fall den Druck auf die Regierung, die Attraktivität des Londoner Kapitalmarkts durch Reformen zu steigern.",
+          "tag": "Börsenabgang",
+          "emoji": "🚬",
           "quelle": "BBC",
           "quelle_url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
         }
@@ -89,36 +89,25 @@
       "stories": [
         {
           "id": "boerse-0",
-          "titel": "US-Kerninflation auf Drei-Jahres-Hoch – Fed unter Druck",
-          "zusammenfassung": "Der von der US-Notenbank bevorzugte Inflationsindikator, der PCE-Kernindex, hat im November den höchsten Stand seit drei Jahren erreicht. Ökonomen hatten eine deutlich moderatere Entwicklung erwartet.",
-          "bedeutung": "Ein hartnäckig hoher Preisauftrieb engt den Spielraum der Fed für Zinssenkungen weiter ein und beeinflusst die globalen Kapitalmärkte unmittelbar.",
-          "hintergrund": "Der PCE-Kernindex stieg im Jahresvergleich auf 3,7 Prozent – und übertraf damit die Konsenserwartungen deutlich. Die Daten verstärken die Sorgen, dass die Inflation in den USA hartnäckiger ist als von vielen Marktteilnehmern erwartet.\n\nFür Anleger bedeutet dies: Eine baldige Lockerung der Geldpolitik rückt in weite Ferne. Anleiherenditen reagierten bereits mit Aufwärtsdruck, während Wachstumstitel an den Aktienmärkten unter Bewertungsdruck geraten. Die Fed dürfte ihre restriktive Haltung bis weit ins Jahr 2027 beibehalten.",
-          "tag": "Inflation",
-          "emoji": "📊",
+          "titel": "Südkoreas KI-Boom treibt KOSPI und Halbleiterbranche",
+          "zusammenfassung": "Südkoreas Aktienmarkt und Halbleitersektor haben 2026 maßgeblich vom Boom der künstlichen Intelligenz profitiert. Steigende Gehälter in der Chipindustrie und ein wachsender Zustrom von Studierenden in Halbleiterfächer prägen das Bild.",
+          "bedeutung": "Südkoreas Erfahrungen zeigen exemplarisch, wie KI-Investitionszyklen ganze Volkswirtschaften und Kapitalmärkte strukturell umformen können.",
+          "hintergrund": "Die globale Nachfrage nach KI-Chips hat südkoreanische Hersteller wie Samsung und SK Hynix in eine Schlüsselposition gebracht. Der KOSPI profitierte davon durch starke Zuflüsse institutioneller und ausländischer Investoren.\n\nParallel dazu verändert KI-Integration öffentliche Dienste und die Popkultur des Landes, was Südkorea als Testlabor für die gesellschaftlichen Folgen der KI-Revolution interessant macht. Für internationale Anleger gilt der Markt als Frühindikator für den globalen Halbleiterzyklus.",
+          "tag": "KI-Märkte",
+          "emoji": "📈",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
         },
         {
           "id": "boerse-1",
-          "titel": "Japanische Großbanken wetten Milliarden auf Indien",
-          "zusammenfassung": "Japans führende Bankhäuser investieren massiv in den indischen Kreditmarkt und setzen damit auf eine der am schnellsten wachsenden Volkswirtschaften der Welt. Westliche Institute beobachten die Expansion bislang zurückhaltend.",
-          "bedeutung": "Die Kapitalverschiebung aus Japan nach Indien signalisiert eine strukturelle Neuausrichtung globaler Finanzströme hin zu asiatischen Wachstumsmärkten.",
-          "hintergrund": "Indiens Mittelschicht wächst rasant, die Kreditnachfrage von Privathaushalten und Unternehmen boomt, und die Regulierungsbedingungen haben sich für ausländische Banken zuletzt verbessert. Japanische Institute wie MUFG und Sumitomo Mitsui sehen darin eine historische Gelegenheit.\n\nWestliche Konkurrenten wie europäische und amerikanische Großbanken sind bisher zögerlicher vorgegangen, unter anderem wegen regulatorischer Unsicherheiten und Risikomanagementbedenken. Die japanische Offensive könnte den Wettbewerbsdruck erhöhen und Indien als globalen Bankenmarkt weiter aufwerten.",
-          "tag": "Indien-Boom",
-          "emoji": "🏦",
+          "titel": "Cybersicherheit gilt als Topinvestment 2027 wegen KI-Angriffen",
+          "zusammenfassung": "Führende Risikokapitalgeber sehen Cybersicherheitsunternehmen als die attraktivste Anlageklasse für das kommende Jahr. Hintergrund ist der rasante Anstieg KI-gestützter Cyberangriffe auf Unternehmen und Infrastruktur.",
+          "bedeutung": "Die zunehmende Waffe KI im Cyberbereich schafft einen strukturellen Wachstumsmarkt für Sicherheitstechnologien, der unabhängig von konjunkturellen Schwankungen expandiert.",
+          "hintergrund": "KI ermöglicht Angreifern, Schadsoftware schneller zu entwickeln, Phishing-Angriffe zu personalisieren und Sicherheitslücken automatisiert zu finden. Für Unternehmen und Regierungen steigt damit der Druck, in moderne Abwehrsysteme zu investieren.\n\nInvestoren wie Rick Heitzmann von FirstMark Capital positionieren sich bereits aggressiv in diesem Segment und erwarten, dass Cybersecurity-Aktien 2027 zu den stärksten Outperformern zählen werden. Der Sektor gilt als defensiv und wachstumsstark zugleich – eine seltene Kombination in einem unsicheren Marktumfeld.",
+          "tag": "Cybersecurity",
+          "emoji": "🔐",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
-        },
-        {
-          "id": "boerse-2",
-          "titel": "Südkoreas KI-Boom verändert Wirtschaft und Gesellschaft",
-          "zusammenfassung": "Künstliche Intelligenz hat Südkorea im Jahr 2026 tiefgreifend verändert: von gestiegenen Löhnen in der Chipbranche über neue Studiengänge bis hin zu KI-Anwendungen in öffentlichen Diensten und der K-Pop-Industrie. Der KOSPI profitierte von der Dynamik.",
-          "bedeutung": "Südkorea entwickelt sich zu einem globalen Fallbeispiel dafür, wie ein Land KI-Transformation gezielt als wirtschaftspolitisches Projekt steuern kann.",
-          "hintergrund": "Der Halbleitersektor war der Taktgeber: Steigende Nachfrage nach KI-Chips trieb die Vergütungen für Fachkräfte in die Höhe und lenkte Studierende massenhaft in technische Fächer. Gleichzeitig integrierte der öffentliche Sektor KI-Anwendungen in Bereichen wie Gesundheit, Verwaltung und Bildung.\n\nBesonders symbolträchtig ist der Einzug von KI in die K-Pop-Industrie, die weltweit Milliardenumsätze erzielt. Virtuell generierte Künstler und KI-gestützte Musikproduktion sind keine Zukunftsmusik mehr, sondern Realität – und stellen neue Fragen zu Urheberrecht, Authentizität und dem Wesen von Kreativität.",
-          "tag": "KI-Wirtschaft",
-          "emoji": "🤖",
-          "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
         }
       ]
     }
