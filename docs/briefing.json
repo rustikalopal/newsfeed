@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T03:08:27.440062+00:00",
-  "datum": "Samstag, 26. Dezember 2026",
+  "generated_at": "2026-12-27T02:40:45.316378+00:00",
+  "datum": "Sonntag, 27. Dezember 2026",
   "ressorts": [
     {
       "id": "politik",
@@ -9,10 +9,10 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "Russland greift Kiew nach Weihnachtsangriffspause erneut an",
-          "zusammenfassung": "Unmittelbar nach dem Auslaufen einer kurzen Waffenruhe zu Weihnachten hat Russland Kiew mit Raketen beschossen. Bürgermeister Klitschko rief die Bevölkerung auf, sofort Schutzräume aufzusuchen.",
-          "bedeutung": "Der Angriff zeigt, dass die russische Führung selbst humanitäre Pausen nur als taktische Geste betrachtet und keinen ernsthaften Verhandlungswillen signalisiert.",
-          "hintergrund": "Russland hatte rund um das orthodoxe Weihnachtsfest eine begrenzte Feuerpause angekündigt, die international mit Skepsis aufgenommen worden war. Schon in der Vergangenheit waren ähnliche Ankündigungen kaum eingehalten worden.\n\nDie erneuten Einschläge in der ukrainischen Hauptstadt erhöhen den Druck auf westliche Verbündete, weitere Luftabwehrsysteme zu liefern. Gleichzeitig belastet der Angriff laufende diplomatische Sondierungsgespräche erheblich.",
+          "titel": "Selenskyj warnt vor massiven russischen Angriffen",
+          "zusammenfassung": "Der ukrainische Präsident warnte vor bevorstehenden großangelegten russischen Raketenangriffen im Zuge der fragilen Waffenstillstandsgespräche. Bereits jetzt traf ein Angriff Kyjiw und forderte Todesopfer, weitere Städte wurden beschossen.",
+          "bedeutung": "Die Eskalationsgefahr mitten in Waffenstillstandsverhandlungen erhöht den Druck auf westliche Verbündete und gefährdet jede diplomatische Initiative erheblich.",
+          "hintergrund": "Die ukrainische Führung beobachtet eine Häufung russischer Angriffe auf zivile Infrastruktur, die von Militäranalysten als taktisches Druckmittel vor möglichen Verhandlungsrunden gewertet wird. Besonders die Attacken auf Saporischschja und Odessa signalisieren, dass Moskau seine Schlagkraft demonstrieren will.\n\nSeit Monaten pendeln die Gespräche zwischen Hoffnung und Stagnation. Selenskyjs öffentliche Warnung richtet sich ebenso an westliche Hauptstädte wie an die eigene Bevölkerung – ein Signal, dass Deeskalation ohne konkrete Sicherheitsgarantien nicht zu haben sein wird.",
           "tag": "Ukraine-Krieg",
           "emoji": "🚀",
           "quelle": "BBC",
@@ -20,25 +20,25 @@
         },
         {
           "id": "politik-1",
-          "titel": "China warnt vor globalem Chaos durch US-Chipgesetz",
-          "zusammenfassung": "Peking hat scharfe Kritik an neuen amerikanischen Exportbeschränkungen für Halbleiter geäußert und vor wirtschaftlichem Chaos weltweit gewarnt. Selbst Trump räumte ein, das Gesetz könne einen massiven Handelskrieg auslösen.",
-          "bedeutung": "Ein eskalierender Technologiekonflikt zwischen den beiden größten Volkswirtschaften der Welt hätte weitreichende Folgen für globale Lieferketten und die internationale Konjunktur.",
-          "hintergrund": "Die USA versuchen seit Jahren, China den Zugang zu modernsten Chip-Technologien zu erschweren, um militärische und wirtschaftliche Vorteile zu sichern. Die jüngsten Verschärfungen gehen deutlich über frühere Maßnahmen hinaus und betreffen auch Verbündete, die mit US-Technologie handeln.\n\nChina hat Gegensanktionen angedroht und exportiert seinerseits strategische Rohstoffe, die für die westliche Halbleiterindustrie unentbehrlich sind. Analysten sehen in der Eskalation ein ernstes Risiko für die ohnehin fragile Weltwirtschaft.",
-          "tag": "Handelskrieg",
-          "emoji": "⚡",
+          "titel": "Boko Haram tötet Dutzende Soldaten im Tschad",
+          "zusammenfassung": "Islamistische Kämpfer von Boko Haram töteten nach Angaben der tschadischen Armee mindestens 56 Soldaten in der Region des Tschadsees nahe der Grenze zu Niger. Der Angriff unterstreicht die wachsende jihadistische Bedrohung in Westafrika.",
+          "bedeutung": "Der verheerende Angriff zeigt, wie sehr die Sicherheitslage im Sahel trotz internationaler Bemühungen weiter erodiert und regionale Stabilität gefährdet.",
+          "hintergrund": "Die Region um den Tschadsee gilt als eines der gefährlichsten Konfliktgebiete der Welt. Boko Haram und verwandte Gruppen haben trotz jahrelanger Militäroperationen mehrerer Länder ihre Kapazitäten nicht nur erhalten, sondern in jüngster Zeit wieder ausgebaut.\n\nDer Rückzug westlicher Streitkräfte aus Teilen der Sahelzone sowie politische Instabilität in Nachbarstaaten wie Niger haben ein Machtvakuum hinterlassen, das jihadistische Netzwerke systematisch ausnutzen. Die internationale Gemeinschaft steht vor der Frage, ob koordinierte Gegenmaßnahmen überhaupt noch greifen können.",
+          "tag": "Sahel-Konflikt",
+          "emoji": "⚔️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-2",
-          "titel": "Überschwemmungen in Kinshasa fordern mindestens 115 Todesopfer",
-          "zusammenfassung": "Schwere Fluten haben in der kongolesischen Hauptstadt Kinshasa innerhalb weniger Tage mindestens 115 Menschen das Leben gekostet. Neben Ertrinkenden gab es auch Opfer durch Stromschläge und einstürzende Gebäude.",
-          "bedeutung": "Die Katastrophe verdeutlicht die extreme Verwundbarkeit dicht besiedelter afrikanischer Städte gegenüber klimabedingten Extremwetterereignissen.",
-          "hintergrund": "Kinshasa gehört zu den bevölkerungsreichsten Städten Afrikas und leidet unter maroder Infrastruktur sowie unzureichenden Entwässerungssystemen. Starkregen führt dort regelmäßig zu Überflutungen, doch das Ausmaß der aktuellen Katastrophe ist außergewöhnlich.\n\nHilfsorganisationen warnen, dass Tausende Bewohner obdachlos geworden sind und die medizinische Versorgung der Verletzten kaum gesichert werden kann. Internationale Nothilfe wurde angefordert.",
-          "tag": "Naturkatastrophe",
-          "emoji": "🌊",
+          "titel": "Finnland meldet erneute russische Luftraumverletzung",
+          "zusammenfassung": "Nur wenige Tage nach dem Abschuss eines mutmaßlichen russischen Marschflugkörpers hat Finnland eine weitere Verletzung seines Luftraums durch Russland gemeldet. Das Verteidigungsministerium in Helsinki nahm den Vorfall ernst und leitete eine Untersuchung ein.",
+          "bedeutung": "Wiederholte russische Eingriffe in den Luftraum eines NATO-Mitglieds stellen eine direkte Provokation des Bündnisses dar und erhöhen das Risiko einer ungewollten Eskalation.",
+          "hintergrund": "Seit Finnlands NATO-Beitritt im Jahr 2023 ist das Land in besonderer Weise in das Spannungsfeld zwischen dem Bündnis und Russland gerückt. Die mehr als 1.300 Kilometer lange gemeinsame Grenze macht Helsinki besonders sensibel gegenüber russischen Signalen.\n\nMilitärexperten sehen in der Häufung solcher Vorfälle ein bewusstes Muster russischer Einschüchterungstaktik gegenüber nordeuropäischen NATO-Staaten. Die Ereignisse dürften die ohnehin laufenden Debatten über eine Verstärkung der Ostflanke des Bündnisses weiter befeuern.",
+          "tag": "NATO-Ostflanke",
+          "emoji": "✈️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -49,36 +49,25 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "Westliche Ölkonzerne kassieren Rekordgewinne durch Iran-Krieg",
-          "zusammenfassung": "Acht große westliche Ölgesellschaften dürften in diesem Jahr zusammen mehr als 200 Milliarden Dollar Gewinn einfahren, angetrieben von drastisch gestiegenen Öl- und Gaspreisen. Auslöser ist der durch den Iran-Konflikt verursachte Preisschub auf den Energiemärkten.",
-          "bedeutung": "Derartige Gewinnkonzentrationen bei Energiekonzernen verschärfen politische Debatten über Übergewinnsteuern und befeuern die globale Inflation.",
-          "hintergrund": "Seit der militärischen Eskalation rund um den Iran sind die Rohölpreise sprunghaft gestiegen, weil Marktteilnehmer Lieferausfälle aus der Golfregion fürchten. Davon profitieren vor allem westliche Majors wie Shell, BP, ExxonMobil und Chevron, die ihre Förderkapazitäten außerhalb der Krisenregion ausweiten konnten.\n\nKritiker fordern eine stärkere Beteiligung der Konzerne an Kriegsfolgekosten und humanitärer Hilfe. In mehreren europäischen Ländern werden Debatten über temporäre Sondersteuern auf Energiegewinne neu entfacht.",
-          "tag": "Energiepreise",
-          "emoji": "🛢️",
+          "titel": "Fünf Risiken für die Weltwirtschaft 2027",
+          "zusammenfassung": "Trotz überraschend robuster Entwicklung im Jahr 2026, getragen vom KI-Investitionsboom, warnen Ökonomen vor einer Reihe ernsthafter Risiken für das kommende Jahr. Zu den Hauptgefahren zählen ein möglicher KI-Abschwung sowie klimatische Phänomene wie El Niño.",
+          "bedeutung": "Die Kombination aus technologischen, klimatischen und geopolitischen Risikofaktoren macht eine belastbare Prognose für 2027 außergewöhnlich schwierig.",
+          "hintergrund": "Die Weltwirtschaft hat 2026 besser abgeschnitten als von vielen Experten erwartet. Wesentlicher Treiber war eine Investitionswelle in künstliche Intelligenz, die Konsum und Beschäftigung in wichtigen Industrieländern stützte. Gleichzeitig blieben geopolitische Spannungen und Handelsunsicherheiten latent vorhanden.\n\nFür 2027 zeichnen Analysten ein deutlich komplexeres Bild: Ein abrupter Rückgang der KI-Investitionen könnte Wachstumstreiber entfallen lassen, während ein ausgeprägtes El-Niño-Ereignis Ernteausfälle und Lieferkettenprobleme auslösen könnte. Hinzu kommen mögliche geldpolitische Fehlentscheidungen und schwelende Handelskonflikte.",
+          "tag": "Konjunkturausblick",
+          "emoji": "🌐",
           "quelle": "The Guardian",
-          "quelle_url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices"
+          "quelle_url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "USA und China verlängern Handelsauszeit um sechs Monate",
-          "zusammenfassung": "Washington und Peking haben sich auf eine Verlängerung ihrer bestehenden Handelswaffenruhe um ein halbes Jahr geeinigt. Die Einigung fällt in eine Phase wachsender Spannungen um neue US-Chipexportbeschränkungen.",
-          "bedeutung": "Die Verlängerung verhindert vorerst eine offene Eskalation des Handelskonflikts, schafft aber keine nachhaltige Lösung der strukturellen Differenzen.",
-          "hintergrund": "Der bestehende Handelskompromiss war ursprünglich nach den intensiven Verhandlungen der vergangenen Jahre zustande gekommen und hatte gegenseitige Strafzölle auf ausgewählte Güter ausgesetzt. Beide Seiten hatten mehrfach mit einem Ausstieg aus dem Abkommen gedroht.\n\nExperten bewerten die Verlängerung als Zeichen, dass beide Regierungen eine offene Konfrontation kurzfristig scheuen, die grundlegenden Konflikte um Technologie, Marktöffnung und geopolitischen Einfluss aber ungeklärt bleiben. Die parallel eskalierende Chip-Debatte könnte die Einigung rasch wieder untergraben.",
-          "tag": "Handelspolitik",
-          "emoji": "🤝",
-          "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "wirtschaft-2",
-          "titel": "Tabakriese Imperial Brands verlässt Londoner Börse",
-          "zusammenfassung": "Der britische Tabakkonzern Imperial Brands soll im Rahmen einer Übernahme für rund 30 Milliarden Pfund von der Londoner Börse genommen werden. Das Unternehmen wäre damit einer der jüngsten prominenten Abgänge aus dem FTSE 100.",
-          "bedeutung": "Der Exodus großer Konzerne aus dem Londoner Börsenparkett setzt die britische Finanzmetropole zunehmend unter Druck und befeuert die Debatte über die Wettbewerbsfähigkeit des Standorts.",
-          "hintergrund": "London hat in den vergangenen Jahren mehrere bedeutende Börsengänge und Konzerne an New York, Amsterdam und andere Finanzplätze verloren. Regulatorische Belastungen, niedrigere Bewertungen und das Brexit-Erbe gelten als Hauptursachen.\n\nFür Imperial Brands bedeutet der Schritt das Ende einer langen Geschichte als börsennotiertes Unternehmen in Großbritannien. Politisch verschärft der Fall den Druck auf die Regierung, die Attraktivität des Londoner Kapitalmarkts durch Reformen zu steigern.",
-          "tag": "Börsenabgang",
-          "emoji": "🚬",
-          "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+          "titel": "Italiens Exitsteuer trifft Superreiche – und Meloni",
+          "zusammenfassung": "Die italienische Regierung unter Giorgia Meloni plant eine Steuer auf Kapitalgewinne für vermögende Personen, die das Land verlassen wollen. Das Vorhaben stößt auf erheblichen Widerstand und könnte Italiens Ruf als Steueroase für Wohlhabende beschädigen.",
+          "bedeutung": "Das Projekt zeigt, wie auch konservative Regierungen in Europa unter dem Druck wachsender Ungleichheitsdebatte steuerliche Umverteilung wagen – mit potenziell weitreichenden Folgen für Kapitalströme.",
+          "hintergrund": "Italien hatte in den vergangenen Jahren mit einer Pauschalsteuerregelung gezielt wohlhabende Ausländer und Rückkehrer angelockt. Dieser Status als steuerlich attraktiver Standort verschaffte dem Land Kapitalzuflüsse, die nun durch die neue Exitsteuer gefährdet sein könnten.\n\nMeloni steht innenpolitisch unter Druck: Einerseits fordert ein wachsender Teil der Bevölkerung eine stärkere Besteuerung von Reichen, andererseits riskiert sie, Investoren zu verprellen. Mit Blick auf die Parlamentswahl 2027 ist das ein politisch heikles Gleichgewicht, das über Italiens wirtschaftliche Attraktivität entscheiden könnte.",
+          "tag": "Steuerpolitik",
+          "emoji": "💰",
+          "quelle": "The Guardian",
+          "quelle_url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni"
         }
       ]
     },
@@ -86,30 +75,7 @@
       "id": "boerse",
       "label": "Märkte & Börse",
       "emoji": "📈",
-      "stories": [
-        {
-          "id": "boerse-0",
-          "titel": "Südkoreas KI-Boom treibt KOSPI und Halbleiterbranche",
-          "zusammenfassung": "Südkoreas Aktienmarkt und Halbleitersektor haben 2026 maßgeblich vom Boom der künstlichen Intelligenz profitiert. Steigende Gehälter in der Chipindustrie und ein wachsender Zustrom von Studierenden in Halbleiterfächer prägen das Bild.",
-          "bedeutung": "Südkoreas Erfahrungen zeigen exemplarisch, wie KI-Investitionszyklen ganze Volkswirtschaften und Kapitalmärkte strukturell umformen können.",
-          "hintergrund": "Die globale Nachfrage nach KI-Chips hat südkoreanische Hersteller wie Samsung und SK Hynix in eine Schlüsselposition gebracht. Der KOSPI profitierte davon durch starke Zuflüsse institutioneller und ausländischer Investoren.\n\nParallel dazu verändert KI-Integration öffentliche Dienste und die Popkultur des Landes, was Südkorea als Testlabor für die gesellschaftlichen Folgen der KI-Revolution interessant macht. Für internationale Anleger gilt der Markt als Frühindikator für den globalen Halbleiterzyklus.",
-          "tag": "KI-Märkte",
-          "emoji": "📈",
-          "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
-        },
-        {
-          "id": "boerse-1",
-          "titel": "Cybersicherheit gilt als Topinvestment 2027 wegen KI-Angriffen",
-          "zusammenfassung": "Führende Risikokapitalgeber sehen Cybersicherheitsunternehmen als die attraktivste Anlageklasse für das kommende Jahr. Hintergrund ist der rasante Anstieg KI-gestützter Cyberangriffe auf Unternehmen und Infrastruktur.",
-          "bedeutung": "Die zunehmende Waffe KI im Cyberbereich schafft einen strukturellen Wachstumsmarkt für Sicherheitstechnologien, der unabhängig von konjunkturellen Schwankungen expandiert.",
-          "hintergrund": "KI ermöglicht Angreifern, Schadsoftware schneller zu entwickeln, Phishing-Angriffe zu personalisieren und Sicherheitslücken automatisiert zu finden. Für Unternehmen und Regierungen steigt damit der Druck, in moderne Abwehrsysteme zu investieren.\n\nInvestoren wie Rick Heitzmann von FirstMark Capital positionieren sich bereits aggressiv in diesem Segment und erwarten, dass Cybersecurity-Aktien 2027 zu den stärksten Outperformern zählen werden. Der Sektor gilt als defensiv und wachstumsstark zugleich – eine seltene Kombination in einem unsicheren Marktumfeld.",
-          "tag": "Cybersecurity",
-          "emoji": "🔐",
-          "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
-        }
-      ]
+      "stories": []
     }
   ]
 }
