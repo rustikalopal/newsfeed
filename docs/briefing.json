@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T02:40:45.316378+00:00",
-  "datum": "Sonntag, 27. Dezember 2026",
+  "generated_at": "2026-12-28T02:56:19.259679+00:00",
+  "datum": "Montag, 28. Dezember 2026",
   "ressorts": [
     {
       "id": "politik",
@@ -9,36 +9,36 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "Selenskyj warnt vor massiven russischen Angriffen",
-          "zusammenfassung": "Der ukrainische Präsident warnte vor bevorstehenden großangelegten russischen Raketenangriffen im Zuge der fragilen Waffenstillstandsgespräche. Bereits jetzt traf ein Angriff Kyjiw und forderte Todesopfer, weitere Städte wurden beschossen.",
-          "bedeutung": "Die Eskalationsgefahr mitten in Waffenstillstandsverhandlungen erhöht den Druck auf westliche Verbündete und gefährdet jede diplomatische Initiative erheblich.",
-          "hintergrund": "Die ukrainische Führung beobachtet eine Häufung russischer Angriffe auf zivile Infrastruktur, die von Militäranalysten als taktisches Druckmittel vor möglichen Verhandlungsrunden gewertet wird. Besonders die Attacken auf Saporischschja und Odessa signalisieren, dass Moskau seine Schlagkraft demonstrieren will.\n\nSeit Monaten pendeln die Gespräche zwischen Hoffnung und Stagnation. Selenskyjs öffentliche Warnung richtet sich ebenso an westliche Hauptstädte wie an die eigene Bevölkerung – ein Signal, dass Deeskalation ohne konkrete Sicherheitsgarantien nicht zu haben sein wird.",
-          "tag": "Ukraine-Krieg",
-          "emoji": "🚀",
+          "titel": "Trump verweigert KI-Chip-Exportgesetz seine Unterschrift",
+          "zusammenfassung": "US-Präsident Trump lehnt ein Gesetz ab, das strenge Beschränkungen für den Export von KI-Chips vorsieht, und begründet dies mit möglichen Schäden für die amerikanisch-chinesischen Beziehungen. Er lässt das Gesetz dennoch in Kraft treten, ohne es aktiv zu unterzeichnen.",
+          "bedeutung": "Die Entscheidung beeinflusst das globale Rennen um KI-Halbleiter und signalisiert Trumps unorthodoxen Kurs zwischen Technologieschutz und diplomatischem Pragmatismus gegenüber Peking.",
+          "hintergrund": "Der Streit um KI-Chip-Exporte ist ein Kernstück des amerikanisch-chinesischen Technologiekonflikts. Restriktionen sollen verhindern, dass leistungsstarke Halbleiter in chinesische Militär- und KI-Systeme fließen – eine Politik, die unter Biden begonnen und seither verschärft wurde.\n\nTrumps Zurückhaltung deutet darauf hin, dass er wirtschaftliche und diplomatische Spielräume gegenüber China nicht durch legislative Fesseln einengen lassen will – ein Spannungsfeld, das die US-Technologiepolitik auch 2027 prägen dürfte.",
+          "tag": "KI-Exportkontrolle",
+          "emoji": "🖥️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-1",
-          "titel": "Boko Haram tötet Dutzende Soldaten im Tschad",
-          "zusammenfassung": "Islamistische Kämpfer von Boko Haram töteten nach Angaben der tschadischen Armee mindestens 56 Soldaten in der Region des Tschadsees nahe der Grenze zu Niger. Der Angriff unterstreicht die wachsende jihadistische Bedrohung in Westafrika.",
-          "bedeutung": "Der verheerende Angriff zeigt, wie sehr die Sicherheitslage im Sahel trotz internationaler Bemühungen weiter erodiert und regionale Stabilität gefährdet.",
-          "hintergrund": "Die Region um den Tschadsee gilt als eines der gefährlichsten Konfliktgebiete der Welt. Boko Haram und verwandte Gruppen haben trotz jahrelanger Militäroperationen mehrerer Länder ihre Kapazitäten nicht nur erhalten, sondern in jüngster Zeit wieder ausgebaut.\n\nDer Rückzug westlicher Streitkräfte aus Teilen der Sahelzone sowie politische Instabilität in Nachbarstaaten wie Niger haben ein Machtvakuum hinterlassen, das jihadistische Netzwerke systematisch ausnutzen. Die internationale Gemeinschaft steht vor der Frage, ob koordinierte Gegenmaßnahmen überhaupt noch greifen können.",
-          "tag": "Sahel-Konflikt",
-          "emoji": "⚔️",
+          "titel": "Ukraine setzt erstmals eigene Langstreckenraketen im Kriegseinsatz ein",
+          "zusammenfassung": "Präsident Selenskyj verkündete einen erfolgreichen Angriff auf russisches Territorium, bei dem ausschließlich ukrainisch produzierte ballistische und Marschflugkörper verwendet wurden. Das Land hat damit ein selbst gestecktes Ziel noch vor Jahresende 2026 erreicht.",
+          "bedeutung": "Der Einsatz eigener Raketen markiert einen bedeutsamen Schritt zur verteidigungsindustriellen Unabhängigkeit der Ukraine und verändert die strategische Dynamik des Krieges.",
+          "hintergrund": "Seit Beginn des russischen Angriffskriegs war die Ukraine weitgehend auf westliche Waffenlieferungen angewiesen. Der Aufbau einer eigenständigen Rüstungsproduktion galt daher als strategische Priorität, um die Abhängigkeit von politischen Entscheidungen der Partnerländer zu reduzieren.\n\nDer erfolgreiche Ersteinsatz heimischer Langstreckenwaffen dürfte die Verhandlungsposition Kyjiws stärken und zugleich in Moskau die Wahrnehmung schärfen, dass die Ukraine militärisch langfristig widerstandsfähig bleibt.",
+          "tag": "Ukraine-Krieg",
+          "emoji": "🚀",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-2",
-          "titel": "Finnland meldet erneute russische Luftraumverletzung",
-          "zusammenfassung": "Nur wenige Tage nach dem Abschuss eines mutmaßlichen russischen Marschflugkörpers hat Finnland eine weitere Verletzung seines Luftraums durch Russland gemeldet. Das Verteidigungsministerium in Helsinki nahm den Vorfall ernst und leitete eine Untersuchung ein.",
-          "bedeutung": "Wiederholte russische Eingriffe in den Luftraum eines NATO-Mitglieds stellen eine direkte Provokation des Bündnisses dar und erhöhen das Risiko einer ungewollten Eskalation.",
-          "hintergrund": "Seit Finnlands NATO-Beitritt im Jahr 2023 ist das Land in besonderer Weise in das Spannungsfeld zwischen dem Bündnis und Russland gerückt. Die mehr als 1.300 Kilometer lange gemeinsame Grenze macht Helsinki besonders sensibel gegenüber russischen Signalen.\n\nMilitärexperten sehen in der Häufung solcher Vorfälle ein bewusstes Muster russischer Einschüchterungstaktik gegenüber nordeuropäischen NATO-Staaten. Die Ereignisse dürften die ohnehin laufenden Debatten über eine Verstärkung der Ostflanke des Bündnisses weiter befeuern.",
-          "tag": "NATO-Ostflanke",
-          "emoji": "✈️",
+          "titel": "Serbiens Studierende triumphieren bei Präsidentschaftswahl",
+          "zusammenfassung": "Der von der studentischen Oppositionsbewegung unterstützte Kandidat Radomir Saičić hat laut vorläufigen Hochrechnungen die Präsidentschaftswahl mit überwältigender Mehrheit gewonnen. Die Bewegung sieht darin den Höhepunkt monatelanger Proteste gegen die bisherige Regierung.",
+          "bedeutung": "Der Wahlerfolg zeigt, dass zivilgesellschaftliche und studentische Mobilisierung auch in einem von Demokratiedefiziten geprägten Land politischen Wandel erzwingen kann.",
+          "hintergrund": "Serbien wurde in den vergangenen Jahren wiederholt für Einschränkungen der Pressefreiheit und demokratischer Standards kritisiert. Studentenproteste, die ursprünglich nach einem tödlichen Bahnhofsunfall in Novi Sad entstanden, weiteten sich zu einer breiten Oppositionsbewegung aus.\n\nDer Ausgang der Wahl wird in der gesamten Region aufmerksam verfolgt, da er als Signal für die Stärke zivilgesellschaftlicher Kräfte auf dem westlichen Balkan gewertet wird.",
+          "tag": "Demokratie Serbien",
+          "emoji": "🗳️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -49,25 +49,36 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "Fünf Risiken für die Weltwirtschaft 2027",
-          "zusammenfassung": "Trotz überraschend robuster Entwicklung im Jahr 2026, getragen vom KI-Investitionsboom, warnen Ökonomen vor einer Reihe ernsthafter Risiken für das kommende Jahr. Zu den Hauptgefahren zählen ein möglicher KI-Abschwung sowie klimatische Phänomene wie El Niño.",
-          "bedeutung": "Die Kombination aus technologischen, klimatischen und geopolitischen Risikofaktoren macht eine belastbare Prognose für 2027 außergewöhnlich schwierig.",
-          "hintergrund": "Die Weltwirtschaft hat 2026 besser abgeschnitten als von vielen Experten erwartet. Wesentlicher Treiber war eine Investitionswelle in künstliche Intelligenz, die Konsum und Beschäftigung in wichtigen Industrieländern stützte. Gleichzeitig blieben geopolitische Spannungen und Handelsunsicherheiten latent vorhanden.\n\nFür 2027 zeichnen Analysten ein deutlich komplexeres Bild: Ein abrupter Rückgang der KI-Investitionen könnte Wachstumstreiber entfallen lassen, während ein ausgeprägtes El-Niño-Ereignis Ernteausfälle und Lieferkettenprobleme auslösen könnte. Hinzu kommen mögliche geldpolitische Fehlentscheidungen und schwelende Handelskonflikte.",
-          "tag": "Konjunkturausblick",
+          "titel": "Fünf Risiken bedrohen die Weltwirtschaft 2027",
+          "zusammenfassung": "Ökonomen identifizieren für das kommende Jahr mehrere ernsthafte Bedrohungen für die globale Konjunktur, darunter einen möglichen KI-Investitionseinbruch und die Folgen des El-Niño-Wetterphänomens. Die Weltwirtschaft hatte 2026 trotz widriger Umstände eine erstaunliche Widerstandsfähigkeit gezeigt.",
+          "bedeutung": "Die Analyse liefert einen wichtigen Ausblick auf strukturelle Risiken, die Unternehmen, Märkte und politische Entscheidungsträger weltweit beschäftigen werden.",
+          "hintergrund": "Das Jahr 2026 stand im Zeichen massiver KI-Investitionen, die die Konjunktur in wichtigen Volkswirtschaften stützten. Gleichzeitig belasteten geopolitische Spannungen, Klimaextreme und geldpolitische Unsicherheiten das globale Wachstum.\n\nFür 2027 warnen Experten vor einer möglichen Korrektur der KI-Euphorie an den Kapitalmärkten sowie vor anhaltenden Klimafolgen durch El Niño, die Lieferketten, Ernährungssicherheit und Staatsfinanzen in Schwellen- und Entwicklungsländern unter Druck setzen könnten.",
+          "tag": "Weltwirtschaft 2027",
           "emoji": "🌐",
           "quelle": "The Guardian",
           "quelle_url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "Italiens Exitsteuer trifft Superreiche – und Meloni",
-          "zusammenfassung": "Die italienische Regierung unter Giorgia Meloni plant eine Steuer auf Kapitalgewinne für vermögende Personen, die das Land verlassen wollen. Das Vorhaben stößt auf erheblichen Widerstand und könnte Italiens Ruf als Steueroase für Wohlhabende beschädigen.",
-          "bedeutung": "Das Projekt zeigt, wie auch konservative Regierungen in Europa unter dem Druck wachsender Ungleichheitsdebatte steuerliche Umverteilung wagen – mit potenziell weitreichenden Folgen für Kapitalströme.",
-          "hintergrund": "Italien hatte in den vergangenen Jahren mit einer Pauschalsteuerregelung gezielt wohlhabende Ausländer und Rückkehrer angelockt. Dieser Status als steuerlich attraktiver Standort verschaffte dem Land Kapitalzuflüsse, die nun durch die neue Exitsteuer gefährdet sein könnten.\n\nMeloni steht innenpolitisch unter Druck: Einerseits fordert ein wachsender Teil der Bevölkerung eine stärkere Besteuerung von Reichen, andererseits riskiert sie, Investoren zu verprellen. Mit Blick auf die Parlamentswahl 2027 ist das ein politisch heikles Gleichgewicht, das über Italiens wirtschaftliche Attraktivität entscheiden könnte.",
-          "tag": "Steuerpolitik",
-          "emoji": "💰",
-          "quelle": "The Guardian",
-          "quelle_url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni"
+          "titel": "Boxing-Day-Umsätze brechen um elf Prozent ein",
+          "zusammenfassung": "Aktuelle Einzelhandelsdaten zeigen, dass die Besucherfrequenz in britischen Einkaufszentren am traditionellen Boxing Day deutlich unter dem Vorjahresniveau lag. Der Rückgang von elf Prozent setzt einen anhaltenden Trend zur Schwäche im stationären Einzelhandel fort.",
+          "bedeutung": "Der Einbruch ist ein Indikator für den strukturellen Wandel im Einzelhandel und das gedämpfte Konsumklima in einem der wichtigsten europäischen Märkte.",
+          "hintergrund": "Der Boxing Day gilt in Großbritannien als einer der umsatzstärksten Einkaufstage des Jahres. Der anhaltende Rückgang der Ladenbesuche spiegelt sowohl die Verlagerung in den Online-Handel als auch die Kaufzurückhaltung britischer Verbraucher angesichts hoher Lebenshaltungskosten wider.\n\nEinzelhändler reagieren mit veränderten Rabattstrategien und stärkerem Fokus auf digitale Kanäle, doch die strukturelle Herausforderung für den stationären Handel bleibt ungelöst.",
+          "tag": "Einzelhandel UK",
+          "emoji": "🛍️",
+          "quelle": "BBC",
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "wirtschaft-2",
+          "titel": "El-Niño-Hitzewelle in Bolivien fordert 13 Menschenleben",
+          "zusammenfassung": "Eine extreme Hitzewelle mit Temperaturen von bis zu 40 Grad Celsius hat in Bolivien mindestens 13 Menschen das Leben gekostet. Präsident Rodrigo Paz machte das Klimaphänomen El Niño für die außergewöhnlichen Bedingungen verantwortlich.",
+          "bedeutung": "Der Vorfall verdeutlicht, wie El Niño vulnerable Länder des Globalen Südens mit besonderer Härte trifft und humanitäre Krisen auslöst.",
+          "hintergrund": "El Niño beeinflusst das globale Klimasystem erheblich und führt in verschiedenen Weltregionen gleichzeitig zu gegensätzlichen Extremwetterereignissen – Dürren und Hitze auf der einen, Überschwemmungen und Erdrutsche auf der anderen Seite.\n\nBolivien, eines der ärmsten Länder Südamerikas, verfügt nur über begrenzte Kapazitäten zur Klimaanpassung. Die Häufung solcher Extremereignisse setzt die Regierung unter wachsenden Druck, Katastrophenschutz und Gesundheitsversorgung auszubauen.",
+          "tag": "Klimakrise",
+          "emoji": "🌡️",
+          "quelle": "BBC",
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -75,7 +86,30 @@
       "id": "boerse",
       "label": "Märkte & Börse",
       "emoji": "📈",
-      "stories": []
+      "stories": [
+        {
+          "id": "boerse-0",
+          "titel": "Trump attackiert Fed: 'Gefährlichster Feind der USA'",
+          "zusammenfassung": "US-Präsident Trump verschärfte seine Rhetorik gegenüber der Federal Reserve drastisch und bezeichnete die Notenbank als das größte und gefährlichste Risiko für sein Land – noch vor China oder Russland. Hintergrund ist sein anhaltender Druck auf die Fed, die Leitzinsen zu senken.",
+          "bedeutung": "Trumps Attacken auf die Zentralbankunabhängigkeit sind ein erhebliches Marktrisiko und könnten das Vertrauen internationaler Investoren in US-Staatsanleihen und den Dollar erschüttern.",
+          "hintergrund": "Die Unabhängigkeit der US-Notenbank gilt als Grundpfeiler der globalen Finanzstabilität. Trumps wiederholte öffentliche Forderungen nach Zinssenkungen und seine Angriffe auf Fed-Chef Powell haben an den Märkten bereits für Nervosität gesorgt.\n\nSollte der politische Druck die Geldpolitik tatsächlich beeinflussen, könnte dies die Inflationsbekämpfung untergraben und an den Anleihemärkten weltweit erhebliche Turbulenzen auslösen.",
+          "tag": "Fed Unabhängigkeit",
+          "emoji": "🏦",
+          "quelle": "CNBC",
+          "quelle_url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+        },
+        {
+          "id": "boerse-1",
+          "titel": "Japans Großbanken wetten Milliarden auf Indien",
+          "zusammenfassung": "Japanische Bankenkonzerne investieren in großem Stil in Indiens boomenden Kreditmarkt und positionieren sich damit als wichtige Akteure in der am schnellsten wachsenden großen Volkswirtschaft der Welt. Westliche Konkurrenten beobachten die Entwicklung bislang mit größerer Zurückhaltung.",
+          "bedeutung": "Das Engagement japanischer Banken signalisiert eine fundamentale Verschiebung globaler Kapitalflüsse in Richtung Südasien und könnte Indiens Finanzsektor nachhaltig transformieren.",
+          "hintergrund": "Indien verzeichnet seit Jahren ein robustes Wirtschaftswachstum, das eine steigende Nachfrage nach Krediten für Verbraucher, Unternehmen und Infrastruktur erzeugt. Japanische Banken, die im Heimatmarkt unter Niedrigzinsen und demografischem Druck leiden, suchen aktiv nach internationalen Wachstumsmärkten.\n\nDie Strategie birgt Risiken, darunter regulatorische Komplexität und Kreditqualitätsrisiken in einem schnell expandierenden Markt. Dennoch gilt das Engagement als wegweisend für die künftige Ausrichtung asiatischer Finanzkonzerne.",
+          "tag": "Indien Finanzmarkt",
+          "emoji": "💴",
+          "quelle": "CNBC",
+          "quelle_url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
+        }
+      ]
     }
   ]
 }
