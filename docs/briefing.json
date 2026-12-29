@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T02:56:19.259679+00:00",
-  "datum": "Montag, 28. Dezember 2026",
+  "generated_at": "2026-12-29T04:43:07.521378+00:00",
+  "datum": "Dienstag, 29. Dezember 2026",
   "ressorts": [
     {
       "id": "politik",
@@ -9,36 +9,36 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "Trump verweigert KI-Chip-Exportgesetz seine Unterschrift",
-          "zusammenfassung": "US-Präsident Trump lehnt ein Gesetz ab, das strenge Beschränkungen für den Export von KI-Chips vorsieht, und begründet dies mit möglichen Schäden für die amerikanisch-chinesischen Beziehungen. Er lässt das Gesetz dennoch in Kraft treten, ohne es aktiv zu unterzeichnen.",
-          "bedeutung": "Die Entscheidung beeinflusst das globale Rennen um KI-Halbleiter und signalisiert Trumps unorthodoxen Kurs zwischen Technologieschutz und diplomatischem Pragmatismus gegenüber Peking.",
-          "hintergrund": "Der Streit um KI-Chip-Exporte ist ein Kernstück des amerikanisch-chinesischen Technologiekonflikts. Restriktionen sollen verhindern, dass leistungsstarke Halbleiter in chinesische Militär- und KI-Systeme fließen – eine Politik, die unter Biden begonnen und seither verschärft wurde.\n\nTrumps Zurückhaltung deutet darauf hin, dass er wirtschaftliche und diplomatische Spielräume gegenüber China nicht durch legislative Fesseln einengen lassen will – ein Spannungsfeld, das die US-Technologiepolitik auch 2027 prägen dürfte.",
-          "tag": "KI-Exportkontrolle",
-          "emoji": "🖥️",
-          "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "politik-1",
-          "titel": "Ukraine setzt erstmals eigene Langstreckenraketen im Kriegseinsatz ein",
-          "zusammenfassung": "Präsident Selenskyj verkündete einen erfolgreichen Angriff auf russisches Territorium, bei dem ausschließlich ukrainisch produzierte ballistische und Marschflugkörper verwendet wurden. Das Land hat damit ein selbst gestecktes Ziel noch vor Jahresende 2026 erreicht.",
-          "bedeutung": "Der Einsatz eigener Raketen markiert einen bedeutsamen Schritt zur verteidigungsindustriellen Unabhängigkeit der Ukraine und verändert die strategische Dynamik des Krieges.",
-          "hintergrund": "Seit Beginn des russischen Angriffskriegs war die Ukraine weitgehend auf westliche Waffenlieferungen angewiesen. Der Aufbau einer eigenständigen Rüstungsproduktion galt daher als strategische Priorität, um die Abhängigkeit von politischen Entscheidungen der Partnerländer zu reduzieren.\n\nDer erfolgreiche Ersteinsatz heimischer Langstreckenwaffen dürfte die Verhandlungsposition Kyjiws stärken und zugleich in Moskau die Wahrnehmung schärfen, dass die Ukraine militärisch langfristig widerstandsfähig bleibt.",
+          "titel": "Ukraine setzt erstmals eigene Raketen erfolgreich ein",
+          "zusammenfassung": "Präsident Selenskyj verkündete, die Ukraine habe Russland mit ausschließlich inländisch entwickelten ballistischen Raketen und Marschflugkörpern angegriffen. Damit hat das Land ein strategisch wichtiges Ziel noch vor Jahresende erreicht.",
+          "bedeutung": "Die operative Nutzung selbst entwickelter ballistischer Raketen markiert einen Wendepunkt in Kyjiws Rüstungsautonomie und verändert die militärische Dynamik im Krieg.",
+          "hintergrund": "Seit Kriegsbeginn war die Ukraine in hohem Maße auf westliche Waffenlieferungen angewiesen. Die erfolgreiche Eigenentwicklung ballistischer Raketen stellt deshalb einen bedeutenden Schritt in Richtung strategischer Unabhängigkeit dar.\n\nDer Schritt dürfte sowohl innerhalb der Ukraine als auch bei Verbündeten die Debatte über künftige Rüstungskooperation und Technologietransfer neu beleben. Russland hat bislang nicht offiziell auf den Angriff reagiert.",
           "tag": "Ukraine-Krieg",
           "emoji": "🚀",
           "quelle": "BBC",
           "quelle_url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
         },
         {
-          "id": "politik-2",
-          "titel": "Serbiens Studierende triumphieren bei Präsidentschaftswahl",
-          "zusammenfassung": "Der von der studentischen Oppositionsbewegung unterstützte Kandidat Radomir Saičić hat laut vorläufigen Hochrechnungen die Präsidentschaftswahl mit überwältigender Mehrheit gewonnen. Die Bewegung sieht darin den Höhepunkt monatelanger Proteste gegen die bisherige Regierung.",
-          "bedeutung": "Der Wahlerfolg zeigt, dass zivilgesellschaftliche und studentische Mobilisierung auch in einem von Demokratiedefiziten geprägten Land politischen Wandel erzwingen kann.",
-          "hintergrund": "Serbien wurde in den vergangenen Jahren wiederholt für Einschränkungen der Pressefreiheit und demokratischer Standards kritisiert. Studentenproteste, die ursprünglich nach einem tödlichen Bahnhofsunfall in Novi Sad entstanden, weiteten sich zu einer breiten Oppositionsbewegung aus.\n\nDer Ausgang der Wahl wird in der gesamten Region aufmerksam verfolgt, da er als Signal für die Stärke zivilgesellschaftlicher Kräfte auf dem westlichen Balkan gewertet wird.",
-          "tag": "Demokratie Serbien",
-          "emoji": "🗳️",
+          "id": "politik-1",
+          "titel": "Trump verweigert KI-Chip-Exportgesetz seine Unterschrift",
+          "zusammenfassung": "Der US-Präsident lehnte es ab, ein Gesetz zu unterzeichnen, das strenge Beschränkungen für den Export amerikanischer KI-Chips vorsieht. Er begründete dies damit, dass solche Maßnahmen das Verhältnis zu China belasten würden, ließ das Gesetz aber ohne Veto passieren.",
+          "bedeutung": "Trumps Haltung beleuchtet den Zielkonflikt zwischen nationaler Technologiesicherheit und wirtschaftlichem Pragmatismus gegenüber China in einer geopolitisch hoch sensiblen Branche.",
+          "hintergrund": "Der Streit um KI-Chip-Exporte ist Teil des umfassenderen Technologiekonflikts zwischen den USA und China. Bisherige Restriktionen hatten bereits für erhebliche Spannungen im Halbleitersektor gesorgt und Verbündete in schwierige Positionen gebracht.\n\nDass Trump das Gesetz weder unterzeichnet noch per Veto stoppt, ist eine ungewöhnliche politische Geste, die Interpretationsspielraum lässt und sowohl Industrie als auch Diplomaten in Unsicherheit versetzt.",
+          "tag": "Technologiepolitik",
+          "emoji": "🤖",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "politik-2",
+          "titel": "Singapur klagt Firma in Nvidia-Chip-Schmuggel-Affäre an",
+          "zusammenfassung": "Singapur ist das erste Land, das offiziell strafrechtliche Schritte gegen das Unternehmen Megaspeed wegen mutmaßlichen Chip-Schmuggels einleitet. Der Fall wird zusätzlich durch Berichte über eine außereheliche Affäre eines ehemaligen Managers mit Nvidia-Chef Jensen Huang begleitet.",
+          "bedeutung": "Der Präzedenzfall zeigt, dass die illegale Umgehung von Halbleiter-Exportkontrollen zunehmend ins Visier von Strafverfolgungsbehörden gerät und weitreichende geopolitische Konsequenzen haben kann.",
+          "hintergrund": "Der globale Halbleitermarkt steht seit Jahren unter intensiver Beobachtung, nachdem westliche Staaten Exportbeschränkungen für Hochleistungschips verhängt haben. Schmuggelnetzwerke, die diese Kontrollen umgehen, gelten als ernsthafte Bedrohung für die Sicherheitsarchitektur der Technologiepolitik.\n\nDer Fall Megaspeed könnte als Signal an andere Akteure in der Region wirken und weitere Ermittlungen in Drittländern anstoßen. Nvidia selbst hat sich bislang nicht offiziell zu den Vorwürfen geäußert.",
+          "tag": "Chip-Schmuggel",
+          "emoji": "🔬",
+          "quelle": "BBC",
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -49,36 +49,36 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "Fünf Risiken bedrohen die Weltwirtschaft 2027",
-          "zusammenfassung": "Ökonomen identifizieren für das kommende Jahr mehrere ernsthafte Bedrohungen für die globale Konjunktur, darunter einen möglichen KI-Investitionseinbruch und die Folgen des El-Niño-Wetterphänomens. Die Weltwirtschaft hatte 2026 trotz widriger Umstände eine erstaunliche Widerstandsfähigkeit gezeigt.",
-          "bedeutung": "Die Analyse liefert einen wichtigen Ausblick auf strukturelle Risiken, die Unternehmen, Märkte und politische Entscheidungsträger weltweit beschäftigen werden.",
-          "hintergrund": "Das Jahr 2026 stand im Zeichen massiver KI-Investitionen, die die Konjunktur in wichtigen Volkswirtschaften stützten. Gleichzeitig belasteten geopolitische Spannungen, Klimaextreme und geldpolitische Unsicherheiten das globale Wachstum.\n\nFür 2027 warnen Experten vor einer möglichen Korrektur der KI-Euphorie an den Kapitalmärkten sowie vor anhaltenden Klimafolgen durch El Niño, die Lieferketten, Ernährungssicherheit und Staatsfinanzen in Schwellen- und Entwicklungsländern unter Druck setzen könnten.",
-          "tag": "Weltwirtschaft 2027",
-          "emoji": "🌐",
-          "quelle": "The Guardian",
-          "quelle_url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+          "titel": "Japans Großbanken wetten Milliarden auf Indiens Kreditboom",
+          "zusammenfassung": "Führende japanische Bankenkonzerne investieren Milliardensummen in den indischen Kreditmarkt und setzen damit auf das anhaltende Wirtschaftswachstum des Landes. Westliche Finanzinstitute beobachten die Entwicklung hingegen noch zurückhaltend.",
+          "bedeutung": "Das massive Engagement japanischer Banken unterstreicht Indiens wachsende Rolle als globaler Investitionsmagnet und könnte die internationalen Kapitalströme in Asien neu ausrichten.",
+          "hintergrund": "Indien verzeichnet seit Jahren robuste Wachstumsraten und eine rapide wachsende Mittelschicht, was die Nachfrage nach Krediten und Finanzprodukten stark antreibt. Für japanische Banken, die im Heimatmarkt mit Niedrigzinsen und einer alternden Bevölkerung kämpfen, bietet der indische Markt attraktive Renditeaussichten.\n\nDie Strategie birgt jedoch Risiken: Regulatorische Komplexität, Währungsvolatilität und strukturelle Schwächen im indischen Bankensystem stellen Hürden dar, die westliche Konkurrenten bislang zur Vorsicht veranlasst haben.",
+          "tag": "Asien-Finanzen",
+          "emoji": "🏦",
+          "quelle": "CNBC",
+          "quelle_url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "Boxing-Day-Umsätze brechen um elf Prozent ein",
-          "zusammenfassung": "Aktuelle Einzelhandelsdaten zeigen, dass die Besucherfrequenz in britischen Einkaufszentren am traditionellen Boxing Day deutlich unter dem Vorjahresniveau lag. Der Rückgang von elf Prozent setzt einen anhaltenden Trend zur Schwäche im stationären Einzelhandel fort.",
-          "bedeutung": "Der Einbruch ist ein Indikator für den strukturellen Wandel im Einzelhandel und das gedämpfte Konsumklima in einem der wichtigsten europäischen Märkte.",
-          "hintergrund": "Der Boxing Day gilt in Großbritannien als einer der umsatzstärksten Einkaufstage des Jahres. Der anhaltende Rückgang der Ladenbesuche spiegelt sowohl die Verlagerung in den Online-Handel als auch die Kaufzurückhaltung britischer Verbraucher angesichts hoher Lebenshaltungskosten wider.\n\nEinzelhändler reagieren mit veränderten Rabattstrategien und stärkerem Fokus auf digitale Kanäle, doch die strukturelle Herausforderung für den stationären Handel bleibt ungelöst.",
-          "tag": "Einzelhandel UK",
-          "emoji": "🛍️",
+          "titel": "Himalaya-Region: Rekordfälle lösen Lawinengefahr aus",
+          "zusammenfassung": "Ungewöhnlich starke Schneefälle und Regenfälle im Himalaya haben eine erhöhte Gefahr durch Lawinen und Erdrutsche ausgelöst. Binnen 48 Stunden kamen mindestens zwölf Menschen ums Leben, Experten machen El Niño für die extremen Niederschläge verantwortlich.",
+          "bedeutung": "Die Häufung von Extremwetterereignissen im Himalaya gefährdet Millionen von Menschen und verdeutlicht die zunehmend destabilisierende Wirkung des El-Niño-Phänomens auf ganze Regionen.",
+          "hintergrund": "Der Himalaya gilt als besonders sensibles Ökosystem, das auf klimatische Schwankungen extrem reagiert. El Niño verändert Niederschlagsmuster weltweit und trifft Bergregionen mit besonderer Wucht, da dort die Infrastruktur für Extremereignisse kaum ausgelegt ist.\n\nAuch in Bolivien meldete Präsident Rodrigo Paz zeitgleich mindestens 13 Hitzetote infolge eines El-Niño-bedingten Hitzewelle – ein weiteres Zeichen, dass das Klimaphänomen 2026 globale Spuren hinterlässt.",
+          "tag": "Klimaextreme",
+          "emoji": "🏔️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-2",
-          "titel": "El-Niño-Hitzewelle in Bolivien fordert 13 Menschenleben",
-          "zusammenfassung": "Eine extreme Hitzewelle mit Temperaturen von bis zu 40 Grad Celsius hat in Bolivien mindestens 13 Menschen das Leben gekostet. Präsident Rodrigo Paz machte das Klimaphänomen El Niño für die außergewöhnlichen Bedingungen verantwortlich.",
-          "bedeutung": "Der Vorfall verdeutlicht, wie El Niño vulnerable Länder des Globalen Südens mit besonderer Härte trifft und humanitäre Krisen auslöst.",
-          "hintergrund": "El Niño beeinflusst das globale Klimasystem erheblich und führt in verschiedenen Weltregionen gleichzeitig zu gegensätzlichen Extremwetterereignissen – Dürren und Hitze auf der einen, Überschwemmungen und Erdrutsche auf der anderen Seite.\n\nBolivien, eines der ärmsten Länder Südamerikas, verfügt nur über begrenzte Kapazitäten zur Klimaanpassung. Die Häufung solcher Extremereignisse setzt die Regierung unter wachsenden Druck, Katastrophenschutz und Gesundheitsversorgung auszubauen.",
-          "tag": "Klimakrise",
-          "emoji": "🌡️",
+          "titel": "21 Tote bei Konzert-Massenpanik in Kamerun",
+          "zusammenfassung": "Bei einem Konzert im Militärstadion Ngoa-Ekelle in Kamerun starben 21 Menschen nach einem Gedränge am Eingang. Die Veranstaltung war massiv überfüllt, da weit mehr Besucher erschienen als die Kapazität erlaubte.",
+          "bedeutung": "Das Unglück wirft ein Schlaglicht auf wiederkehrende Mängel im Veranstaltungsmanagement in Ländern mit begrenzter Infrastruktur und gefährdet das öffentliche Vertrauen in Großveranstaltungen.",
+          "hintergrund": "Massenveranstaltungen ohne ausreichende Sicherheits- und Kapazitätskontrollen haben in der Vergangenheit weltweit zu Tragödien geführt. Besonders in Ländern mit schwachen Regulierungsstrukturen fehlt es häufig an verbindlichen Vorgaben für Einlassmanagement und Notfallplänen.\n\nDie kamerunischen Behörden haben Organisatoren des Konzerts festgenommen. Internationale Menschenrechtsorganisationen fordern eine transparente Aufarbeitung des Vorfalls.",
+          "tag": "Massenpanik",
+          "emoji": "🎵",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -89,25 +89,36 @@
       "stories": [
         {
           "id": "boerse-0",
-          "titel": "Trump attackiert Fed: 'Gefährlichster Feind der USA'",
-          "zusammenfassung": "US-Präsident Trump verschärfte seine Rhetorik gegenüber der Federal Reserve drastisch und bezeichnete die Notenbank als das größte und gefährlichste Risiko für sein Land – noch vor China oder Russland. Hintergrund ist sein anhaltender Druck auf die Fed, die Leitzinsen zu senken.",
-          "bedeutung": "Trumps Attacken auf die Zentralbankunabhängigkeit sind ein erhebliches Marktrisiko und könnten das Vertrauen internationaler Investoren in US-Staatsanleihen und den Dollar erschüttern.",
-          "hintergrund": "Die Unabhängigkeit der US-Notenbank gilt als Grundpfeiler der globalen Finanzstabilität. Trumps wiederholte öffentliche Forderungen nach Zinssenkungen und seine Angriffe auf Fed-Chef Powell haben an den Märkten bereits für Nervosität gesorgt.\n\nSollte der politische Druck die Geldpolitik tatsächlich beeinflussen, könnte dies die Inflationsbekämpfung untergraben und an den Anleihemärkten weltweit erhebliche Turbulenzen auslösen.",
-          "tag": "Fed Unabhängigkeit",
-          "emoji": "🏦",
+          "titel": "Trump nennt Fed gefährlichsten Feind der USA",
+          "zusammenfassung": "US-Präsident Trump verschärfte seinen verbalen Angriff auf die Federal Reserve und bezeichnete die Notenbank als die größte und gefährlichste Bedrohung für das Land – noch vor China oder Russland. Er forderte erneut deutliche Zinssenkungen.",
+          "bedeutung": "Trumps Frontalangriff auf die Unabhängigkeit der Fed erhöht den politischen Druck auf die Geldpolitik und erzeugt an den Märkten Unsicherheit über die künftige Zinsentwicklung in den USA.",
+          "hintergrund": "Die Spannungen zwischen dem Weißen Haus und der Federal Reserve haben sich über das vergangene Jahr hinweg kontinuierlich aufgebaut. Während die Fed an ihrer auf Preisstabilität ausgerichteten Politik festhält, drängt Trump auf günstigere Kreditbedingungen zur Stützung der Konjunktur.\n\nAn den Finanzmärkten wird Trumps Rhetorik zunehmend als systemisches Risiko wahrgenommen: Eine politisch beeinflusste Geldpolitik könnte das Vertrauen internationaler Investoren in US-Staatsanleihen und den Dollar langfristig erschüttern.",
+          "tag": "Fed-Konflikt",
+          "emoji": "🏛️",
           "quelle": "CNBC",
           "quelle_url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
         },
         {
           "id": "boerse-1",
-          "titel": "Japans Großbanken wetten Milliarden auf Indien",
-          "zusammenfassung": "Japanische Bankenkonzerne investieren in großem Stil in Indiens boomenden Kreditmarkt und positionieren sich damit als wichtige Akteure in der am schnellsten wachsenden großen Volkswirtschaft der Welt. Westliche Konkurrenten beobachten die Entwicklung bislang mit größerer Zurückhaltung.",
-          "bedeutung": "Das Engagement japanischer Banken signalisiert eine fundamentale Verschiebung globaler Kapitalflüsse in Richtung Südasien und könnte Indiens Finanzsektor nachhaltig transformieren.",
-          "hintergrund": "Indien verzeichnet seit Jahren ein robustes Wirtschaftswachstum, das eine steigende Nachfrage nach Krediten für Verbraucher, Unternehmen und Infrastruktur erzeugt. Japanische Banken, die im Heimatmarkt unter Niedrigzinsen und demografischem Druck leiden, suchen aktiv nach internationalen Wachstumsmärkten.\n\nDie Strategie birgt Risiken, darunter regulatorische Komplexität und Kreditqualitätsrisiken in einem schnell expandierenden Markt. Dennoch gilt das Engagement als wegweisend für die künftige Ausrichtung asiatischer Finanzkonzerne.",
-          "tag": "Indien Finanzmarkt",
-          "emoji": "💴",
+          "titel": "KI-Boom und Ölschocks: Das turbulente Börsenjahr 2026",
+          "zusammenfassung": "Sechs Schlüsselindikatoren zeichnen ein volatiles Börsenjahr nach, das von einem rekordverdächtigen Aktienaufschwung, einem turbulenten KI-Handel, massiven Ölpreisschocks und einer geldpolitischen Kehrtwende geprägt wurde. Das Risikoappetit der Investoren wurde 2026 auf eine harte Probe gestellt.",
+          "bedeutung": "Die Bilanz des Börsenjahres 2026 zeigt strukturelle Verschiebungen in der globalen Kapitalalokation, die weit über kurzfristige Marktbewegungen hinausgehen.",
+          "hintergrund": "Besonders der KI-Sektor sorgte 2026 für extreme Ausschläge: Anfangs trieben Euphorie und Rekordbewertungen die Kurse, bevor eine Korrektur und regulatorische Debatten für Ernüchterung sorgten. Ölinvestoren mussten gleichzeitig mit unvorhergesehenen geopolitischen Schocks umgehen, die die Rohstoffmärkte destabilisierten.\n\nDie Zinswende mehrerer Notenbanken – allen voran die Kursänderung der Federal Reserve – veränderte die Bewertungsgrundlagen für Anleihen und Aktien grundlegend. Für 2027 blicken Analysten auf einen Markt, der zwischen technologischem Optimismus und makroökonomischer Unsicherheit balanciert.",
+          "tag": "Jahresbilanz",
+          "emoji": "📊",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
+        },
+        {
+          "id": "boerse-2",
+          "titel": "Südkoreas KI-Boom verändert Halbleiterbranche grundlegend",
+          "zusammenfassung": "Südkoreas aufstrebende Künstliche-Intelligenz-Industrie hat 2026 den Kospi-Index beflügelt und tiefe Spuren im Alltag hinterlassen – von gestiegenen Löhnen für Chip-Fachkräfte bis hin zu veränderten Studiengängen und KI-durchdrungenem Popkulturgeschäft. Die Transformation erfasst Wirtschaft und Gesellschaft gleichermaßen.",
+          "bedeutung": "Südkoreas Erfahrungen zeigen exemplarisch, wie ein KI-getriebener Technologieboom ganze Volkswirtschaften strukturell umprägen kann – mit Signalwirkung für andere Schwellenländer.",
+          "hintergrund": "Der südkoreanische Halbleitersektor, angeführt von Konzernen wie Samsung und SK Hynix, profitierte massiv von der globalen Nachfrage nach KI-Chips. Dies schlug sich 2026 unmittelbar in Börsenkursen, Lohnentwicklungen und Bildungsentscheidungen nieder.\n\nGleichzeitig warnen Ökonomen vor einer zu einseitigen Abhängigkeit von der KI-Nachfrage: Sollte der globale Investitionsboom im KI-Bereich abflauen, könnte die südkoreanische Wirtschaft überproportional getroffen werden.",
+          "tag": "KI-Wirtschaft",
+          "emoji": "🇰🇷",
+          "quelle": "CNBC",
+          "quelle_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
         }
       ]
     }
