@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T03:35:12.169504+00:00",
-  "datum": "Mittwoch, 30. Dezember 2026",
+  "generated_at": "2026-12-31T03:45:20.521166+00:00",
+  "datum": "Donnerstag, 31. Dezember 2026",
   "ressorts": [
     {
       "id": "politik",
@@ -9,36 +9,36 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "USA verteidigen Kuba-Angriff trotz weltweiter Kritik",
-          "zusammenfassung": "Beim Notfalltreffen des UN-Sicherheitsrats verteidigten die Vereinigten Staaten ihren Militärschlag auf einen Hafen in Havanna gegen scharfe Verurteilungen aus Russland und China. UN-Generalsekretär Guterres warf Washington einen Verstoß gegen das Völkerrecht vor.",
-          "bedeutung": "Der erste direkte US-Militärschlag auf kubanischem Boden seit Jahrzehnten könnte die geopolitische Ordnung auf der westlichen Hemisphäre und die transatlantischen Beziehungen grundlegend erschüttern.",
-          "hintergrund": "Die USA begründeten die Aktion mit angeblichen nationalen Sicherheitsinteressen, stießen damit jedoch selbst bei engen Verbündeten in Europa auf Zurückhaltung. Die Notfallsitzung des UN-Sicherheitsrats machte das wachsende diplomatische Unbehagen gegenüber Washington sichtbar.\n\nChina und Russland nutzten das Treffen, um die USA gezielt zu isolieren. Für die Trump-Administration ist es ein früher außenpolitischer Stresstest, der Fragen über die künftige Rolle Amerikas im multilateralen System aufwirft.",
-          "tag": "Kuba-Krise",
-          "emoji": "🛳️",
+          "titel": "Ukraine-Russland-Waffenruhe zum Jahreswechsel in Kraft",
+          "zusammenfassung": "Eine zweite 48-stündige Feuerpause zwischen Russland und der Ukraine ist zum Jahreswechsel in Kraft getreten und soll bis zum Abend des 1. Januar andauern. Vorangegangen waren schwere Angriffe beider Seiten in den Tagen zuvor.",
+          "bedeutung": "Die fragile Waffenruhe ist ein seltenes Signal der Deeskalation in einem Krieg, der seit fast fünf Jahren Europa und die Weltpolitik dominiert.",
+          "hintergrund": "Der Waffenstillstand folgt einem Muster kurzer humanitärer Pausen, die in der Vergangenheit selten zu dauerhafter Ruhe geführt haben. Beide Seiten haben die jeweils andere für Verstöße während der ersten Feuerpause verantwortlich gemacht.\n\nDie internationale Gemeinschaft beobachtet den Jahreswechsel an der Front mit Skepsis. Diplomaten in Brüssel und Washington werten die Pause weniger als Friedenssignal denn als taktische Verschnaufpause – echte Verhandlungen sind derzeit nicht in Sicht.",
+          "tag": "Ukraine-Krieg",
+          "emoji": "🕊️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-1",
-          "titel": "Kuba-Schlag treibt Keil zwischen USA und Europa",
-          "zusammenfassung": "Der US-Angriff auf Kuba hat die Spannungen zwischen Washington und seinen europäischen Verbündeten spürbar verschärft. Beim UN-Notfalltreffen wich Europa erkennbar von der amerikanischen Position ab, was Beobachter als seltene öffentliche Distanzierung werten.",
-          "bedeutung": "Die transatlantische Einheit, die als Fundament westlicher Außenpolitik gilt, steht unter zunehmendem Druck – mit langfristigen Folgen für NATO und globale Sicherheitsarchitektur.",
-          "hintergrund": "Europäische Regierungen, die auf regelbasierte internationale Ordnung pochen, sehen sich durch das unilaterale Vorgehen der USA in eine schwierige Lage gedrängt. Anders als in früheren Krisen hielten sich westliche Verbündete diesmal mit Solidaritätsbekundungen auffällig zurück.\n\nDie Entwicklung reiht sich in ein Muster wachsender Verstimmungen zwischen der Trump-Administration und europäischen Hauptstädten ein und könnte die Reformdebatte über eine stärker eigenständige europäische Sicherheitspolitik neu befeuern.",
-          "tag": "Transatlantik",
-          "emoji": "🌍",
+          "titel": "Über 30 Christen in Mosambik geköpft",
+          "zusammenfassung": "Ein Bischof berichtet, dass in Mosambik mehr als 30 Christen brutal ermordet und geköpft wurden. Die Anschläge haben international scharfe Verurteilungen ausgelöst.",
+          "bedeutung": "Die Gewalt im Norden Mosambiks verschärft eine seit Jahren anhaltende humanitäre Krise und verdeutlicht die wachsende Bedrohung durch islamistischen Extremismus im südlichen Afrika.",
+          "hintergrund": "Die Provinz Cabo Delgado im Norden Mosambiks ist seit 2017 Schauplatz eines jihadistischen Aufstands, dem nach UN-Angaben bereits Tausende Menschen zum Opfer gefallen sind und der über eine Million zur Flucht gezwungen hat. Trotz internationaler Militärhilfe, unter anderem durch ruandische Truppen und die EU, bleibt die Lage instabil.\n\nDie jüngsten Angriffe auf christliche Gemeinschaften werfen Fragen nach dem Schutz religiöser Minderheiten in der Region auf und könnten den Druck auf westliche Regierungen erhöhen, ihr Engagement in der Region neu zu bewerten.",
+          "tag": "Mosambik",
+          "emoji": "🕯️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "politik-2",
-          "titel": "US-Demokraten drohen Trump mit Kürzung der Militärmittel",
-          "zusammenfassung": "Führende Demokraten im Kongress sind unzufrieden mit den offiziellen Begründungen der Trump-Regierung für den Militärschlag auf Kuba und drohen nun mit einer Einschränkung der Kriegsbefugnisse. Konkret brachten sie Gesetzentwürfe ins Spiel, die Trumps militärischen Handlungsspielraum künftig beschneiden sollen.",
-          "bedeutung": "Der innenpolitische Widerstand könnte Trumps außenpolitische Handlungsfreiheit beschränken und eine Verfassungsdebatte über die Kriegsbefugnisse des Präsidenten auslösen.",
-          "hintergrund": "Der War Powers Act verpflichtet die Exekutive eigentlich zur Konsultation des Kongresses vor Militäreinsätzen im Ausland. Demokraten werfen der Trump-Administration vor, diesen verfassungsrechtlichen Rahmen bewusst zu umgehen.\n\nSollte der Kongress tatsächlich Haushaltsmittel einfrieren oder neue Beschränkungen verabschieden, wäre dies ein ungewöhnlich scharfes Instrument der Legislative gegenüber einem republikanischen Präsidenten – und ein Signal, dass die Kuba-Frage auch innenpolitisch eskaliert.",
-          "tag": "Kriegsbefugnisse",
-          "emoji": "🏛️",
+          "titel": "Kuba trotzt den USA nach Angriff auf Havanna",
+          "zusammenfassung": "Kubas Präsident Miguel Díaz-Canel hat nach einem US-Militärangriff auf eine Werft in Havanna eine kämpferische Haltung gegenüber Washington eingenommen. Er betonte, das Land werde sich dem amerikanischen Druck nicht beugen.",
+          "bedeutung": "Der Militärangriff auf kubanisches Staatsgebiet markiert eine dramatische Eskalation im Verhältnis zwischen den USA und Kuba und birgt Sprengstoff für die gesamte Region.",
+          "hintergrund": "Der US-Angriff auf die Werft in Havanna stellt den gravierendsten direkten militärischen Vorfall zwischen beiden Ländern seit Jahrzehnten dar. Hintergrund sind offenbar Vorwürfe, Kuba unterstütze Drittstaaten mit militärischer Infrastruktur – Details bleiben von Washington weitgehend unter Verschluss.\n\nDie Reaktionen in Lateinamerika sind gespalten: Während mehrere Regierungen die USA scharf kritisieren, halten sich traditionelle US-Verbündete bedeckt. In Washington debattieren Teile der Republikanischen Partei, ob der Schritt außenpolitisch klug war – gerade mit Blick auf die Präsidentschaftswahl 2028.",
+          "tag": "USA–Kuba",
+          "emoji": "🇨🇺",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -49,36 +49,36 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "Trump verweigert Unterschrift unter KI-Chip-Exportgesetz",
-          "zusammenfassung": "Präsident Trump lehnte es ab, ein Gesetz zu unterzeichnen, das strenge Ausfuhrbeschränkungen für fortschrittliche KI-Chips vorsieht. Er begründete seine Haltung damit, das Gesetz würde die wirtschaftliche Beziehung zu China beschädigen, ließ es aber ohne sein Veto passieren.",
-          "bedeutung": "Die Entscheidung beeinflusst direkt den globalen Wettbewerb um KI-Technologie und könnte die Lieferketten für Hochleistungshalbleiter neu ordnen.",
-          "hintergrund": "Der Chip-Export ist zum zentralen Schauplatz des amerikanisch-chinesischen Technologiestreits geworden. Restriktionen sollten verhindern, dass modernste Rechenkapazitäten in chinesische KI-Entwicklung fließen – ein Ziel, das Trump nun erkennbar geringer gewichtet als stabile Handelsbeziehungen.\n\nIndustrievertreter und Sicherheitsexperten sind tief gespalten: Während Tech-Konzerne auf offene Märkte drängen, warnen Geheimdienstberater vor technologischem Wissenstransfer. Trumps Zickzack-Kurs lässt Investoren und Handelspartner gleichermaßen im Ungewissen.",
-          "tag": "KI-Chips",
-          "emoji": "🖥️",
-          "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+          "titel": "US-Wirtschaft 2026: Rekordspritpreise und KI-Boom",
+          "zusammenfassung": "Das Jahr 2026 war für die amerikanische Wirtschaft ein Wechselbad der Gefühle: Rekordhohe Benzinpreise, anhaltende Inflation und die zwei größten Börsengänge der Geschichte prägten das Bild. Triebfeder der Kapitalmarkt-Euphorie war vor allem der KI-Sektor.",
+          "bedeutung": "Die Entwicklungen zeigen, wie stark geopolitische Risiken und technologische Umbrüche gleichzeitig auf eine Volkswirtschaft wirken können – mit globaler Strahlkraft.",
+          "hintergrund": "Steigende Energiekosten, ausgelöst durch den anhaltenden Konflikt im Nahen Osten, belasteten US-Verbraucher das gesamte Jahr über. Gleichzeitig zogen massive Investitionen in künstliche Intelligenz die Börsenkurse nach oben und erzeugten ein gespaltenes wirtschaftliches Bild.\n\nÖkonomen warnen, dass die Schere zwischen einem boomenden Tech-Sektor und einem unter Alltagskosten leidenden Mittelstand langfristig politische und soziale Risiken birgt. Die US-Notenbank steht vor der schwierigen Aufgabe, Wachstum zu stützen, ohne die Inflation weiter anzuheizen.",
+          "tag": "US-Konjunktur",
+          "emoji": "📊",
+          "quelle": "The Guardian",
+          "quelle_url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "Singapur klagt Firma wegen Nvidia-Chip-Schmuggels an",
-          "zusammenfassung": "Singapur hat als erstes Land weltweit rechtliche Schritte gegen das Unternehmen Megaspeed eingeleitet, dem illegaler Handel mit Nvidia-Hochleistungschips vorgeworfen wird. Der Fall wird durch mutmaßliche persönliche Verbindungen eines Ex-Managers zu Nvidia-Chef Jensen Huang zusätzlich belastet.",
-          "bedeutung": "Der Fall zeigt, wie der globale Wettbewerb um KI-Hardware organisierte Schmuggelnetzwerke hervorbringt und regulatorischen Druck auf den gesamten Halbleitermarkt erzeugt.",
-          "hintergrund": "Hintergrund ist das globale Embargo gegen den Export bestimmter Hochleistungschips, das insbesondere Lieferungen in Länder wie China einschränkt. Schwarzmärkte für Nvidia-GPUs haben sich in den vergangenen Monaten zu einem ernsthaften Compliance-Problem für die gesamte Branche entwickelt.\n\nFür Singapur, das sich als regulierungsfreundlicher Tech-Hub positioniert, ist die Strafverfolgung auch ein Signal an internationale Investoren: Das Finanzzentrum duldet keine Umgehung von Sanktionsregimen, selbst wenn hochrangige Namen im Spiel sind.",
-          "tag": "Chip-Schmuggel",
-          "emoji": "🔬",
-          "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+          "titel": "Gericht: Trump verletzt Verfassung mit Truth-Social-Börsendienst",
+          "zusammenfassung": "Ein US-Bundesrichter hat festgestellt, dass Präsident Trump wahrscheinlich gegen die Verfassung verstößt, indem er Finanzfirmen gegen Bezahlung frühzeitigen Zugang zu kursrelevanten Mitteilungen auf seiner Plattform Truth Social gewährt. Für monatlich 100.000 Dollar erhielten zahlende Kunden Informationen früher als die breite Öffentlichkeit.",
+          "bedeutung": "Das Urteil berührt zentrale Fragen zu Marktgerechtigkeit, Korruption und der Machtstellung eines amtierenden Präsidenten gegenüber Kapitalmärkten.",
+          "hintergrund": "Der Richterspruch ist nicht das erste Mal, dass Trumps Kommunikationsverhalten auf Truth Social rechtliche Fragen aufwirft. Kritiker sehen in dem bezahlten Dienst eine Form von Insiderhandel auf höchster politischer Ebene, die den Grundsatz fairer Märkte untergräbt.\n\nDas Weiße Haus wies die Einschätzung des Gerichts zurück. Für die US-Börsenaufsicht SEC entsteht Druck, in einem politisch hochsensiblen Umfeld tätig zu werden – ein Schritt, der als Konfrontation mit der Exekutive gewertet werden könnte.",
+          "tag": "Trump",
+          "emoji": "⚖️",
+          "quelle": "The Guardian",
+          "quelle_url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
         },
         {
           "id": "wirtschaft-2",
-          "titel": "Google meldet Diebstahl sensibler KI-Codes durch Hackerangriff",
-          "zusammenfassung": "Google hat bekanntgegeben, dass beim einem Cyberangriff über die Weihnachtstage hochentwickelter Quellcode für künstliche Intelligenz entwendet wurde. Der Vorfall reiht sich in eine Serie von Cyberangriffen ein, die Experten mit dem rasanten Aufstieg leistungsfähiger KI-Systeme in Verbindung bringen.",
-          "bedeutung": "Der Diebstahl proprietären KI-Codes beim weltgrößten Suchmaschinenbetreiber verdeutlicht, dass technologischer Vorsprung im KI-Rennen zur Zielscheibe staatlicher und krimineller Akteure wird.",
-          "hintergrund": "Fortschrittliche KI-Modelle gelten inzwischen als strategische Ressource – vergleichbar mit Rüstungsgeheimnissen oder Energiepatenten. Der Angriff auf Google deutet darauf hin, dass Akteure bereit sind, erhebliche Ressourcen einzusetzen, um sich Zugang zu proprietären Entwicklungen zu verschaffen.\n\nFür die Tech-Branche wirft der Vorfall fundamentale Fragen zur Sicherheitsarchitektur auf: Wenn selbst der weltgrößte Datenkonzern verwundbar ist, dürfte der Druck auf Regulierer und Unternehmen wachsen, verbindliche Sicherheitsstandards für KI-Infrastruktur durchzusetzen.",
-          "tag": "Cybersicherheit",
+          "titel": "Hacker stehlen Code von Googles Gemini-KI-Modellen",
+          "zusammenfassung": "Unbekannte Angreifer haben sich Zugang zu Quellcode zweier Gemini-KI-Modelle von Google verschafft, indem sie gestohlene Mitarbeiter-Zugangsdaten nutzten. Der Konzern bestätigte den Vorfall und leitete eine Untersuchung ein.",
+          "bedeutung": "Der Diebstahl hochsensiblen KI-Codes eines der führenden Technologiekonzerne der Welt verdeutlicht die wachsende Gefährdung geistigen Eigentums durch staatlich gesteuerte oder kriminelle Hacker.",
+          "hintergrund": "Google gehört zu den wenigen Unternehmen, die an der globalen Spitze der KI-Entwicklung stehen. Der Zugriff auf Modell-Architekturen wie die der Gemini-Familie könnte Konkurrenten oder staatlichen Akteuren erhebliche Vorteile verschaffen.\n\nDer Vorfall reiht sich in eine Serie hochkarätiger Cyberangriffe auf Tech-Konzerne ein und dürfte die Debatte über Regulierung und Sicherheitsstandards in der KI-Branche neu befeuern. Experten fordern seit Längerem verpflichtende Sicherheitsaudits für KI-Entwicklungsprozesse.",
+          "tag": "KI-Sicherheit",
           "emoji": "🔐",
-          "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+          "quelle": "The Guardian",
+          "quelle_url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
         }
       ]
     },
@@ -89,36 +89,36 @@
       "stories": [
         {
           "id": "boerse-0",
-          "titel": "Trump nennt US-Notenbank gefährlichsten Feind der Nation",
-          "zusammenfassung": "Präsident Trump hat die Federal Reserve als die größte Bedrohung für die Vereinigten Staaten bezeichnet und abermals lautstark niedrigere Leitzinsen gefordert. Seine Aussagen übertreffen frühere Attacken auf die Notenbank an Schärfe deutlich.",
-          "bedeutung": "Offen Druck auf eine unabhängige Zentralbank von höchster Regierungsebene erschüttert das Vertrauen in institutionelle Stabilität und kann Währungs- sowie Anleihemärkte unmittelbar bewegen.",
-          "hintergrund": "Trumps Auseinandersetzung mit der Federal Reserve und ihrem Vorsitzenden Jerome Powell hat eine lange Geschichte, eskaliert aber zum Jahresende auf eine neue Stufe. Notenbankunabhängigkeit gilt Ökonomen als unverzichtbar für glaubwürdige Geldpolitik und stabile Inflation.\n\nAn den Märkten reagierten Anleihen und der Dollar nervös auf die Äußerungen. Eine politisch erzwungene Zinssenkung würde zwar kurzfristig Risikomärkte stützen, könnte aber Inflationserwartungen entfesseln und langfristig teurer werden – ein klassisches Dilemma zwischen politischem Kurzfristinteresse und geldpolitischer Glaubwürdigkeit.",
-          "tag": "Fed-Konflikt",
-          "emoji": "📉",
+          "titel": "Fed-Protokoll: Weitere Zinserhöhungen klar signalisiert",
+          "zusammenfassung": "Die veröffentlichten Sitzungsminuten der US-Notenbank vom Dezember zeigen, dass eine Mehrheit der Fed-Mitglieder weitere Zinserhöhungen für notwendig hält. Einige Mitglieder sind sogar offen für größere Zinsschritte als bisher erwartet.",
+          "bedeutung": "Das Signal der Fed setzt globale Aktien- und Anleihemärkte unter Druck und hat weitreichende Konsequenzen für Kapitalkosten, Währungen und Schwellenländer weltweit.",
+          "hintergrund": "Die Notenbank agiert in einem schwierigen Umfeld: Die Inflation ist zwar gesunken, bleibt aber über dem Zielwert von zwei Prozent, während der Arbeitsmarkt trotz Gegenwind robust erscheint. Einige Mitglieder plädierten in der Dezember-Sitzung dafür, schneller vorzugehen, um die Preisstabilität zu sichern.\n\nFür Investoren bedeutet das Protokoll eine Neubewertung der Zinserwartungen für 2027. Besonders Wachstumstitel und Emerging Markets, die von niedrigen US-Zinsen profitiert hatten, dürften unter erneutem Verkaufsdruck geraten.",
+          "tag": "Zinspolitik",
+          "emoji": "🏦",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
         },
         {
           "id": "boerse-1",
-          "titel": "KI-Boom und Ölschocks: Das Börsenjahr 2026 in sechs Trends",
-          "zusammenfassung": "Rekordrallys an Aktienmärkten, ein turbulenter KI-Handel, Angebotsschocks am Ölmarkt und eine Zinswende prägten das Börsenjahr 2026. Anleger mussten ihre Risikobereitschaft mehrfach grundlegend neu kalibrieren.",
-          "bedeutung": "Eine Jahresrückschau auf Marktdynamiken hilft Investoren, strukturelle Verschiebungen zu erkennen, die auch 2027 die Portfolioallokation bestimmen werden.",
-          "hintergrund": "Besonders der KI-Sektor sorgte für extreme Bewertungsausschläge: Nach einer euphorischen Anfangsrally folgten heftige Korrekturen, als Anleger begannen, Rentabilität stärker zu hinterfragen. Gleichzeitig trieben geopolitische Spannungen den Ölpreis mehrfach in unerwartete Richtungen.\n\nDie Zinswende – die erste nach jahrelanger Straffung – gab Anleihe- und Immobilienmärkten neuen Auftrieb, während der starke Dollar Schwellenländer unter Druck setzte. Die Kombination dieser Faktoren macht 2026 zu einem Lehrjahr für Diversifikation und Risikomanagement.",
-          "tag": "Jahresrückblick",
-          "emoji": "📊",
+          "titel": "Märkte uneins über Fed-Zinspfad für 2027",
+          "zusammenfassung": "Händler an Vorhersagemärkten sind tief gespalten, wie stark die US-Notenbank die Zinsen im kommenden Jahr anheben wird. Die Wahrscheinlichkeiten für Erhöhungen um 25, 50 oder 75 Basispunkte werden als annähernd gleich hoch eingeschätzt.",
+          "bedeutung": "Die ausgeprägte Unsicherheit der Märkte über den Zinspfad erschwert Investitionsentscheidungen weltweit und spiegelt die komplexe Lage der globalen Wirtschaft wider.",
+          "hintergrund": "Vorhersagemärkte haben sich 2026 als zunehmend wichtiger Indikator für Markterwartungen etabliert – auch jenseits von Wahlen und Sport. Ihre Zins-Einschätzungen weichen derzeit deutlich von klassischen Zinsterminmärkten ab, was auf breite Unsicherheit hindeutet.\n\nDie Spanne möglicher Szenarien – von moderaten bis zu aggressiven Zinsschritten – macht deutlich, wie stark die wirtschaftspolitischen Weichenstellungen der kommenden Monate die globale Finanzarchitektur beeinflussen könnten. Anleger positionieren sich entsprechend defensiv.",
+          "tag": "Fed",
+          "emoji": "📉",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
         },
         {
           "id": "boerse-2",
-          "titel": "Südkoreas KI-Boom beflügelt Kospi und Halbleiterwirtschaft",
-          "zusammenfassung": "Südkoreas Aktienmarkt erlebte 2026 dank des KI-Aufschwungs einen markanten Aufschwung, getrieben von steigenden Chipexport-Erlösen und wachsendem Investoreninteresse. Der Boom veränderte nicht nur Gehälter in der Halbleiterindustrie, sondern auch Bildungspräferenzen und den Alltag der Bevölkerung.",
-          "bedeutung": "Südkoreas Transformation zum KI-Zentrum hat geopolitische und wirtschaftliche Konsequenzen für die gesamte asiatisch-pazifische Technologielieferkette.",
-          "hintergrund": "Chiphersteller wie Samsung und SK Hynix profitierten überproportional von der globalen Nachfrage nach Hochleistungsspeichern für KI-Rechenzentren. Der Boom zog Kapital an und trieb Gehälter in technischen Berufen in die Höhe, was wiederum einen Run auf Ingenieur- und Halbleiterstudiengänge auslöste.\n\nDie Integration von KI in öffentliche Dienste und die K-Pop-Industrie zeigt, wie tiefgreifend die technologische Transformation eine Gesellschaft durchdringt – und macht Südkorea zum Modellfall dafür, wie Staaten KI-Dividenden breit verteilen können.",
-          "tag": "Korea-KI",
-          "emoji": "🇰🇷",
+          "titel": "Chinas Fabrikaktivität schrumpft weiter – dritter Monat in Folge",
+          "zusammenfassung": "Der chinesische Einkaufsmanagerindex für das verarbeitende Gewerbe ist den dritten Monat in Folge unter die Wachstumsschwelle gefallen. Der Dienstleistungssektor stabilisierte sich jedoch leicht und durchbrach knapp die Stagnationsmarke.",
+          "bedeutung": "Eine anhaltende Kontraktion in der Fabrikproduktion der zweitgrößten Volkswirtschaft der Welt belastet die globalen Lieferketten und dämpft die Rohstoffnachfrage weltweit.",
+          "hintergrund": "Die anhaltende Schwäche des chinesischen Industriesektors ist auf eine Kombination aus schwacher Binnennachfrage, gedämpften Exporterwartungen und strukturellen Überkapazitäten zurückzuführen. Peking hat bislang zurückhaltend auf fiskalpolitische Stimuli gesetzt.\n\nFür Rohstoffmärkte, insbesondere Industriemetalle wie Kupfer und Eisenerz, ist China der dominierende Abnehmer. Schwache PMI-Daten wirken daher regelmäßig als Belastungsfaktor für entsprechende Futures und treffen Exportnationen wie Australien, Brasilien und mehrere afrikanische Staaten direkt.",
+          "tag": "China",
+          "emoji": "🏭",
           "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
+          "quelle_url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
         }
       ]
     }
