@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T03:45:20.521166+00:00",
-  "datum": "Donnerstag, 31. Dezember 2026",
+  "generated_at": "2027-01-01T03:52:01.248468+00:00",
+  "datum": "Freitag, 1. Januar 2027",
   "ressorts": [
     {
       "id": "politik",
@@ -9,36 +9,36 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "Ukraine-Russland-Waffenruhe zum Jahreswechsel in Kraft",
-          "zusammenfassung": "Eine zweite 48-stündige Feuerpause zwischen Russland und der Ukraine ist zum Jahreswechsel in Kraft getreten und soll bis zum Abend des 1. Januar andauern. Vorangegangen waren schwere Angriffe beider Seiten in den Tagen zuvor.",
-          "bedeutung": "Die fragile Waffenruhe ist ein seltenes Signal der Deeskalation in einem Krieg, der seit fast fünf Jahren Europa und die Weltpolitik dominiert.",
-          "hintergrund": "Der Waffenstillstand folgt einem Muster kurzer humanitärer Pausen, die in der Vergangenheit selten zu dauerhafter Ruhe geführt haben. Beide Seiten haben die jeweils andere für Verstöße während der ersten Feuerpause verantwortlich gemacht.\n\nDie internationale Gemeinschaft beobachtet den Jahreswechsel an der Front mit Skepsis. Diplomaten in Brüssel und Washington werten die Pause weniger als Friedenssignal denn als taktische Verschnaufpause – echte Verhandlungen sind derzeit nicht in Sicht.",
+          "titel": "Iran droht USA: Ölpreise springen über sechs Prozent",
+          "zusammenfassung": "Teheran signalisiert Kampfbereitschaft, während Berichte über mögliche US-Militärschläge gegen den Iran die Märkte erschüttern. Der Ölpreis reagierte mit einem Anstieg von mehr als sechs Prozent auf die eskalierenden Spannungen.",
+          "bedeutung": "Eine militärische Konfrontation zwischen den USA und dem Iran hätte weitreichende Folgen für die globale Energieversorgung und die geopolitische Stabilität im Nahen Osten.",
+          "hintergrund": "Berichten zufolge erörterte US-Präsident Trump in einer Sitzung am Mittwoch die Wiederaufnahme größerer Kampfoperationen gegen den Iran. Die iranische Führung reagierte mit scharfen Worten und betonte ihre Verteidigungsbereitschaft.\n\nDie Lage erinnert an frühere Eskalationszyklen zwischen Washington und Teheran und weckt Befürchtungen vor einem neuen bewaffneten Konflikt, der die gesamte Region destabilisieren könnte. Energiemärkte und Diplomaten beobachten die Entwicklungen mit wachsender Sorge.",
+          "tag": "Nahost-Krise",
+          "emoji": "⚠️",
+          "quelle": "BBC",
+          "quelle_url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "politik-1",
+          "titel": "Trump verhängt neue Autozölle gegen Kanada",
+          "zusammenfassung": "Die US-Regierung hat die Importzölle auf kanadische Kraftfahrzeuge erneut angehoben und damit den Handelsstreit zwischen den beiden Nachbarländern verschärft. Experten warnen vor schwerwiegenden Störungen in der zweitgrößten Automobilindustrie der Welt.",
+          "bedeutung": "Nordamerikas eng verflochtene Automobillieferketten könnten durch die Zölle massiv belastet werden, was Hunderttausende Arbeitsplätze auf beiden Seiten der Grenze gefährdet.",
+          "hintergrund": "Die nordamerikanische Autoindustrie ist durch jahrzehntelange Handelsabkommen tief integriert: Fahrzeugteile überqueren die Grenze zwischen den USA, Kanada und Mexiko oft mehrfach, bevor ein fertiges Automobil vom Band läuft. Neue Zölle durchbrechen diese Logik und verteuern die Produktion erheblich.\n\nDie Maßnahme reiht sich in Trumps breitere protektionistische Handelspolitik ein und dürfte die Beziehungen zu Ottawa, einem der engsten US-Verbündeten, weiter abkühlen. Kanada hat bereits mit Vergeltungsmaßnahmen gedroht.",
+          "tag": "Handelskrieg",
+          "emoji": "🚗",
+          "quelle": "BBC",
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "politik-2",
+          "titel": "Waffenruhe in Ukraine hält trotz Verstößen weitgehend",
+          "zusammenfassung": "Der 48-stündige Neujahrs-Waffenstillstand zwischen Russland und der Ukraine wird überwiegend eingehalten, wenngleich beide Seiten gegenseitige Verletzungen der Vereinbarung beklagen. Parallel dazu tauschten die Kriegsparteien weitere Kriegsgefangene aus.",
+          "bedeutung": "Jede auch nur kurzfristige Feuerpause im Ukraine-Krieg ist ein seltenes diplomatisches Signal und könnte Grundlage für weitergehende Verhandlungen sein.",
+          "hintergrund": "Seit Beginn des russischen Angriffskriegs im Februar 2022 gab es kaum belastbare Waffenstillstandsvereinbarungen. Der Neujahrs-Waffenstillstand ist daher symbolisch bedeutsam, auch wenn seine militärische Wirkung begrenzt bleibt.\n\nDer begleitende Gefangenenaustausch zeigt, dass trotz des anhaltenden Konflikts humanitäre Kommunikationskanäle zwischen Moskau und Kiew existieren. Internationale Beobachter hoffen, dass solche Gesten langfristig den Weg zu ernsthaften Friedensgesprächen ebnen könnten.",
           "tag": "Ukraine-Krieg",
           "emoji": "🕊️",
           "quelle": "BBC",
           "quelle_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "politik-1",
-          "titel": "Über 30 Christen in Mosambik geköpft",
-          "zusammenfassung": "Ein Bischof berichtet, dass in Mosambik mehr als 30 Christen brutal ermordet und geköpft wurden. Die Anschläge haben international scharfe Verurteilungen ausgelöst.",
-          "bedeutung": "Die Gewalt im Norden Mosambiks verschärft eine seit Jahren anhaltende humanitäre Krise und verdeutlicht die wachsende Bedrohung durch islamistischen Extremismus im südlichen Afrika.",
-          "hintergrund": "Die Provinz Cabo Delgado im Norden Mosambiks ist seit 2017 Schauplatz eines jihadistischen Aufstands, dem nach UN-Angaben bereits Tausende Menschen zum Opfer gefallen sind und der über eine Million zur Flucht gezwungen hat. Trotz internationaler Militärhilfe, unter anderem durch ruandische Truppen und die EU, bleibt die Lage instabil.\n\nDie jüngsten Angriffe auf christliche Gemeinschaften werfen Fragen nach dem Schutz religiöser Minderheiten in der Region auf und könnten den Druck auf westliche Regierungen erhöhen, ihr Engagement in der Region neu zu bewerten.",
-          "tag": "Mosambik",
-          "emoji": "🕯️",
-          "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "politik-2",
-          "titel": "Kuba trotzt den USA nach Angriff auf Havanna",
-          "zusammenfassung": "Kubas Präsident Miguel Díaz-Canel hat nach einem US-Militärangriff auf eine Werft in Havanna eine kämpferische Haltung gegenüber Washington eingenommen. Er betonte, das Land werde sich dem amerikanischen Druck nicht beugen.",
-          "bedeutung": "Der Militärangriff auf kubanisches Staatsgebiet markiert eine dramatische Eskalation im Verhältnis zwischen den USA und Kuba und birgt Sprengstoff für die gesamte Region.",
-          "hintergrund": "Der US-Angriff auf die Werft in Havanna stellt den gravierendsten direkten militärischen Vorfall zwischen beiden Ländern seit Jahrzehnten dar. Hintergrund sind offenbar Vorwürfe, Kuba unterstütze Drittstaaten mit militärischer Infrastruktur – Details bleiben von Washington weitgehend unter Verschluss.\n\nDie Reaktionen in Lateinamerika sind gespalten: Während mehrere Regierungen die USA scharf kritisieren, halten sich traditionelle US-Verbündete bedeckt. In Washington debattieren Teile der Republikanischen Partei, ob der Schritt außenpolitisch klug war – gerade mit Blick auf die Präsidentschaftswahl 2028.",
-          "tag": "USA–Kuba",
-          "emoji": "🇨🇺",
-          "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -49,36 +49,36 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "US-Wirtschaft 2026: Rekordspritpreise und KI-Boom",
-          "zusammenfassung": "Das Jahr 2026 war für die amerikanische Wirtschaft ein Wechselbad der Gefühle: Rekordhohe Benzinpreise, anhaltende Inflation und die zwei größten Börsengänge der Geschichte prägten das Bild. Triebfeder der Kapitalmarkt-Euphorie war vor allem der KI-Sektor.",
-          "bedeutung": "Die Entwicklungen zeigen, wie stark geopolitische Risiken und technologische Umbrüche gleichzeitig auf eine Volkswirtschaft wirken können – mit globaler Strahlkraft.",
-          "hintergrund": "Steigende Energiekosten, ausgelöst durch den anhaltenden Konflikt im Nahen Osten, belasteten US-Verbraucher das gesamte Jahr über. Gleichzeitig zogen massive Investitionen in künstliche Intelligenz die Börsenkurse nach oben und erzeugten ein gespaltenes wirtschaftliches Bild.\n\nÖkonomen warnen, dass die Schere zwischen einem boomenden Tech-Sektor und einem unter Alltagskosten leidenden Mittelstand langfristig politische und soziale Risiken birgt. Die US-Notenbank steht vor der schwierigen Aufgabe, Wachstum zu stützen, ohne die Inflation weiter anzuheizen.",
-          "tag": "US-Konjunktur",
-          "emoji": "📊",
-          "quelle": "The Guardian",
-          "quelle_url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026"
+          "titel": "Google meldet Diebstahl sensibler KI-Kerncodes",
+          "zusammenfassung": "Bei einem Cyberangriff über die Weihnachtsfeiertage wurden nach Angaben von Google vertrauliche Quellcodes für hochentwickelte Künstliche-Intelligenz-Systeme entwendet. Der Vorfall fügt sich in eine Welle von Hackerangriffen ein, die mit dem globalen KI-Wettlauf in Verbindung gebracht werden.",
+          "bedeutung": "Der Diebstahl proprietärer KI-Technologie von einem der weltgrößten Technologiekonzerne unterstreicht, wie zur begehrten Zielscheibe für staatliche und kriminelle Akteure KI-Forschung geworden ist.",
+          "hintergrund": "Hochentwickelte KI-Systeme gelten zunehmend als strategisches Gut, vergleichbar mit Rüstungstechnologie. Entsprechend haben Versuche zugenommen, geistiges Eigentum führender Tech-Unternehmen durch Cyberoperationen abzuschöpfen.\n\nDer Angriff auf Google reiht sich in ähnliche Vorfälle bei anderen Technologie- und Rüstungsunternehmen ein. Sicherheitsexperten fordern verstärkte staatliche Regulierung zum Schutz kritischer KI-Infrastruktur.",
+          "tag": "Cybersicherheit",
+          "emoji": "🤖",
+          "quelle": "BBC",
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "Gericht: Trump verletzt Verfassung mit Truth-Social-Börsendienst",
-          "zusammenfassung": "Ein US-Bundesrichter hat festgestellt, dass Präsident Trump wahrscheinlich gegen die Verfassung verstößt, indem er Finanzfirmen gegen Bezahlung frühzeitigen Zugang zu kursrelevanten Mitteilungen auf seiner Plattform Truth Social gewährt. Für monatlich 100.000 Dollar erhielten zahlende Kunden Informationen früher als die breite Öffentlichkeit.",
-          "bedeutung": "Das Urteil berührt zentrale Fragen zu Marktgerechtigkeit, Korruption und der Machtstellung eines amtierenden Präsidenten gegenüber Kapitalmärkten.",
-          "hintergrund": "Der Richterspruch ist nicht das erste Mal, dass Trumps Kommunikationsverhalten auf Truth Social rechtliche Fragen aufwirft. Kritiker sehen in dem bezahlten Dienst eine Form von Insiderhandel auf höchster politischer Ebene, die den Grundsatz fairer Märkte untergräbt.\n\nDas Weiße Haus wies die Einschätzung des Gerichts zurück. Für die US-Börsenaufsicht SEC entsteht Druck, in einem politisch hochsensiblen Umfeld tätig zu werden – ein Schritt, der als Konfrontation mit der Exekutive gewertet werden könnte.",
-          "tag": "Trump",
-          "emoji": "⚖️",
-          "quelle": "The Guardian",
-          "quelle_url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
+          "titel": "Trump unterzeichnet Gesetz zum Verbot chinesischer Autos",
+          "zusammenfassung": "Mit seiner Unterschrift unter das neue Gesetz schließt US-Präsident Trump den amerikanischen Automobilmarkt für Fahrzeuge aus China. Washington begründet den Schritt mit nationaler Sicherheit und dem Schutz heimischer Arbeitsplätze.",
+          "bedeutung": "Das Gesetz markiert einen der schärfsten handelspolitischen Einschnitte im US-Automobilsektor seit Jahrzehnten und könnte den globalen Automarkt dauerhaft neu ordnen.",
+          "hintergrund": "Chinesische Hersteller wie BYD hatten zuletzt massiv an internationaler Wettbewerbsfähigkeit gewonnen und galten als wachsende Bedrohung für etablierte westliche Autokonzerne. Das Verbot trifft China in einem Moment, in dem seine Elektroindustrie global expandieren will.\n\nKritiker befürchten Vergeltungsmaßnahmen Pekings gegen US-Produkte und eine weitere Fragmentierung des Welthandels. Befürworter sehen darin einen notwendigen Schutz amerikanischer Schlüsselindustrien vor staatlich subventionierten Konkurrenten.",
+          "tag": "US-China-Handel",
+          "emoji": "🚘",
+          "quelle": "BBC",
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "wirtschaft-2",
-          "titel": "Hacker stehlen Code von Googles Gemini-KI-Modellen",
-          "zusammenfassung": "Unbekannte Angreifer haben sich Zugang zu Quellcode zweier Gemini-KI-Modelle von Google verschafft, indem sie gestohlene Mitarbeiter-Zugangsdaten nutzten. Der Konzern bestätigte den Vorfall und leitete eine Untersuchung ein.",
-          "bedeutung": "Der Diebstahl hochsensiblen KI-Codes eines der führenden Technologiekonzerne der Welt verdeutlicht die wachsende Gefährdung geistigen Eigentums durch staatlich gesteuerte oder kriminelle Hacker.",
-          "hintergrund": "Google gehört zu den wenigen Unternehmen, die an der globalen Spitze der KI-Entwicklung stehen. Der Zugriff auf Modell-Architekturen wie die der Gemini-Familie könnte Konkurrenten oder staatlichen Akteuren erhebliche Vorteile verschaffen.\n\nDer Vorfall reiht sich in eine Serie hochkarätiger Cyberangriffe auf Tech-Konzerne ein und dürfte die Debatte über Regulierung und Sicherheitsstandards in der KI-Branche neu befeuern. Experten fordern seit Längerem verpflichtende Sicherheitsaudits für KI-Entwicklungsprozesse.",
-          "tag": "KI-Sicherheit",
-          "emoji": "🔐",
+          "titel": "US-Immobilienmarkt: Krise ohne baldige Erholung",
+          "zusammenfassung": "Hohe Hypothekenzinsen, überhöhte Kaufpreise und schwache Umsätze haben den amerikanischen Wohnimmobilienmarkt im Jahr 2026 stark belastet. Für 2027 rechnen Experten mit keiner wesentlichen Entspannung der Lage.",
+          "bedeutung": "Der US-Immobilienmarkt ist ein wichtiger Konjunkturindikator, dessen anhaltende Schwäche breite Rückwirkungen auf Konsum, Finanzsektor und Bauwirtschaft hat.",
+          "hintergrund": "Die sogenannte toxische Kombination aus hohen Finanzierungskosten und unverändert teuren Objekten hält potenzielle Käufer vom Markt fern. Viele Eigentümer mit günstig abgeschlossenen Altverträgen wollen ihre Immobilien nicht verkaufen und verschärfen so den Angebotsengpass.\n\nOb der neue Kongress mit gezielten Maßnahmen gegensteuert, ist offen. Beobachter zweifeln daran, dass allein politische Eingriffe ausreichen, um die strukturellen Ungleichgewichte auf dem Wohnungsmarkt kurzfristig zu beheben.",
+          "tag": "Immobilienkrise",
+          "emoji": "🏠",
           "quelle": "The Guardian",
-          "quelle_url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+          "quelle_url": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump"
         }
       ]
     },
@@ -89,33 +89,33 @@
       "stories": [
         {
           "id": "boerse-0",
-          "titel": "Fed-Protokoll: Weitere Zinserhöhungen klar signalisiert",
-          "zusammenfassung": "Die veröffentlichten Sitzungsminuten der US-Notenbank vom Dezember zeigen, dass eine Mehrheit der Fed-Mitglieder weitere Zinserhöhungen für notwendig hält. Einige Mitglieder sind sogar offen für größere Zinsschritte als bisher erwartet.",
-          "bedeutung": "Das Signal der Fed setzt globale Aktien- und Anleihemärkte unter Druck und hat weitreichende Konsequenzen für Kapitalkosten, Währungen und Schwellenländer weltweit.",
-          "hintergrund": "Die Notenbank agiert in einem schwierigen Umfeld: Die Inflation ist zwar gesunken, bleibt aber über dem Zielwert von zwei Prozent, während der Arbeitsmarkt trotz Gegenwind robust erscheint. Einige Mitglieder plädierten in der Dezember-Sitzung dafür, schneller vorzugehen, um die Preisstabilität zu sichern.\n\nFür Investoren bedeutet das Protokoll eine Neubewertung der Zinserwartungen für 2027. Besonders Wachstumstitel und Emerging Markets, die von niedrigen US-Zinsen profitiert hatten, dürften unter erneutem Verkaufsdruck geraten.",
-          "tag": "Zinspolitik",
-          "emoji": "🏦",
+          "titel": "Fed-Protokoll: Mehrheit der Notenbanker für weitere Zinserhöhungen",
+          "zusammenfassung": "Die veröffentlichten Protokolle der jüngsten Federal-Reserve-Sitzung zeigen, dass eine Mehrheit der Notenbankmitglieder weitere Leitzinsanhebungen für notwendig hält. Einige Mitglieder sind sogar offen für größere Zinsschritte.",
+          "bedeutung": "Die Signale aus dem Fed-Protokoll setzen Aktienmärkte und Anleihekurse weltweit unter Druck und prägen die Erwartungen der Investoren für das neue Jahr.",
+          "hintergrund": "Die US-Notenbank kämpft weiterhin damit, die Inflation dauerhaft auf ihr Zwei-Prozent-Ziel zu drücken, ohne die Konjunktur abzuwürgen. Das Protokoll der Dezember-Sitzung verdeutlicht, dass innerhalb des Offenmarktausschusses Uneinigkeit über das richtige Tempo der Straffung besteht.\n\nFür die Märkte ist die Botschaft eindeutig: Das Zinsplateau ist noch nicht erreicht. Anleger müssen sich auf ein länger andauerndes Hochzinsumfeld einstellen, was vor allem Technologiewerte und wachstumsorientierte Unternehmen belastet.",
+          "tag": "Geldpolitik",
+          "emoji": "📈",
           "quelle": "CNBC",
           "quelle_url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
         },
         {
           "id": "boerse-1",
-          "titel": "Märkte uneins über Fed-Zinspfad für 2027",
-          "zusammenfassung": "Händler an Vorhersagemärkten sind tief gespalten, wie stark die US-Notenbank die Zinsen im kommenden Jahr anheben wird. Die Wahrscheinlichkeiten für Erhöhungen um 25, 50 oder 75 Basispunkte werden als annähernd gleich hoch eingeschätzt.",
-          "bedeutung": "Die ausgeprägte Unsicherheit der Märkte über den Zinspfad erschwert Investitionsentscheidungen weltweit und spiegelt die komplexe Lage der globalen Wirtschaft wider.",
-          "hintergrund": "Vorhersagemärkte haben sich 2026 als zunehmend wichtiger Indikator für Markterwartungen etabliert – auch jenseits von Wahlen und Sport. Ihre Zins-Einschätzungen weichen derzeit deutlich von klassischen Zinsterminmärkten ab, was auf breite Unsicherheit hindeutet.\n\nDie Spanne möglicher Szenarien – von moderaten bis zu aggressiven Zinsschritten – macht deutlich, wie stark die wirtschaftspolitischen Weichenstellungen der kommenden Monate die globale Finanzarchitektur beeinflussen könnten. Anleger positionieren sich entsprechend defensiv.",
-          "tag": "Fed",
-          "emoji": "📉",
+          "titel": "Zinswetten für 2027: Märkte uneins über Fed-Kurs",
+          "zusammenfassung": "Auf Prognosemärkten zeigen sich die Händler tief gespalten, ob die US-Notenbank die Zinsen 2027 um 25, 50 oder 75 Basispunkte anheben wird. Alle drei Szenarien werden mit ähnlicher Wahrscheinlichkeit gehandelt.",
+          "bedeutung": "Die ungewöhnlich breite Streuung der Zinserwartungen spiegelt große Unsicherheit über Inflation, Wachstum und die künftige Fed-Politik wider – mit direkten Folgen für globale Kapitalflüsse.",
+          "hintergrund": "Normalerweise verdichten sich die Markterwartungen im Jahresverlauf auf ein dominantes Szenario. Dass drei grundlegend unterschiedliche Pfade nahezu gleichgewichtig eingepreist werden, ist ein Zeichen für außergewöhnliche makroökonomische Unsicherheit.\n\nDiese Unklarheit macht es für Unternehmen und Investoren schwieriger, langfristige Finanzierungsentscheidungen zu treffen, und dürfte die Volatilität an den Anleihe- und Devisenmärkten im ersten Quartal 2027 erhöhen.",
+          "tag": "Zinspolitik",
+          "emoji": "💹",
           "quelle": "CNBC",
           "quelle_url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
         },
         {
           "id": "boerse-2",
-          "titel": "Chinas Fabrikaktivität schrumpft weiter – dritter Monat in Folge",
-          "zusammenfassung": "Der chinesische Einkaufsmanagerindex für das verarbeitende Gewerbe ist den dritten Monat in Folge unter die Wachstumsschwelle gefallen. Der Dienstleistungssektor stabilisierte sich jedoch leicht und durchbrach knapp die Stagnationsmarke.",
-          "bedeutung": "Eine anhaltende Kontraktion in der Fabrikproduktion der zweitgrößten Volkswirtschaft der Welt belastet die globalen Lieferketten und dämpft die Rohstoffnachfrage weltweit.",
-          "hintergrund": "Die anhaltende Schwäche des chinesischen Industriesektors ist auf eine Kombination aus schwacher Binnennachfrage, gedämpften Exporterwartungen und strukturellen Überkapazitäten zurückzuführen. Peking hat bislang zurückhaltend auf fiskalpolitische Stimuli gesetzt.\n\nFür Rohstoffmärkte, insbesondere Industriemetalle wie Kupfer und Eisenerz, ist China der dominierende Abnehmer. Schwache PMI-Daten wirken daher regelmäßig als Belastungsfaktor für entsprechende Futures und treffen Exportnationen wie Australien, Brasilien und mehrere afrikanische Staaten direkt.",
-          "tag": "China",
+          "titel": "Chinas Fabrikaktivität schrumpft zum dritten Mal in Folge",
+          "zusammenfassung": "Der Einkaufsmanagerindex für das verarbeitende Gewerbe in China ist erneut unter die Wachstumsschwelle gefallen und signalisiert damit den dritten Rückgang in Folge. Der Dienstleistungssektor stagniert derweil auf der Nulllinie.",
+          "bedeutung": "Anhaltende Kontraktion in der zweitgrößten Volkswirtschaft der Welt belastet die globale Lieferkette und dämpft Wachstumserwartungen für Rohstoffmärkte und Schwellenländer.",
+          "hintergrund": "Chinas Industrie leidet unter schwacher Binnennachfrage, einem anhaltenden Immobiliencrash und nachlassenden Exportaufträgen, die teils durch westliche Handelsbarrieren verursacht werden. Die Erholung nach der Null-Covid-Ära ist damit weiterhin ins Stocken geraten.\n\nFür internationale Rohstofflieferanten wie Australien, Brasilien oder die Golfstaaten ist eine schwächelnde chinesische Industrie ein ernstes Warnsignal. Peking hat zwar Konjunkturprogramme angekündigt, deren Wirkung auf die Realwirtschaft lässt jedoch auf sich warten.",
+          "tag": "China-Konjunktur",
           "emoji": "🏭",
           "quelle": "CNBC",
           "quelle_url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
