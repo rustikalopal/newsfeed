@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T03:52:01.248468+00:00",
-  "datum": "Freitag, 1. Januar 2027",
+  "generated_at": "2027-01-02T03:32:56.653854+00:00",
+  "datum": "Samstag, 2. Januar 2027",
   "ressorts": [
     {
       "id": "politik",
@@ -9,36 +9,36 @@
       "stories": [
         {
           "id": "politik-0",
-          "titel": "Iran droht USA: Ölpreise springen über sechs Prozent",
-          "zusammenfassung": "Teheran signalisiert Kampfbereitschaft, während Berichte über mögliche US-Militärschläge gegen den Iran die Märkte erschüttern. Der Ölpreis reagierte mit einem Anstieg von mehr als sechs Prozent auf die eskalierenden Spannungen.",
-          "bedeutung": "Eine militärische Konfrontation zwischen den USA und dem Iran hätte weitreichende Folgen für die globale Energieversorgung und die geopolitische Stabilität im Nahen Osten.",
-          "hintergrund": "Berichten zufolge erörterte US-Präsident Trump in einer Sitzung am Mittwoch die Wiederaufnahme größerer Kampfoperationen gegen den Iran. Die iranische Führung reagierte mit scharfen Worten und betonte ihre Verteidigungsbereitschaft.\n\nDie Lage erinnert an frühere Eskalationszyklen zwischen Washington und Teheran und weckt Befürchtungen vor einem neuen bewaffneten Konflikt, der die gesamte Region destabilisieren könnte. Energiemärkte und Diplomaten beobachten die Entwicklungen mit wachsender Sorge.",
-          "tag": "Nahost-Krise",
-          "emoji": "⚠️",
-          "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "politik-1",
-          "titel": "Trump verhängt neue Autozölle gegen Kanada",
-          "zusammenfassung": "Die US-Regierung hat die Importzölle auf kanadische Kraftfahrzeuge erneut angehoben und damit den Handelsstreit zwischen den beiden Nachbarländern verschärft. Experten warnen vor schwerwiegenden Störungen in der zweitgrößten Automobilindustrie der Welt.",
-          "bedeutung": "Nordamerikas eng verflochtene Automobillieferketten könnten durch die Zölle massiv belastet werden, was Hunderttausende Arbeitsplätze auf beiden Seiten der Grenze gefährdet.",
-          "hintergrund": "Die nordamerikanische Autoindustrie ist durch jahrzehntelange Handelsabkommen tief integriert: Fahrzeugteile überqueren die Grenze zwischen den USA, Kanada und Mexiko oft mehrfach, bevor ein fertiges Automobil vom Band läuft. Neue Zölle durchbrechen diese Logik und verteuern die Produktion erheblich.\n\nDie Maßnahme reiht sich in Trumps breitere protektionistische Handelspolitik ein und dürfte die Beziehungen zu Ottawa, einem der engsten US-Verbündeten, weiter abkühlen. Kanada hat bereits mit Vergeltungsmaßnahmen gedroht.",
+          "titel": "Trump verschärft Handelskrieg mit Kanada-Autozöllen",
+          "zusammenfassung": "Die USA haben die Importzölle auf kanadische Kraftfahrzeuge erneut angehoben und damit den Handelsstreit zwischen den Nachbarländern weiter eskaliert. Experten warnen vor schwerwiegenden Folgen für die nordamerikanische Automobilindustrie, den zweitgrößten Sektor weltweit nach China.",
+          "bedeutung": "Die Maßnahme bedroht die eng verflochtenen Lieferketten Nordamerikas und könnte globale Auswirkungen auf Fahrzeugpreise und Beschäftigung haben.",
+          "hintergrund": "Die Automobilindustrie Nordamerikas ist tief integriert – Fahrzeugteile überqueren die Grenze zwischen den USA, Kanada und Mexiko oft mehrfach, bevor ein fertiges Fahrzeug entsteht. Neue Zölle verteuern diesen Prozess erheblich und gefährden Tausende von Arbeitsplätzen auf beiden Seiten der Grenze.\n\nDie Eskalation kommt zu einem Zeitpunkt, an dem die US-Regierung unter Trump bereits mehrere Handelsstreitigkeiten gleichzeitig führt. Kanada hat angekündigt, auf weitere Zölle mit Gegenzöllen zu antworten, was die Spannungen weiter verschärfen dürfte.",
           "tag": "Handelskrieg",
           "emoji": "🚗",
           "quelle": "BBC",
           "quelle_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "id": "politik-2",
-          "titel": "Waffenruhe in Ukraine hält trotz Verstößen weitgehend",
-          "zusammenfassung": "Der 48-stündige Neujahrs-Waffenstillstand zwischen Russland und der Ukraine wird überwiegend eingehalten, wenngleich beide Seiten gegenseitige Verletzungen der Vereinbarung beklagen. Parallel dazu tauschten die Kriegsparteien weitere Kriegsgefangene aus.",
-          "bedeutung": "Jede auch nur kurzfristige Feuerpause im Ukraine-Krieg ist ein seltenes diplomatisches Signal und könnte Grundlage für weitergehende Verhandlungen sein.",
-          "hintergrund": "Seit Beginn des russischen Angriffskriegs im Februar 2022 gab es kaum belastbare Waffenstillstandsvereinbarungen. Der Neujahrs-Waffenstillstand ist daher symbolisch bedeutsam, auch wenn seine militärische Wirkung begrenzt bleibt.\n\nDer begleitende Gefangenenaustausch zeigt, dass trotz des anhaltenden Konflikts humanitäre Kommunikationskanäle zwischen Moskau und Kiew existieren. Internationale Beobachter hoffen, dass solche Gesten langfristig den Weg zu ernsthaften Friedensgesprächen ebnen könnten.",
-          "tag": "Ukraine-Krieg",
+          "id": "politik-1",
+          "titel": "Israelische Angriffe fordern Dutzende Todesopfer in Gaza",
+          "zusammenfassung": "Bei israelischen Militärschlägen im Gazastreifen wurden nach Angaben von Sanitätern und Augenzeugen mindestens 20 Palästinenser getötet. Die Angriffe reihen sich in eine Serie fast täglicher Operationen seit dem Amtsantritt des neuen Premierministers Gadi Eisenkot ein.",
+          "bedeutung": "Der anhaltende Konflikt gefährdet die Zivilbevölkerung im Gazastreifen und erschwert internationale Bemühungen um einen dauerhaften Waffenstillstand.",
+          "hintergrund": "Seit Eisenkot sein Amt mit dem erklärten Ziel angetreten hat, die Herrschaft der Hamas zu beenden, haben sich die Militäroperationen im Gazastreifen intensiviert. Humanitäre Organisationen berichten von einer sich verschlechternden Versorgungslage für die dortige Bevölkerung.\n\nDie internationale Gemeinschaft beobachtet die Entwicklungen mit wachsender Besorgnis. Mehrere Regierungen haben Israel zur Zurückhaltung aufgefordert, während die Vereinten Nationen erneut auf den dringenden Bedarf an humanitären Korridoren hingewiesen haben.",
+          "tag": "Nahost-Konflikt",
           "emoji": "🕊️",
           "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "politik-2",
+          "titel": "US-Angriff auf Kuba: Reporter zeigt zerstörten Marinestützpunkt",
+          "zusammenfassung": "Ein BBC-Korrespondent hat als einer der ersten westlichen Journalisten den von US-Streitkräften angegriffenen Militärkomplex in Havanna besucht und die weitreichenden Schäden an der Schiffswerft dokumentiert. Die kubanische Regierung betonte, dass die dort stationierten Drohnen ausschließlich defensiven Zwecken gedient hätten.",
+          "bedeutung": "Der US-amerikanische Militärschlag auf kubanischem Territorium markiert eine drastische Eskalation in den ohnehin angespannten Beziehungen zwischen Washington und Havanna.",
+          "hintergrund": "Kuba zufolge beherbergte der getroffene Komplex bis zu 30 Luft- und 50 Seedrohnen, die ausschließlich zur Verteidigung vorgesehen gewesen seien. Die USA haben die Aktion bislang nicht umfassend kommentiert, während internationale Beobachter die Rechtmäßigkeit des Angriffs in Frage stellen.\n\nGroßbritannien distanzierte sich unterdessen von der Militäroperation: Laut Londoner Regierungskreisen soll der Bürgermeister von Manchester, Andy Burnham, US-Präsident Trump in einem Telefonat zu Alternativen zu den Iran-nahen Schlägen gedrängt haben. Britische Stützpunkte seien bei der Aktion nicht genutzt worden.",
+          "tag": "Kuba-Konflikt",
+          "emoji": "💥",
+          "quelle": "BBC",
+          "quelle_url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -49,36 +49,36 @@
       "stories": [
         {
           "id": "wirtschaft-0",
-          "titel": "Google meldet Diebstahl sensibler KI-Kerncodes",
-          "zusammenfassung": "Bei einem Cyberangriff über die Weihnachtsfeiertage wurden nach Angaben von Google vertrauliche Quellcodes für hochentwickelte Künstliche-Intelligenz-Systeme entwendet. Der Vorfall fügt sich in eine Welle von Hackerangriffen ein, die mit dem globalen KI-Wettlauf in Verbindung gebracht werden.",
-          "bedeutung": "Der Diebstahl proprietärer KI-Technologie von einem der weltgrößten Technologiekonzerne unterstreicht, wie zur begehrten Zielscheibe für staatliche und kriminelle Akteure KI-Forschung geworden ist.",
-          "hintergrund": "Hochentwickelte KI-Systeme gelten zunehmend als strategisches Gut, vergleichbar mit Rüstungstechnologie. Entsprechend haben Versuche zugenommen, geistiges Eigentum führender Tech-Unternehmen durch Cyberoperationen abzuschöpfen.\n\nDer Angriff auf Google reiht sich in ähnliche Vorfälle bei anderen Technologie- und Rüstungsunternehmen ein. Sicherheitsexperten fordern verstärkte staatliche Regulierung zum Schutz kritischer KI-Infrastruktur.",
-          "tag": "Cybersicherheit",
-          "emoji": "🤖",
-          "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+          "titel": "Ölpreis steigt nach Berichten über möglichen Iran-Angriff",
+          "zusammenfassung": "Der Rohölpreis ist nach Berichten über mögliche neue US-Militärschläge gegen Iran sprunghaft angestiegen. Der Brent-Rohölpreis liegt damit auf dem Weg, das Jahr 2026 rund 45 Prozent höher zu beenden als es begonnen hatte.",
+          "bedeutung": "Geopolitische Spannungen rund um Iran bleiben der entscheidende Preistreiber an den globalen Energiemärkten und belasten Verbraucher sowie Industrie weltweit.",
+          "hintergrund": "Berichten zufolge hat US-Präsident Trump in einer Sitzung mit nationalen Sicherheitsberatern die Möglichkeit eines groß angelegten Militärschlags gegen Iran erörtert. Allein die Gerüchte genügten, um die Märkte in Aufruhr zu versetzen – ein Zeichen für die Nervosität der Investoren angesichts der geopolitischen Lage.\n\nEin dauerhaft hoher Ölpreis hätte weitreichende Folgen: Er würde die Inflation in vielen Ländern anheizen, Transportkosten erhöhen und die wirtschaftliche Erholung nach den schwierigen Jahren 2025 und 2026 bremsen. Schwellenländer, die stark von Ölimporten abhängig sind, wären besonders betroffen.",
+          "tag": "Ölpreis",
+          "emoji": "🛢️",
+          "quelle": "The Guardian",
+          "quelle_url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
         },
         {
           "id": "wirtschaft-1",
-          "titel": "Trump unterzeichnet Gesetz zum Verbot chinesischer Autos",
-          "zusammenfassung": "Mit seiner Unterschrift unter das neue Gesetz schließt US-Präsident Trump den amerikanischen Automobilmarkt für Fahrzeuge aus China. Washington begründet den Schritt mit nationaler Sicherheit und dem Schutz heimischer Arbeitsplätze.",
-          "bedeutung": "Das Gesetz markiert einen der schärfsten handelspolitischen Einschnitte im US-Automobilsektor seit Jahrzehnten und könnte den globalen Automarkt dauerhaft neu ordnen.",
-          "hintergrund": "Chinesische Hersteller wie BYD hatten zuletzt massiv an internationaler Wettbewerbsfähigkeit gewonnen und galten als wachsende Bedrohung für etablierte westliche Autokonzerne. Das Verbot trifft China in einem Moment, in dem seine Elektroindustrie global expandieren will.\n\nKritiker befürchten Vergeltungsmaßnahmen Pekings gegen US-Produkte und eine weitere Fragmentierung des Welthandels. Befürworter sehen darin einen notwendigen Schutz amerikanischer Schlüsselindustrien vor staatlich subventionierten Konkurrenten.",
-          "tag": "US-China-Handel",
-          "emoji": "🚘",
-          "quelle": "BBC",
-          "quelle_url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "wirtschaft-2",
-          "titel": "US-Immobilienmarkt: Krise ohne baldige Erholung",
-          "zusammenfassung": "Hohe Hypothekenzinsen, überhöhte Kaufpreise und schwache Umsätze haben den amerikanischen Wohnimmobilienmarkt im Jahr 2026 stark belastet. Für 2027 rechnen Experten mit keiner wesentlichen Entspannung der Lage.",
-          "bedeutung": "Der US-Immobilienmarkt ist ein wichtiger Konjunkturindikator, dessen anhaltende Schwäche breite Rückwirkungen auf Konsum, Finanzsektor und Bauwirtschaft hat.",
-          "hintergrund": "Die sogenannte toxische Kombination aus hohen Finanzierungskosten und unverändert teuren Objekten hält potenzielle Käufer vom Markt fern. Viele Eigentümer mit günstig abgeschlossenen Altverträgen wollen ihre Immobilien nicht verkaufen und verschärfen so den Angebotsengpass.\n\nOb der neue Kongress mit gezielten Maßnahmen gegensteuert, ist offen. Beobachter zweifeln daran, dass allein politische Eingriffe ausreichen, um die strukturellen Ungleichgewichte auf dem Wohnungsmarkt kurzfristig zu beheben.",
+          "titel": "US-Immobilienmarkt: Schwächephase auch 2027 erwartet",
+          "zusammenfassung": "Der amerikanische Wohnimmobilienmarkt steckt weiterhin in einer tiefen Krise, geprägt von hohen Hypothekenzinsen, überhöhten Kaufpreisen und schwacher Nachfrage. Experten rechnen auch für das neue Jahr nicht mit einer spürbaren Erholung.",
+          "bedeutung": "Ein anhaltend schwacher Immobilienmarkt in den USA dämpft den privaten Konsum und belastet die gesamtwirtschaftliche Erholung der weltgrößten Volkswirtschaft.",
+          "hintergrund": "Ökonomen sprechen von einer toxischen Kombination: Hohe Zinsen machen Hypotheken unerschwinglich, während die Angebotsknappheit die Kaufpreise auf Rekordhöhe hält. Viele potenzielle Käufer warten ab, was die Umsätze weiter drückt.\n\nOb der neue Kongress gegensteuern wird, ist ungewiss. Diskutiert werden unter anderem steuerliche Anreize für Neubau und eine Reform der Wohnraumförderung – doch politische Einigkeit gilt als schwer erreichbar.",
           "tag": "Immobilienkrise",
           "emoji": "🏠",
           "quelle": "The Guardian",
           "quelle_url": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump"
+        },
+        {
+          "id": "wirtschaft-2",
+          "titel": "Energiepreise steigen: Millionen Haushalte zahlen 26 Prozent mehr",
+          "zusammenfassung": "In Großbritannien sind die Gas- und Stromrechnungen zu Jahresbeginn drastisch gestiegen, nachdem die Regierung die Preisobergrenze um 26 Prozent angehoben hat. Als Entlastung erhalten rund 20 Millionen Haushalte eine einmalige Zahlung von 100 Pfund.",
+          "bedeutung": "Der starke Anstieg der Energiekosten verschärft die Lebenshaltungskostenkrise für Millionen Haushalte und ist ein Spiegel der anhaltend hohen Energiepreise in Europa.",
+          "hintergrund": "Die Anhebung der britischen Preisobergrenze trifft besonders einkommensschwache Haushalte hart, die einen überproportional hohen Anteil ihres Budgets für Energie aufwenden. Die Einmalzahlung von 100 Pfund soll die schlimmsten Auswirkungen abfedern, gilt aber vielen Sozialverbänden als unzureichend.\n\nAuch für den Frühling zeichnet sich keine nennenswerte Entspannung ab: Prognosen des Energieberatungsunternehmens Cornwall Insight zufolge dürften die Preise bis dahin lediglich um rund ein Prozent sinken – für viele Betroffene ein marginaler Trost angesichts des massiven Preisanstiegs.",
+          "tag": "Energiekosten",
+          "emoji": "⚡",
+          "quelle": "BBC",
+          "quelle_url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -86,41 +86,7 @@
       "id": "boerse",
       "label": "Märkte & Börse",
       "emoji": "📈",
-      "stories": [
-        {
-          "id": "boerse-0",
-          "titel": "Fed-Protokoll: Mehrheit der Notenbanker für weitere Zinserhöhungen",
-          "zusammenfassung": "Die veröffentlichten Protokolle der jüngsten Federal-Reserve-Sitzung zeigen, dass eine Mehrheit der Notenbankmitglieder weitere Leitzinsanhebungen für notwendig hält. Einige Mitglieder sind sogar offen für größere Zinsschritte.",
-          "bedeutung": "Die Signale aus dem Fed-Protokoll setzen Aktienmärkte und Anleihekurse weltweit unter Druck und prägen die Erwartungen der Investoren für das neue Jahr.",
-          "hintergrund": "Die US-Notenbank kämpft weiterhin damit, die Inflation dauerhaft auf ihr Zwei-Prozent-Ziel zu drücken, ohne die Konjunktur abzuwürgen. Das Protokoll der Dezember-Sitzung verdeutlicht, dass innerhalb des Offenmarktausschusses Uneinigkeit über das richtige Tempo der Straffung besteht.\n\nFür die Märkte ist die Botschaft eindeutig: Das Zinsplateau ist noch nicht erreicht. Anleger müssen sich auf ein länger andauerndes Hochzinsumfeld einstellen, was vor allem Technologiewerte und wachstumsorientierte Unternehmen belastet.",
-          "tag": "Geldpolitik",
-          "emoji": "📈",
-          "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
-        },
-        {
-          "id": "boerse-1",
-          "titel": "Zinswetten für 2027: Märkte uneins über Fed-Kurs",
-          "zusammenfassung": "Auf Prognosemärkten zeigen sich die Händler tief gespalten, ob die US-Notenbank die Zinsen 2027 um 25, 50 oder 75 Basispunkte anheben wird. Alle drei Szenarien werden mit ähnlicher Wahrscheinlichkeit gehandelt.",
-          "bedeutung": "Die ungewöhnlich breite Streuung der Zinserwartungen spiegelt große Unsicherheit über Inflation, Wachstum und die künftige Fed-Politik wider – mit direkten Folgen für globale Kapitalflüsse.",
-          "hintergrund": "Normalerweise verdichten sich die Markterwartungen im Jahresverlauf auf ein dominantes Szenario. Dass drei grundlegend unterschiedliche Pfade nahezu gleichgewichtig eingepreist werden, ist ein Zeichen für außergewöhnliche makroökonomische Unsicherheit.\n\nDiese Unklarheit macht es für Unternehmen und Investoren schwieriger, langfristige Finanzierungsentscheidungen zu treffen, und dürfte die Volatilität an den Anleihe- und Devisenmärkten im ersten Quartal 2027 erhöhen.",
-          "tag": "Zinspolitik",
-          "emoji": "💹",
-          "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
-        },
-        {
-          "id": "boerse-2",
-          "titel": "Chinas Fabrikaktivität schrumpft zum dritten Mal in Folge",
-          "zusammenfassung": "Der Einkaufsmanagerindex für das verarbeitende Gewerbe in China ist erneut unter die Wachstumsschwelle gefallen und signalisiert damit den dritten Rückgang in Folge. Der Dienstleistungssektor stagniert derweil auf der Nulllinie.",
-          "bedeutung": "Anhaltende Kontraktion in der zweitgrößten Volkswirtschaft der Welt belastet die globale Lieferkette und dämpft Wachstumserwartungen für Rohstoffmärkte und Schwellenländer.",
-          "hintergrund": "Chinas Industrie leidet unter schwacher Binnennachfrage, einem anhaltenden Immobiliencrash und nachlassenden Exportaufträgen, die teils durch westliche Handelsbarrieren verursacht werden. Die Erholung nach der Null-Covid-Ära ist damit weiterhin ins Stocken geraten.\n\nFür internationale Rohstofflieferanten wie Australien, Brasilien oder die Golfstaaten ist eine schwächelnde chinesische Industrie ein ernstes Warnsignal. Peking hat zwar Konjunkturprogramme angekündigt, deren Wirkung auf die Realwirtschaft lässt jedoch auf sich warten.",
-          "tag": "China-Konjunktur",
-          "emoji": "🏭",
-          "quelle": "CNBC",
-          "quelle_url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
-        }
-      ]
+      "stories": []
     }
   ]
 }
